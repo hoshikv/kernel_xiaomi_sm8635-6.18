@@ -1,0 +1,20 @@
+name: Import Android 17 kernel with full history
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: import-android17-6.18
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Import complete upstream ancestry and create port branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash porting/ci/import-upstream.sh
