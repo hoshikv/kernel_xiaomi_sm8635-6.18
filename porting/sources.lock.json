@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-11-30",
+  "destination": {
+    "repository": "hoshikv/kernel_xiaomi_sm8635-6.18",
+    "visibility": "private",
+    "upstream_branch": "upstream/android17-6.18",
+    "port_branch": "main"
+  },
+  "device": {
+    "codename": "peridot",
+    "product": "POCO F6",
+    "soc": "SM8635",
+    "legacy_platform_family": "pineapple",
+    "legacy_soc_name": "cliffs"
+  },
+  "toolchain_from_ack": {
+    "clang": "r596125",
+    "rust": "1.91.1.p4",
+    "kmi_generation": 6
+  },
+  "sources": {
+    "android_common": {
+      "url": "https://android.googlesource.com/kernel/common",
+      "ref": "refs/heads/android17-6.18",
+      "commit": "138c7acc83d7a377e26da64fa7ee9e4e869c70ef",
+      "version": "6.18.39",
+      "role": "target; complete ancestry preserved"
+    },
+    "peridot_kernel_6_1": {
+      "url": "https://github.com/hoshikv/kernel_xiaomi_sm8635.git",
+      "ref": "refs/heads/main",
+      "commit": "a45d4bfc9c7357cbff7713ef2f60dab718bd6aac",
+      "version": "6.1.175",
+      "role": "read-only current source reference"
+    },
+    "peridot_vendor_modules_6_1": {
+      "url": "https://github.com/hoshikv/kernel_xiaomi_sm8635_modules.git",
+      "ref": "refs/heads/main",
+      "commit": "90291d4e7c932bda0a66563f739d77ca16e093b2",
+      "role": "read-only vendor driver source reference"
+    },
+    "peridot_vendor_dlkm_6_1": {
+      "url": "https://github.com/hoshikv/kernel_xiaomi_sm8635_vendor_dlkm.git",
+      "ref": "refs/heads/main",
+      "commit": "b86cc0eef36f1027bd583cb65f89802c3244559a",
+      "role": "read-only binary dependency/provenance evidence; never link against 6.18"
+    },
+    "peridot_vendor_dts_6_1": {
+      "url": "https://github.com/MiCode/kernel_devicetree.git",
+      "ref": "refs/heads/peridot-u-oss",
+      "commit": "0eeb0f4d031e0554c96c0a9a886cf35242fe8748",
+      "role": "official published device-tree reference; not verified identical to local sm8635-devicetrees sibling"
+    },
+    "android_manifest": {
+      "url": "https://android.googlesource.com/kernel/manifest",
+      "ref": "refs/heads/common-android17-6.18",
+      "commit": "46a1a5274ff0b40419952c861a8958bba5f28cfc",
+      "role": "ACK workspace layout; its project branch revisions still require repo manifest -r to lock tool dependencies"
+    }
+  },
+  "legacy_config_order": [
+    "porting/reference/6.1/gki_defconfig",
+    "porting/reference/6.1/pineapple_GKI.config",
+    "porting/reference/6.1/peridot_GKI.config"
+  ],
+  "snapshots": [
+    {
+      "file": "porting/reference/6.1/gki_defconfig",
+      "source": "peridot_kernel_6_1",
+      "source_path": "arch/arm64/configs/gki_defconfig",
+      "sha256": "fb1a8eefd99765d5a875c095faf842b3be01b411211281123fcc26e05e777222"
+    },
+    {
+      "file": "porting/reference/6.1/pineapple_GKI.config",
+      "source": "peridot_kernel_6_1",
+      "source_path": "arch/arm64/configs/vendor/pineapple_GKI.config",
+      "sha256": "77cd0f0d478b2fc7615865cdb349671160ec88abf0d01529eed40a73e164dda4"
+    },
+    {
+      "file": "porting/reference/6.1/peridot_GKI.config",
+      "source": "peridot_kernel_6_1",
+      "source_path": "arch/arm64/configs/vendor/peridot_GKI.config",
+      "sha256": "a67de6f7453687176d1b7e49a1d90d228e5cc9bcb7317d44bac365e60587241d"
+    },
+    {
+      "file": "porting/reference/6.1/build.sh",
+      "source": "peridot_kernel_6_1",
+      "source_path": "build.sh",
+      "sha256": "3f391dde92c068af4cf9204805e6ea59d5c9e6c3b1af40293dbb230c472548a9"
+    },
+    {
+      "file": "porting/reference/6.1/build.config.msm.pineapple",
+      "source": "peridot_kernel_6_1",
+      "source_path": "build.config.msm.pineapple",
+      "sha256": "f170dff0a39a9b8b39ec55606957a9517a6e855c5629bf32e0f860d49fd52b32"
+    },
+    {
+      "file": "porting/reference/6.1/vendor_dlkm/modules.tsv",
+      "source": "peridot_vendor_dlkm_6_1",
+      "source_path": "modules.tsv",
+      "sha256": "f0a798a1088bd2179448f262bd2052dd41054629c43c3c33ad0ec825b3730b37"
+    },
+    {
+      "file": "porting/reference/6.1/vendor_dlkm/build-info.txt",
+      "source": "peridot_vendor_dlkm_6_1",
+      "source_path": "build-info.txt",
+      "sha256": "c96a6ac5a0cb3ff0451f774befaa3d6d0a24330de33075993ba41c49f89b9c45"
+    },
+    {
+      "file": "porting/reference/6.1/vendor_dlkm/SOURCE.md",
+      "source": "peridot_vendor_dlkm_6_1",
+      "source_path": "SOURCE.md",
+      "sha256": "56f92296419634e2a08dfe429d2182a81bd8821b27325b59d1af99d71e37046d"
+    },
+    {
+      "file": "porting/reference/6.1/devicetree/qcom/peridot-sm8635-overlay.dts",
+      "source": "peridot_vendor_dts_6_1",
+      "source_path": "qcom/peridot-sm8635-overlay.dts",
+      "sha256": "b9c484423b07af110fe2f85d1046a6601e965eddb9ad16521ccecdc35a280f06"
+    },
+    {
+      "file": "porting/reference/6.1/devicetree/qcom/peridot-sm8635.dtsi",
+      "source": "peridot_vendor_dts_6_1",
+      "source_path": "qcom/peridot-sm8635.dtsi",
+      "sha256": "9917bd0167edf6f3c946b436f1301cd5d7a83daf41100c8fc120080d311387eb"
+    },
+    {
+      "file": "porting/reference/6.1/devicetree/qcom/peridot-pinctrl.dtsi",
+      "source": "peridot_vendor_dts_6_1",
+      "source_path": "qcom/peridot-pinctrl.dtsi",
+      "sha256": "3ee219ca6b3ccf994ff40394a4a0bf07c762d17c04cdbe0db0102683424618a3"
+    },
+    {
+      "file": "porting/reference/6.1/devicetree/qcom/cliffs.dtsi",
+      "source": "peridot_vendor_dts_6_1",
+      "source_path": "qcom/cliffs.dtsi",
+      "sha256": "61a01d1f40af6c7a72b94c1baf96974219e448ab9450479b98d3ff5d5ad34656"
+    },
+    {
+      "file": "porting/reference/6.1/devicetree/qcom/Makefile",
+      "source": "peridot_vendor_dts_6_1",
+      "source_path": "qcom/Makefile",
+      "sha256": "25c09468b0b3823c7311b0172306888454354343570b401597ed3f1fc478cdf5"
+    },
+    {
+      "file": "porting/reference/6.18/gki_defconfig",
+      "source": "android_common",
+      "source_path": "arch/arm64/configs/gki_defconfig",
+      "sha256": "9e78062ad6026ec7542ec243f427d7be8356ad0f4c5161c8428d9a7e442aad4f"
+    },
+    {
+      "file": "porting/reference/6.18/constants.scl",
+      "source": "android_common",
+      "source_path": "bazel/constants.scl",
+      "sha256": "2b1c5e7dcd96f2958075a938709703d4a018162783d7370a0a0bc58634a433f4"
+    },
+    {
+      "file": "porting/reference/6.18/android-manifest.xml",
+      "source": "android_manifest",
+      "source_path": "default.xml",
+      "sha256": "66b971cd6281bb94ea4c4c06980c409f6a5454dbe5b2648bc7b5406422ec616d"
+    }
+  ],
+  "binary_reference": {
+    "kernel_commit": "4239b9ae87f7f82028acdd0508a4f5a9a3ab5fe1",
+    "release": "6.1.175-android14-11-ga3b9c44908dd-ab13320413",
+    "module_count": 143,
+    "note": "This older binary build is not the current 6.1 source HEAD; it is a partial module set, not the complete stock vendor_dlkm."
+  }
+}
