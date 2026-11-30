@@ -1,0 +1,14 @@
+{
+  "audit_run": "https://github.com/hoshikv/kernel_xiaomi_sm8635-6.18/actions/runs/46460302176",
+  "audit_commit": "4af66a6e3fbc7d118b1a9ed775069e4c2cc71a95",
+  "upstream_commit": "138c7acc83d7a377e26da64fa7ee9e4e869c70ef",
+  "upstream_ancestry_commit_count": 1420322,
+  "import_run": "https://github.com/hoshikv/kernel_xiaomi_sm8635-6.18/actions/runs/46451424632",
+  "artifact_storage_used": false,
+  "sha256": {
+    "summary.md": "6f1c90a655c4724956438f7bfe6c8372b6a87bda50aa5dbc9d01b41b9188b6b6",
+    "audit.json": "3774f4835e3614e11cfb684d5ec111c8cb6ceb16ba4bb8fbd570da2206fb24e1",
+    "config-symbols.csv": "70b3ac7f8530fa1ea58e9e63b87bc976441622aff10afd452f044c025f180221",
+    "module-dependencies.json": "5f10744c52a61a5d8fcd756113daf696a5142ba3d105b9881e770f0ad03e1c5f"
+  }
+}

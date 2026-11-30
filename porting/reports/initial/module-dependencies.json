@@ -1,0 +1,1228 @@
+[
+  {
+    "module": "adsp_loader_dlkm.ko",
+    "hard_dependencies": [
+      "spf_core_dlkm",
+      "qcom_q6v5_pas"
+    ],
+    "softdep": "",
+    "legacy_sha256": "eac5f145f41c45e29f6f963b089ce10a4f087c925f55d7f077049e90e1d63250"
+  },
+  {
+    "module": "altmode-glink.ko",
+    "hard_dependencies": [
+      "pmic_glink",
+      "qcom_ipc_logging"
+    ],
+    "softdep": "",
+    "legacy_sha256": "3a9df08b9333613ed6741cad490e3abacbbbcf25cbe6ae86a937e5c268bd9263"
+  },
+  {
+    "module": "arm_smmu.ko",
+    "hard_dependencies": [
+      "qcom_iommu_util",
+      "iommu-logger",
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "99269a73c00bfda911afbee122c1fcb02243108555cc67f0578ae70916c3646f"
+  },
+  {
+    "module": "audio_pkt_dlkm.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging",
+      "spf_core_dlkm",
+      "audpkt_ion_dlkm",
+      "gpr_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "bb24d2873e17ff5fa44d98d42f66615fda476495b26c3eada1fadb2524c375c0"
+  },
+  {
+    "module": "audio_prm_dlkm.ko",
+    "hard_dependencies": [
+      "gpr_dlkm",
+      "spf_core_dlkm",
+      "q6_notifier_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "cdb447d71568a90ae8e40993ba0dbd17683af82a699b95502351180824522369"
+  },
+  {
+    "module": "audpkt_ion_dlkm.ko",
+    "hard_dependencies": [
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "badc7980e170d409e5095ebec0f09f5eb0c54e37c7e2c1340c0927f702917835"
+  },
+  {
+    "module": "aw882xx_dlkm.ko",
+    "hard_dependencies": [
+      "machine_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "ee5607c863852e889bdaab70e027933cabe73cb4c9122f7779212e6952bd0d79"
+  },
+  {
+    "module": "clk-qcom.ko",
+    "hard_dependencies": [
+      "crm",
+      "gdsc-regulator"
+    ],
+    "softdep": "",
+    "legacy_sha256": "23a0ab336271ba3dcacd129c3d43c0ba0a12df2197ebf9ee7877b883f6073046"
+  },
+  {
+    "module": "cmd-db.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "4b116c83971ff07bbced78008682455cb609568897005f863d7f2aa7b18e49f2"
+  },
+  {
+    "module": "coresight.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "7ce501d8d5a30a59af5d35e5ca344625de96d30a1ec10d2ae5837ca84d222d20"
+  },
+  {
+    "module": "crm.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging"
+    ],
+    "softdep": "",
+    "legacy_sha256": "76806e61cbb94d41584ed8d796f2f3d217851ab0b9e9e3a9ba3cf698e3a9c031"
+  },
+  {
+    "module": "crypto_zstdn.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "6eacc35a1c97ef378e07cea26719892a3dbc91087bb05a606a573e9604c05435"
+  },
+  {
+    "module": "dcvs_fp.ko",
+    "hard_dependencies": [
+      "qcom_rpmh",
+      "cmd-db"
+    ],
+    "softdep": "",
+    "legacy_sha256": "7a96b47f88123e821b1314b99de1da4250c1a55c39a7f75a216ad2c83b7ddd79"
+  },
+  {
+    "module": "debug-regulator.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "0e8d58d3e3b30728fe46fdb4183429a6189082b0306c3b656342e2ea861bc8ee"
+  },
+  {
+    "module": "debug_symbol.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "b4b0469b1f87117b4262be5d1ee138576f80c2ae32936d60351504673d9ae0bd"
+  },
+  {
+    "module": "drm_display_helper.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "c711c9db9a3eff5cba88c238a882403873af16ed74ce65c96c2c748ad2d44dbf"
+  },
+  {
+    "module": "dwc3-msm.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging",
+      "redriver",
+      "repeater",
+      "clk-qcom",
+      "wcd_usbss_i2c",
+      "hwid"
+    ],
+    "softdep": "pre: phy-generic phy-msm-snps-hs phy-msm-ssusb-qmp eud",
+    "legacy_sha256": "51f28740ea7bdeb73cb50dba19c4ccb467cfa5c8fb9ff313f41f628bc4f66d68"
+  },
+  {
+    "module": "eud.ko",
+    "hard_dependencies": [
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "783a97ca9ef99a778ab39f61440eb27fc7e3b0b453051302a689146997ca1d6f"
+  },
+  {
+    "module": "fs19xx_dlkm.ko",
+    "hard_dependencies": [
+      "machine_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "43e8074879ccaca6a5f75b1d9142036878395eb464825d4feb1136b6222339a9"
+  },
+  {
+    "module": "fsa4480-i2c.ko",
+    "hard_dependencies": [
+      "qti-regmap-debugfs",
+      "ucsi_glink"
+    ],
+    "softdep": "",
+    "legacy_sha256": "3fed9438e3968e392c025d2260bde79ce230ba45973d93273b056ac56ca01c11"
+  },
+  {
+    "module": "gdsc-regulator.ko",
+    "hard_dependencies": [
+      "proxy-consumer",
+      "debug-regulator"
+    ],
+    "softdep": "",
+    "legacy_sha256": "cc00b5156ec00fbf00cc5c2089151cdb9214ea6377425df955e4155178c1b7d4"
+  },
+  {
+    "module": "gh_arm_drv.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "fb0ad00991d22324846b39d3d725130dc5c54068825a5d4a55e477ebadb28d28"
+  },
+  {
+    "module": "gh_cpusys_vm_mem_access.ko",
+    "hard_dependencies": [
+      "gh_rm_drv",
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "d95bdd1ebafba5a904d2250cc879ff1ff72fe983cb0fc14c8fd3c71fd0bdb241"
+  },
+  {
+    "module": "gh_dbl.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "05281a4baf7ba7b1037c6c0f6cd7e79580898a4084c3c4c5ff12af2e9059afa2"
+  },
+  {
+    "module": "gh_irq_lend.ko",
+    "hard_dependencies": [
+      "gh_rm_drv",
+      "gunyah_loader"
+    ],
+    "softdep": "",
+    "legacy_sha256": "53d8179cea07f62b1ebcd56da00eec8a0b051bd6dbab4ecb0072b529c333c6ad"
+  },
+  {
+    "module": "gh_mem_notifier.ko",
+    "hard_dependencies": [
+      "gh_rm_drv"
+    ],
+    "softdep": "",
+    "legacy_sha256": "a6363cb9d49ed36387b5370a8c58b32d693ed63c2b7662c28e1243413144a2bd"
+  },
+  {
+    "module": "gh_msgq.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "6e196d32718cbc64e13a7d1e5a569fc646d3784096b0d3663dc26f576c6dc8bd"
+  },
+  {
+    "module": "gh_rm_drv.ko",
+    "hard_dependencies": [
+      "gh_arm_drv",
+      "gh_dbl",
+      "gh_msgq"
+    ],
+    "softdep": "",
+    "legacy_sha256": "7cb8f84f0ba625c48cd0164c47a0c5c9bedbab2dcc087740594584a3b0d9fc00"
+  },
+  {
+    "module": "gpr_dlkm.ko",
+    "hard_dependencies": [
+      "q6_notifier_dlkm",
+      "snd_event_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "d8e96880ceb486327bb861b4cd33e828c24580f1cd1f39c8c40788be5dddd98f"
+  },
+  {
+    "module": "gunyah_loader.ko",
+    "hard_dependencies": [
+      "gh_rm_drv",
+      "qcom-scm",
+      "gh_msgq",
+      "mdt_loader"
+    ],
+    "softdep": "",
+    "legacy_sha256": "23eb36a7305f749030167af2cfe6fe55bdeccb5096c5b4a99b7a89645fa0ef52"
+  },
+  {
+    "module": "hdcp_qseecom_dlkm.ko",
+    "hard_dependencies": [
+      "smcinvoke_dlkm",
+      "qcom-scm",
+      "qseecom_proxy"
+    ],
+    "softdep": "",
+    "legacy_sha256": "385305f6859218e29f2b4988fd4384ddb2d06e5ff1ca5b140eaea9ff00c0d949"
+  },
+  {
+    "module": "hdmi_dlkm.ko",
+    "hard_dependencies": [
+      "msm_ext_display"
+    ],
+    "softdep": "",
+    "legacy_sha256": "c2865c14ae34a0b194abda83d8d7832f5a3369cdaba9b35f4e95a5a3d494aa3b"
+  },
+  {
+    "module": "hwid.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "ebdd7b6495fe689e84e01d6a567c4b3b2958a56352fc9376a43ca378c2396c8b"
+  },
+  {
+    "module": "iommu-logger.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "2a8f5863407c8b5326077d82765706d9722e5b3601cd786d63b7948ef92dd632"
+  },
+  {
+    "module": "llcc-qcom.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "c5d79809221886dd3a17d590d81076d76098cf7c538d6c62b3d7c39da74e152e"
+  },
+  {
+    "module": "lpass_bt_swr_dlkm.ko",
+    "hard_dependencies": [
+      "spf_core_dlkm",
+      "wcd_core_dlkm",
+      "snd_event_dlkm",
+      "swr_ctrl_dlkm"
+    ],
+    "softdep": "pre: bt_fm_swr",
+    "legacy_sha256": "6f5b6394b0202c1c4aeb4b77e6509503dd66c50e564750ab88f70a7f492f013c"
+  },
+  {
+    "module": "lpass_cdc_dlkm.ko",
+    "hard_dependencies": [
+      "spf_core_dlkm",
+      "snd_event_dlkm",
+      "qti-regmap-debugfs"
+    ],
+    "softdep": "",
+    "legacy_sha256": "87257ef333fc9b22bc0c8b43e8ab6b011c8740abc1eda999d3772b14718707ff"
+  },
+  {
+    "module": "lpass_cdc_rx_macro_dlkm.ko",
+    "hard_dependencies": [
+      "lpass_cdc_dlkm",
+      "wcd_core_dlkm",
+      "swr_ctrl_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "0dac637111b4ef7ea71069c74bc596992cc02c23b0cef86bf977f10ad70de51a"
+  },
+  {
+    "module": "lpass_cdc_tx_macro_dlkm.ko",
+    "hard_dependencies": [
+      "lpass_cdc_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "144ed345599418d4a72b0b32a7b6d105a486ddb0a91ce36da70b484be5b0d600"
+  },
+  {
+    "module": "lpass_cdc_va_macro_dlkm.ko",
+    "hard_dependencies": [
+      "wcd_core_dlkm",
+      "lpass_cdc_dlkm",
+      "swr_ctrl_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "f434155910f6b91f1df39fa506cabf8949a44482ef641345cb893fa4d1b34141"
+  },
+  {
+    "module": "lpass_cdc_wsa2_macro_dlkm.ko",
+    "hard_dependencies": [
+      "lpass_cdc_dlkm",
+      "wcd_core_dlkm",
+      "swr_ctrl_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "3841c868b19bcbc1cdd483a5efafcf15b1956035085453c37e01e1f899940507"
+  },
+  {
+    "module": "lpass_cdc_wsa_macro_dlkm.ko",
+    "hard_dependencies": [
+      "lpass_cdc_dlkm",
+      "wcd_core_dlkm",
+      "swr_ctrl_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "d0c253eae80908e3554ecc392c226c3ab146b501a1dd6e863ac3e15d290937c6"
+  },
+  {
+    "module": "machine_dlkm.ko",
+    "hard_dependencies": [
+      "spf_core_dlkm",
+      "audio_prm_dlkm",
+      "wcd_core_dlkm",
+      "sched-walt",
+      "socinfo",
+      "snd_event_dlkm",
+      "fsa4480-i2c",
+      "wcd_usbss_i2c",
+      "wcd937x_dlkm",
+      "wcd9378_dlkm",
+      "wcd939x_dlkm",
+      "wsa883x_dlkm",
+      "wsa884x_dlkm",
+      "lpass_cdc_dlkm",
+      "lpass_cdc_rx_macro_dlkm"
+    ],
+    "softdep": "pre: bt_fm_slim;pre: btfmcodec",
+    "legacy_sha256": "2eca31be1bad858fcb21a41924afea9e4e8d73c65756bcbc56b73cdbe6c1b6fa"
+  },
+  {
+    "module": "mbhc_dlkm.ko",
+    "hard_dependencies": [
+      "lpass_cdc_tx_macro_dlkm",
+      "wcd_usbss_i2c",
+      "fsa4480-i2c",
+      "wcd_core_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "f288fec470269e5db1d1e5d4f9131b07a19ed9e1945923018577eb33a5b254ea"
+  },
+  {
+    "module": "mdt_loader.ko",
+    "hard_dependencies": [
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "15aefd6f5ba08f5416f0cd4aa446b9c492e2f0db5f043e574e200973c88415ff"
+  },
+  {
+    "module": "mem_buf_dev.ko",
+    "hard_dependencies": [
+      "secure_buffer",
+      "gh_rm_drv",
+      "gh_mem_notifier"
+    ],
+    "softdep": "",
+    "legacy_sha256": "d432da293eaeaf5085ba3ba23b6a7afc7fc958a84204b2fbe758269f122560d6"
+  },
+  {
+    "module": "minidump.ko",
+    "hard_dependencies": [
+      "debug_symbol",
+      "smem",
+      "qcom_dma_heaps"
+    ],
+    "softdep": "",
+    "legacy_sha256": "2334c833027f5194b7c6fecbac006740a88c0883ede7a07ad89536fe3a352346"
+  },
+  {
+    "module": "msm-mmrm.ko",
+    "hard_dependencies": [
+      "clk-qcom"
+    ],
+    "softdep": "",
+    "legacy_sha256": "fdb03c0f7a00134d73951c572ee5ae55918ba486de02805481f4069d45cace9e"
+  },
+  {
+    "module": "msm_dma_iommu_mapping.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "d03110907b78f91daab3866566e34bf486ba599cfafec60a9c07474fc37e726c"
+  },
+  {
+    "module": "msm_drm.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging",
+      "drm_display_helper",
+      "hdcp_qseecom_dlkm",
+      "gh_rm_drv",
+      "gh_irq_lend",
+      "gh_mem_notifier",
+      "gh_msgq",
+      "altmode-glink",
+      "dwc3-msm",
+      "wcd_usbss_i2c",
+      "msm_ext_display",
+      "sync_fence",
+      "msm_hw_fence",
+      "llcc-qcom",
+      "panel_event_notifier",
+      "qcom-scm",
+      "qcom_va_minidump",
+      "pinctrl-msm",
+      "spmi-pmic-arb",
+      "msm-mmrm",
+      "qcom_rpmh",
+      "mem_buf_dev",
+      "qcom_iommu_util",
+      "msm_dma_iommu_mapping",
+      "smem",
+      "pm8941-pwrkey"
+    ],
+    "softdep": "",
+    "legacy_sha256": "1490f9e5f4d57cab5fcbbd8006b62d77afb744bbd6c160a75b53e87f3e4934f8"
+  },
+  {
+    "module": "msm_ext_display.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "ba82fffc81da2126923d835dfeafc6025a974c7309e14471d78d31af81da5857"
+  },
+  {
+    "module": "msm_hw_fence.ko",
+    "hard_dependencies": [
+      "gh_dbl",
+      "gh_rm_drv",
+      "gh_cpusys_vm_mem_access",
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "763207c51cd6afa6428fac8f0aa61028ce7ff67a0ae68330053e583efdeea894"
+  },
+  {
+    "module": "msm_kgsl.ko",
+    "hard_dependencies": [
+      "msm_sysstats",
+      "mem_buf_dev",
+      "clk-qcom",
+      "qcom-dcvs",
+      "secure_buffer",
+      "qcom-scm",
+      "mdt_loader",
+      "minidump",
+      "qcom_va_minidump",
+      "msm_hw_fence",
+      "socinfo",
+      "llcc-qcom",
+      "cmd-db",
+      "qcom_iommu_util",
+      "msm_performance",
+      "qcom_aoss",
+      "coresight"
+    ],
+    "softdep": "pre: arm_smmu nvmem_qfprom socinfo",
+    "legacy_sha256": "cfd88b8aa0fd2e5764b43469a8bc3076d5160224d18fc3185c4c559f9abfc60f"
+  },
+  {
+    "module": "msm_performance.ko",
+    "hard_dependencies": [
+      "qcom-pmu-lib",
+      "sched-walt",
+      "qcom_scmi_client"
+    ],
+    "softdep": "pre: qcom_scmi_client",
+    "legacy_sha256": "c70242fe426e879e22a9454d37c30a21f6ed503dff071d10a3451c77f353bf23"
+  },
+  {
+    "module": "msm_sysstats.ko",
+    "hard_dependencies": [
+      "qcom_dma_heaps"
+    ],
+    "softdep": "",
+    "legacy_sha256": "46182e86dcdd46e340c726f2897710c35e77e4f3aa7c4e996c133bc6f8d0d4b0"
+  },
+  {
+    "module": "nvmem_qfprom.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "d350a32a2561937eac814b5093df0ad0abe9ade29e90b4ef56942f8b0d216894"
+  },
+  {
+    "module": "oplus_afs_config.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "f389a07a443ed816672b7037fe324d4f0e786879614a860bf97a9a7d7914c788"
+  },
+  {
+    "module": "oplus_bsp_hybridswap_zram.ko",
+    "hard_dependencies": [
+      "zsmalloc",
+      "panel_event_notifier"
+    ],
+    "softdep": "",
+    "legacy_sha256": "ed238773036a0fbc084409085bef53d77336d6fa4764cf7dc1675935e3525996"
+  },
+  {
+    "module": "oplus_bsp_lz4k.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "4a746bb822450af2c81213c0a0ce1b747c08865018badd347edac8ee221b3a6b"
+  },
+  {
+    "module": "oplus_bsp_midas.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "7b26a96f81af8794f174ef58da6710705b680938d76f25062592b714916779e6"
+  },
+  {
+    "module": "oplus_bsp_schedtune.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "b5b418845d5f43cb66681aaff640585241edd188f47f6d9ba99895b5cb3d3b4f"
+  },
+  {
+    "module": "oplus_hans.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "9d6195655f3155cdbc1272e05181b65c37b26e7bc1df80380ff5c110dcaf25b1"
+  },
+  {
+    "module": "panel_event_notifier.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "3d13b05ede40e11282f7dd6121a5e3d46114e9d22a2eb94b8fbdf9767a54afd9"
+  },
+  {
+    "module": "pdr_interface.ko",
+    "hard_dependencies": [
+      "qmi_helpers",
+      "rproc_qcom_common"
+    ],
+    "softdep": "",
+    "legacy_sha256": "ea2799dbc4cd9f4c8215b2e8b72081b2de5f9e56a785c5fdc11fda4c1efb5ac3"
+  },
+  {
+    "module": "phy-generic.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "49079945162a98f65745f2afa941df80c3a24030d7c36de40184bf646536e2d4"
+  },
+  {
+    "module": "phy-msm-ssusb-qmp.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "bed9426b87ec3f3c4db206a47b143c387f2e31cdd527f988150fe3826f7faa8b"
+  },
+  {
+    "module": "pinctrl-msm.ko",
+    "hard_dependencies": [
+      "qcom-scm"
+    ],
+    "softdep": "pre: qcom-pdc",
+    "legacy_sha256": "d45ee2020a7de2a654f37142cb5cfa49dd877c2901e6bca641d87be0b20b0dbd"
+  },
+  {
+    "module": "pinctrl_lpi_dlkm.ko",
+    "hard_dependencies": [
+      "spf_core_dlkm",
+      "q6_notifier_dlkm",
+      "snd_event_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "6afcd54ce42046ea7ab2ec2253bfa4a7438c0c2de056531c4ad0f95b6934e863"
+  },
+  {
+    "module": "pm8941-pwrkey.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "4586654281ffd5a60c9bbcc03868e4c15706195e91e5ebd3899b73d778e80b9e"
+  },
+  {
+    "module": "pmic_glink.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging",
+      "rproc_qcom_common",
+      "pdr_interface"
+    ],
+    "softdep": "",
+    "legacy_sha256": "b90516740ad71608d2da81a611d747105536516b7597686690f8fdccc0684849"
+  },
+  {
+    "module": "proxy-consumer.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "668c32f584a9fd600932d0d7ceaa592a6406542929622c9eb787bbfd8772b69b"
+  },
+  {
+    "module": "q6_dlkm.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "3de5c819ed7b7ce1dc28211ab80966ee2ec9f68c8028dd0cf19edb09e8b8b64e"
+  },
+  {
+    "module": "q6_notifier_dlkm.ko",
+    "hard_dependencies": [
+      "q6_pdr_dlkm",
+      "rproc_qcom_common"
+    ],
+    "softdep": "pre: qcom_q6v5_pas",
+    "legacy_sha256": "9448304bdf3dea58b33a9390ce98a36c2fdb298f59ccfb331d1aeb9db840e05e"
+  },
+  {
+    "module": "q6_pdr_dlkm.ko",
+    "hard_dependencies": [
+      "pdr_interface"
+    ],
+    "softdep": "",
+    "legacy_sha256": "9daafb08c8f14d7b7e51b3709835cd7807784a037f49b1fabfbc7f1021d6de87"
+  },
+  {
+    "module": "qce50_dlkm.ko",
+    "hard_dependencies": [
+      "sps_drv"
+    ],
+    "softdep": "",
+    "legacy_sha256": "c34abeee3e2509c4deecb0ef23bc662309c52e33e9945cd074f461cee0cf29c0"
+  },
+  {
+    "module": "qcedev-mod_dlkm.ko",
+    "hard_dependencies": [
+      "qce50_dlkm",
+      "mem_buf_dev"
+    ],
+    "softdep": "",
+    "legacy_sha256": "3a5458e537240c0666e3ee901e74f725c9a877d4dab12d6ada6f6e4c27834b87"
+  },
+  {
+    "module": "qcom-cpufreq-hw.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "99ff527faaeb3774b4bb09ef6f1df47bc12074caeaca407247ac93d31c0b7199"
+  },
+  {
+    "module": "qcom-dcvs.ko",
+    "hard_dependencies": [
+      "dcvs_fp"
+    ],
+    "softdep": "",
+    "legacy_sha256": "030eb82fe8ad73d838e6048b080e6faffb94768686056283fc8d6b384af40157"
+  },
+  {
+    "module": "qcom-pdc.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging",
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "23dbb06b869dd3cd2649732d7b1602136853d6b53538dc6f9943ead40d3e9fd6"
+  },
+  {
+    "module": "qcom-pmu-lib.ko",
+    "hard_dependencies": [
+      "qcom_scmi_client",
+      "qcom_llcc_pmu"
+    ],
+    "softdep": "pre: qcom_scmi_client",
+    "legacy_sha256": "8f314d93a4d5862d89eb275f5932d6def9ece7d17cfb0ad5e8944ddc3d1564de"
+  },
+  {
+    "module": "qcom-scm.ko",
+    "hard_dependencies": [
+      "gh_rm_drv"
+    ],
+    "softdep": "",
+    "legacy_sha256": "916c17a04179303842b670a6d544905e46ffa0663833056ff43a1971191c2393"
+  },
+  {
+    "module": "qcom_aoss.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging"
+    ],
+    "softdep": "",
+    "legacy_sha256": "81434b5ee35f429a4ba81a0a97dff2b2fe3b32084062b81ff4f3b787faeddb75"
+  },
+  {
+    "module": "qcom_dma_heaps.ko",
+    "hard_dependencies": [
+      "mem_buf_dev",
+      "msm_dma_iommu_mapping",
+      "secure_buffer",
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "581f6b30d0593eb488b76ea6056aea1437ed2c0bf0200ba2a7c307e0e7adc949"
+  },
+  {
+    "module": "qcom_glink.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging"
+    ],
+    "softdep": "",
+    "legacy_sha256": "0fd4d0e16a129b2611511896835bcc694259d026fa13f128e3502f9fe32d6724"
+  },
+  {
+    "module": "qcom_glink_smem.ko",
+    "hard_dependencies": [
+      "smem",
+      "qcom_glink"
+    ],
+    "softdep": "",
+    "legacy_sha256": "a7d54d2cff27b7268564da323460428848bc69baf395fdfa0d6f7e7a1112208a"
+  },
+  {
+    "module": "qcom_hwspinlock.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "f831433f3582b2ad37204c7f5bdc65695be571bcad7d00bce3c5152f780c9a69"
+  },
+  {
+    "module": "qcom_iommu_util.ko",
+    "hard_dependencies": [
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "baae68adbcdff6be6691156d3507c5a5b2a1b4f8e4d8f9c68a3ffa9c4544820c"
+  },
+  {
+    "module": "qcom_ipc_logging.ko",
+    "hard_dependencies": [
+      "minidump"
+    ],
+    "softdep": "",
+    "legacy_sha256": "ffc23c73aba41245506b81dbb127163006901bb5eacadabb7cf4af63e6dcbb57"
+  },
+  {
+    "module": "qcom_llcc_pmu.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "9e5da6b1cbe3d3b4393e119ac54ff6f0a867e0b11a85fe3f2cb28e777ebcf671"
+  },
+  {
+    "module": "qcom_pil_info.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "c01854a8f56975b7c253b000347cb3df1b7109fff0e809ac4a633f5b465e9a77"
+  },
+  {
+    "module": "qcom_q6v5.ko",
+    "hard_dependencies": [
+      "qcom_sysmon",
+      "smem",
+      "rproc_qcom_common"
+    ],
+    "softdep": "",
+    "legacy_sha256": "c0bd8fb46233878b841509b4ce54321441b885b63dcba70b62c56da34ab86b41"
+  },
+  {
+    "module": "qcom_q6v5_pas.ko",
+    "hard_dependencies": [
+      "qcom-scm",
+      "qcom_aoss",
+      "qcom_q6v5",
+      "qcom_pil_info",
+      "rproc_qcom_common",
+      "qcom_sysmon",
+      "qcom_ramdump",
+      "mdt_loader",
+      "smem"
+    ],
+    "softdep": "",
+    "legacy_sha256": "cca6f04820362b98402b7326c5947606f0b81e8a40a25bdfd18be40c86eb486a"
+  },
+  {
+    "module": "qcom_ramdump.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "83d3e81ba953ac478dd8bb577d71f27c05b3172fe55967a1adf42948fad3e674"
+  },
+  {
+    "module": "qcom_rpmh.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging",
+      "cmd-db",
+      "crm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "fdc76adca4a07356e17139ea1365b8bb5e808ab939833ec50e2076ff5ce41ed0"
+  },
+  {
+    "module": "qcom_scmi_client.ko",
+    "hard_dependencies": [],
+    "softdep": "pre: qcom_scmi_vendor",
+    "legacy_sha256": "5b7359ebe9f15c919f22445bb9440a87f59108f4fb6448f94613bd3144316d68"
+  },
+  {
+    "module": "qcom_scmi_vendor.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "62a1f7938ec1ed3bbf38348b0d0155006c885c0f32ce4f92c593bb6a66a85fa1"
+  },
+  {
+    "module": "qcom_smd.ko",
+    "hard_dependencies": [
+      "smem"
+    ],
+    "softdep": "",
+    "legacy_sha256": "cdb2873cdd59fa392ac0a9af3ac2dcfe5f7dc8fa415f0303875b9059bf22eeee"
+  },
+  {
+    "module": "qcom_sysmon.ko",
+    "hard_dependencies": [
+      "qmi_helpers",
+      "rproc_qcom_common"
+    ],
+    "softdep": "",
+    "legacy_sha256": "4d8741ae3226c74feda19f3e77a03d1a9bc751637c521cca3af0030613b62a7e"
+  },
+  {
+    "module": "qcom_va_minidump.ko",
+    "hard_dependencies": [
+      "minidump"
+    ],
+    "softdep": "",
+    "legacy_sha256": "d303681e05bb99ea535143daf340b6ed5f093406df2e44e11fc85145140ae89a"
+  },
+  {
+    "module": "qcrypto-msm_dlkm.ko",
+    "hard_dependencies": [
+      "qce50_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "13898203f2a39b2f01d73f7925fb2a79434415443af8355bcb33813227bc2ba2"
+  },
+  {
+    "module": "qmi_helpers.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging"
+    ],
+    "softdep": "",
+    "legacy_sha256": "f6b87cc81b41dedc7fa2e146afe2f56f908fbe5d7b605c963a0bfc1bf77c6bfb"
+  },
+  {
+    "module": "qrng_dlkm.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "612640b937351df6e3839cd205aac5f6713befc8534ccdbc6737359543c02a41"
+  },
+  {
+    "module": "qseecom_dlkm.ko",
+    "hard_dependencies": [
+      "qcom-scm",
+      "mem_buf_dev"
+    ],
+    "softdep": "",
+    "legacy_sha256": "b706eadde10d30788ddd407fdc2d4f3885a0bbcb42c655da867f92bce77f6a66"
+  },
+  {
+    "module": "qseecom_proxy.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "cca58a5ed192bbbd5f15347c02d099df0e830e50de05fc1056e51624e98d1d49"
+  },
+  {
+    "module": "qti-regmap-debugfs.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "238124ef456a57cef06a895e0a32c8bf38fc2a34a139d567eb3bf8dab457501d"
+  },
+  {
+    "module": "qti_battery_charger.ko",
+    "hard_dependencies": [
+      "pmic_glink",
+      "panel_event_notifier"
+    ],
+    "softdep": "",
+    "legacy_sha256": "91d709357cecda54ea8088245d96aa9f143d14580c50a878929824edf0a4b8ce"
+  },
+  {
+    "module": "redriver.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "87312bafe5d4f2f3d21c27fa95dd69ad02a4c6a2960aa3ca80a589c323343548"
+  },
+  {
+    "module": "repeater.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "fb14adbd383fda4eee8d07a1f38351423b639f46ca44ba04e7c2bd359d8c54a6"
+  },
+  {
+    "module": "rproc_qcom_common.ko",
+    "hard_dependencies": [
+      "qcom_aoss",
+      "smem",
+      "qcom_glink_smem",
+      "qcom_glink",
+      "qcom_smd"
+    ],
+    "softdep": "",
+    "legacy_sha256": "9a93f247dd9772da6916429bf185381b48b16223068999b692615b5f0dc41b53"
+  },
+  {
+    "module": "sched-walt.ko",
+    "hard_dependencies": [
+      "qcom-cpufreq-hw"
+    ],
+    "softdep": "",
+    "legacy_sha256": "9ba5709fab0c222a6e68a57213f2b7bbbf0be82bc4fa31058eeca4c582a5a2c0"
+  },
+  {
+    "module": "sdca_registers_dlkm.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "22c26d6afd89aab253ce6abd8a375ed5bc7be43937c1abb8e2a168c0fb813629"
+  },
+  {
+    "module": "secure_buffer.ko",
+    "hard_dependencies": [
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "90fad80bca62548bd40f0e7ea5d182af5f69bd86ddd488b1a6cb2387c91ef97f"
+  },
+  {
+    "module": "smcinvoke_dlkm.ko",
+    "hard_dependencies": [
+      "qseecom_proxy",
+      "qcom-scm",
+      "mem_buf_dev"
+    ],
+    "softdep": "",
+    "legacy_sha256": "4f24e5c3226e6a5e678fc5252c985c8d1879b5295c5a371f4c9d4ed47bc4318d"
+  },
+  {
+    "module": "smem.ko",
+    "hard_dependencies": [
+      "qcom_hwspinlock"
+    ],
+    "softdep": "pre: qcom_hwspinlock",
+    "legacy_sha256": "2f10ee292a4d92c1ef82dd4385e2e3e9a6890a1453d7c05a38ac9e2536be521d"
+  },
+  {
+    "module": "smmu_proxy_dlkm.ko",
+    "hard_dependencies": [
+      "smcinvoke_dlkm",
+      "mem_buf_dev",
+      "gh_msgq",
+      "qcom_dma_heaps"
+    ],
+    "softdep": "",
+    "legacy_sha256": "b50e7843072c1785f2401960d9ce26a378ea9ecf77b285f0f16b9c81348e3dfb"
+  },
+  {
+    "module": "snd_event_dlkm.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "1f9ed43d41d7f83c72ac853ec1bfa2ff7e35685d735fd7b3bfdd67fbe6f1d933"
+  },
+  {
+    "module": "socinfo.ko",
+    "hard_dependencies": [
+      "smem"
+    ],
+    "softdep": "",
+    "legacy_sha256": "a198384068a3cb9949d48017e0c67e3ca529979897cc7ba99c3567f4a0615ded"
+  },
+  {
+    "module": "spf_core_dlkm.ko",
+    "hard_dependencies": [
+      "gpr_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "4fcd625224d0bfc94abe78363fa669940ac0c3d88b4ba05707ece1e4a08d0503"
+  },
+  {
+    "module": "spmi-pmic-arb.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "63ce11a56378937cd1a4eed876170c5056d1c113363dfdfd9e7b0ff238314319"
+  },
+  {
+    "module": "sps_drv.ko",
+    "hard_dependencies": [
+      "qcom_ipc_logging"
+    ],
+    "softdep": "",
+    "legacy_sha256": "0e7857458bca47d12bc10afbb658159aeaa11ed21012a0489919e1917ea08c94"
+  },
+  {
+    "module": "stub_dlkm.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "30a76e4ca0ec43f3e0220662dad3367a5b5a27407d68c131c40dbd5ca407a369"
+  },
+  {
+    "module": "swr_ctrl_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm",
+      "spf_core_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "24dd490666be6f5bef4a9575b11a65db099e8a9d84e08443628d7a1cf6856cb4"
+  },
+  {
+    "module": "swr_dlkm.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "efc3dfd75229e3d58ff00e6ddd6f09b6e194843de1ee5c0b362ee9b6c23b13f0"
+  },
+  {
+    "module": "swr_dmic_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm",
+      "wcd939x_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "ef7238424e4a0879a75ff4727ada9f907ab9ee00a787a3c2860d1ba1ee75e5c0"
+  },
+  {
+    "module": "swr_haptics_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm",
+      "qti_battery_charger"
+    ],
+    "softdep": "",
+    "legacy_sha256": "c0bb9649b2a04723dfc4c53fd247f5b7d6f01504a771b59ed30ed3b12048d200"
+  },
+  {
+    "module": "sync_fence.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "d8bdb90dac11a4a793e3fe8c4ab861d0d8b6a890a53cf8ae3006655a3a54bf5f"
+  },
+  {
+    "module": "tmecom-intf.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "a7273fde963dd209248928178a48c29de8959d96bc1dce84575414332ab93bed"
+  },
+  {
+    "module": "tz_log_dlkm.ko",
+    "hard_dependencies": [
+      "tmecom-intf",
+      "qcom-scm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "59390fadb1d5338ca1ac06abfeddf27f571d36afb33a4b3afd42c21b2ad72ffc"
+  },
+  {
+    "module": "ucsi_glink.ko",
+    "hard_dependencies": [
+      "pmic_glink",
+      "qcom_ipc_logging"
+    ],
+    "softdep": "",
+    "legacy_sha256": "b4a54280da8f2b61f22e3ef64364a5d3572bcc77a2e10bb3adf4e8faa3e66f83"
+  },
+  {
+    "module": "wcd9378_dlkm.ko",
+    "hard_dependencies": [
+      "wcd_core_dlkm",
+      "swr_dlkm",
+      "qti-regmap-debugfs",
+      "wcd9xxx_dlkm",
+      "sdca_registers_dlkm",
+      "mbhc_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "feb368a0ac5b19c86d37b2de275b0db9ba26f3e2b1b08a3e9c1230d4828f4d19"
+  },
+  {
+    "module": "wcd9378_slave_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "635a01b639cb79b75eaef67a0f03335c7589f4342220c3369b43f0429da1469e"
+  },
+  {
+    "module": "wcd937x_dlkm.ko",
+    "hard_dependencies": [
+      "wcd_core_dlkm",
+      "swr_dlkm",
+      "qti-regmap-debugfs",
+      "wcd9xxx_dlkm",
+      "mbhc_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "894eeef9cde957149337bf463a6d1dc2df816acbcdec354f33fd018f007d2644"
+  },
+  {
+    "module": "wcd937x_slave_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "f8b0eefdb3647f2e85b617c2e7ebb6cd395a122e3fdcda28f1320bef5826935d"
+  },
+  {
+    "module": "wcd938x_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm",
+      "wcd_core_dlkm",
+      "qti-regmap-debugfs",
+      "wcd9xxx_dlkm",
+      "mbhc_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "313c29ab61e8b9b860b23987bccc59869925cd5ef18d3688b62cc6ace82a5d56"
+  },
+  {
+    "module": "wcd938x_slave_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "31669a0122ba174e7bbf94c819de1523bce98b94e4425eb745451637dc0aed18"
+  },
+  {
+    "module": "wcd939x_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm",
+      "wcd_core_dlkm",
+      "wcd_usbss_i2c",
+      "qti-regmap-debugfs",
+      "wcd9xxx_dlkm",
+      "mbhc_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "11771e69cbd1b8975ab5be6dc8142617c654f9297633579b53a5b39727bcc472"
+  },
+  {
+    "module": "wcd939x_slave_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "83a859024aa3bcfedfe92ddda307b6fd173fd349a79cab5d0d07b466e539d57e"
+  },
+  {
+    "module": "wcd9xxx_dlkm.ko",
+    "hard_dependencies": [
+      "audio_prm_dlkm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "81056600176df4f1e8419ded1053017a766d2fc27f12607b5911ecb3ca1cb078"
+  },
+  {
+    "module": "wcd_core_dlkm.ko",
+    "hard_dependencies": [
+      "pinctrl-msm"
+    ],
+    "softdep": "",
+    "legacy_sha256": "ac7eaa38efbd598ce87ef2517768007032cc9e347d6a20921651cd775a4e2620"
+  },
+  {
+    "module": "wcd_usbss_i2c.ko",
+    "hard_dependencies": [
+      "ucsi_glink",
+      "qti-regmap-debugfs"
+    ],
+    "softdep": "",
+    "legacy_sha256": "7454d923d1757ef67e85fe799c426457f17fe8e4c289e6a884953bf2130fc2a1"
+  },
+  {
+    "module": "wsa883x_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm",
+      "wcd_core_dlkm",
+      "qti-regmap-debugfs"
+    ],
+    "softdep": "",
+    "legacy_sha256": "2a61c757679c82516d2855a177c65cf7a26210ad75831b8b1964015eb6029ccf"
+  },
+  {
+    "module": "wsa884x_dlkm.ko",
+    "hard_dependencies": [
+      "swr_dlkm",
+      "wcd_core_dlkm",
+      "qti-regmap-debugfs"
+    ],
+    "softdep": "",
+    "legacy_sha256": "a1902aba16253295b7c68566e00f325b31c9acec993021f0fa2a520fedc6fc6c"
+  },
+  {
+    "module": "zsmalloc.ko",
+    "hard_dependencies": [],
+    "softdep": "",
+    "legacy_sha256": "dbadc092cc1d690ef9de623139789f9c08599cc363b335213cac6dc7b610e09f"
+  }
+]
