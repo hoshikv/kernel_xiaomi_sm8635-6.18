@@ -13,7 +13,7 @@ and [the compatibility boundaries](docs/COMPATIBILITY.md).
 | `patches/` | Ordered review queues, initially empty |
 | `manifests/` | Local repo manifest overlay for a Kleaf workspace |
 | `scripts/` | Snapshot verification, config/Kconfig audit and baseline build entry point |
-| `reports/` | Audit outputs; generated reports are also CI artifacts |
+| `reports/` | Initial audit outputs; new CI reports are preserved in job logs |
 | `ci/` | Full-history upstream importer |
 
 Run from the kernel checkout:

@@ -1,10 +1,16 @@
 name: Peridot port structure and source audit
 on:
   workflow_dispatch:
+    inputs:
+      upload_artifact:
+        description: Also upload reports as an Actions artifact (requires available storage quota)
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
       - porting/**
+      - '!porting/reports/**'
       - .github/workflows/port-audit.yml
       - README.peridot.md
   pull_request:
@@ -30,8 +36,11 @@ jobs:
           python3 porting/scripts/audit.py --kernel-tree . --output porting/reports/generated
           cat porting/reports/generated/summary.md >> "$GITHUB_STEP_SUMMARY"
       - name: Upload migration evidence
+        if: github.event_name == 'workflow_dispatch' && inputs.upload_artifact
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: peridot-port-audit
           path: porting/reports/generated/
           retention-days: 30
+      - name: Preserve complete reports in job logs
+        run: python3 porting/scripts/log-reports.py porting/reports/generated
