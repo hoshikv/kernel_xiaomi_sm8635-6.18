@@ -1,0 +1,16 @@
+phase,subsystem,legacy_source,initial_status,required_evidence
+1,SoC clocks/pinctrl/interconnect,kernel:drivers/clk/qcom + drivers/pinctrl/qcom + drivers/interconnect/qcom,not_ported,Cliffs register and DT binding mapping
+1,SCM/SMEM/RPMh/PMIC,kernel:drivers/firmware + drivers/soc/qcom + drivers/spmi + drivers/regulator,not_ported,firmware calls and power-domain dependencies
+1,SMMU and DMA heaps,kernel:drivers/iommu + drivers/dma-buf,not_ported,secure memory mapping and DMA lifetime
+1,UFS and inline encryption,kernel:drivers/ufs + drivers/phy/qualcomm + block,not_ported,storage link and FBE/ICE key handling
+2,USB recovery and diagnostics,kernel:drivers/usb + drivers/phy,not_ported,serial/ADB recovery and pstore capture
+3,Secure execution,vendor:qcom/opensource/securemsm-kernel,not_ported,SCM exports and firmware interfaces
+3,GPU KGSL,vendor:qcom/opensource/graphics-kernel,not_ported,KGSL UAPI SMMU and hardware-fence dependency closure
+3,Display,vendor:qcom/opensource/display-drivers,not_ported,DRM API panel DT and secure display dependency closure
+3,Multimedia resource managers,vendor:qcom/opensource/mm-drivers + mm-sys-kernel + mmrm-driver + synx-kernel,not_ported,DMA fences resource votes and export compatibility
+4,Touch fingerprint haptics,vendor:qcom/opensource/touch-drivers + fingerprint + xiaomi/drivers,not_ported,Peridot GPIO regulators IRQ and userspace interfaces
+4,Audio and DSP,vendor:qcom/opensource/audio-kernel + dsp-kernel,not_ported,ASoC DSP firmware and SoundWire dependencies
+4,Camera video EVA,vendor:qcom/opensource/camera-kernel + video-driver + eva-kernel,not_ported,V4L2 DMA heaps firmware and resource dependencies
+4,WLAN Bluetooth modem data,vendor:qcom/opensource/wlan + bt-kernel + dataipa + datarmnet + datarmnet-ext,not_ported,remoteproc transport firmware and network API compatibility
+4,Charger thermal sensors,kernel power/thermal + vendor:xiaomi/drivers,not_ported,actual board charging limits sensors and thermal policy
+5,Custom scheduler and tuning,legacy gki/peridot config custom options,deferred,stable boot and hardware before BORE ADIOS Kprofiles or OPlus tuning

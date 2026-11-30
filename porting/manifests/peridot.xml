@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Apply as .repo/local_manifests/peridot.xml after initializing ACK. -->
+  <remote name="peridot-private" fetch="https://github.com/" />
+  <remove-project name="kernel/common" />
+  <project name="hoshikv/kernel_xiaomi_sm8635-6.18" path="common"
+           remote="peridot-private" revision="refs/heads/main" />
+</manifest>

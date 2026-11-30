@@ -1,0 +1,30 @@
+Kernel release : 6.1.175-android14-11-ga3b9c44908dd-ab13320413
+Vermagic       : 6.1.175-android14-11-ga3b9c44908dd-ab13320413 SMP preempt mod_unload modversions aarch64
+Architecture   : arm64
+Platform       : peridot / SM8635 / pineapple
+Toolchain      : clang 17.0.6 (clang+llvm-17.0.6-x86_64-linux-gnu-ubuntu-22.04)
+Kernel HEAD    : 4239b9ae87f7f82028acdd0508a4f5a9a3ab5fe1
+Kernel source  : https://github.com/hoshikv/kernel_xiaomi_sm8635
+
+Module sources : source/modules @ 90291d4, display @ 33f5bf4,
+                 frameboost @ 0c669ff, hybridswap @ 1da9614,
+                 OPMD @ 1377c13
+Source package : SOURCE.md, source/, patches/
+
+Modules        : 143 .ko
+Metadata       : 14 files
+Load entries   : 143 (topological, 0 violations)
+Dep entries    : 143
+Depmod         : clean
+
+Key hashes
+----------
+msm_kgsl.ko          3006776  cfd88b8aa0fd2e5764b43469a8bc3076d5160224d18fc3185c4c559f9abfc60f
+msm_drm.ko           5058512  1490f9e5f4d57cab5fcbbd8006b62d77afb744bbd6c160a75b53e87f3e4934f8
+msm_hw_fence.ko       257560  763207c51cd6afa6428fac8f0aa61028ce7ff67a0ae68330053e583efdeea894
+hdcp_qseecom_dlkm.ko   88248  385305f6859218e29f2b4988fd4384ddb2d06e5ff1ca5b140eaea9ff00c0d949
+msm_ext_display.ko     27608  ba82fffc81da2126923d835dfeafc6025a974c7309e14471d78d31af81da5857
+sync_fence.ko          41376  d8bdb90dac11a4a793e3fe8c4ab861d0d8b6a890a53cf8ae3006655a3a54bf5f
+msm-mmrm.ko           101136  fdb03c0f7a00134d73951c572ee5ae55918ba486de02805481f4069d45cace9e
+
+Assembled      : 2026-11-23

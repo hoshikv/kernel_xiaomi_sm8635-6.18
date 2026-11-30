@@ -11,7 +11,11 @@ Destination: **hoshikv/kernel_xiaomi_sm8635-6.18**, private.
 * `main`: device port work, based directly on that upstream commit.
 * `import-control`: bootstrap workflow, separate from Linux history.
 
-The 6.1 kernel and vendor sources are read-only references. Their commits will
-be pinned in `porting/sources.lock.json`. Existing 6.1 binary modules cannot
+Start with [the port workspace](porting/README.md),
+[the staged port plan](porting/docs/PORTING.md), and
+[the pinned sources](porting/sources.lock.json).
+
+The 6.1 kernel and vendor sources are read-only references. Their commits are
+pinned in `porting/sources.lock.json`. Existing 6.1 binary modules cannot
 serve as a validated 6.18 module set. No flashable image is produced at this
 stage.

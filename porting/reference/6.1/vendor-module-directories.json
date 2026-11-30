@@ -1,0 +1,26 @@
+{
+  "source": "peridot_vendor_modules_6_1",
+  "commit": "90291d4e7c932bda0a66563f739d77ca16e093b2",
+  "directories": [
+    "qcom/opensource/audio-kernel",
+    "qcom/opensource/bt-kernel",
+    "qcom/opensource/camera-kernel",
+    "qcom/opensource/dataipa",
+    "qcom/opensource/datarmnet-ext",
+    "qcom/opensource/datarmnet",
+    "qcom/opensource/display-drivers",
+    "qcom/opensource/dsp-kernel",
+    "qcom/opensource/eva-kernel",
+    "qcom/opensource/fingerprint",
+    "qcom/opensource/graphics-kernel",
+    "qcom/opensource/mm-drivers",
+    "qcom/opensource/mm-sys-kernel",
+    "qcom/opensource/mmrm-driver",
+    "qcom/opensource/securemsm-kernel",
+    "qcom/opensource/spu-kernel",
+    "qcom/opensource/synx-kernel",
+    "qcom/opensource/touch-drivers",
+    "qcom/opensource/video-driver",
+    "qcom/opensource/wlan"
+  ]
+}

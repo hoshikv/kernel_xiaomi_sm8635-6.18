@@ -1,0 +1,37 @@
+name: Peridot port structure and source audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - porting/**
+      - .github/workflows/port-audit.yml
+      - README.peridot.md
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate source pins and snapshots
+        run: python3 porting/scripts/validate.py
+      - name: Check audit parser behavior
+        run: python3 -m unittest discover -s porting/tests -v
+      - name: Check shell syntax
+        run: bash -n porting/ci/import-upstream.sh porting/scripts/build-baseline.sh
+      - name: Audit target Kconfig and board DTS against pinned 6.1 references
+        run: |
+          python3 porting/scripts/audit.py --kernel-tree . --output porting/reports/generated
+          cat porting/reports/generated/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload migration evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: peridot-port-audit
+          path: porting/reports/generated/
+          retention-days: 30
