@@ -61,6 +61,11 @@ Qualcomm regmap/controller layer.
 
 ## Voltage-voting contract and failure behavior
 
+The follow-up [ARC provider assessment](ARC-PROVIDER-ASSESSMENT.md) resolves the
+exact legacy source, observed live supply chain, RSC topology mismatch, shared
+client aggregation and provider handoff requirements. No ARC provider was
+short-ported while those platform contracts remain unresolved.
+
 `vdd-class.c` aggregates per-level votes for a single regulator per rail. The
 Cliffs controller owns CX and MX classes and a clock may require either rail
 or both. `vdd-level.h` retains the pinned downstream ARC levels:

@@ -1,0 +1,2630 @@
+{
+  "dtb_sha256": "dfa8bcbd394d94f8e56f9f76f9a58c636406e5ec55f9c1054c61177f0ee3d1af",
+  "matched_driver_sha256": {
+    "drivers/clk/clk-fixed-rate.c": "dbccbf5193cdef69443864d745fd7d026341d6bc66c2491012bef2fd3ec837c4",
+    "drivers/clk/qcom/gcc-cliffs.c": "56a3072f50e4de4b2ca542d3005b8120ce4ef56e4dacea177e663604b7e8d050",
+    "drivers/clk/ti/clk.c": "746e21f458c1bc2d277811251a9c1c1f5248dd247fccdd5425fa21351bfc08e2",
+    "drivers/clocksource/arm_arch_timer.c": "0613e2f5d21a736e98fb993db17e8db5c8e050b813c59035fb5bd4a696dd7ead",
+    "drivers/cpuidle/cpuidle-psci-domain.c": "22152f994c8ae565396e8be54c287de690bf0e8bcd34791d6a7cba6c99e144b8",
+    "drivers/firmware/psci/psci.c": "3e097697618c4af475bc3442aea6cd58ea33cc9d92e1d0c876e95a31d6f9466e",
+    "drivers/iommu/arm/arm-smmu/arm-smmu-qcom.c": "4ea6fd76bcc1c30dae42ca4a9bfa887cb18337133a328a542174cae05796226e",
+    "drivers/irqchip/irq-gic-v3-its-fsl-mc-msi.c": "0fde7ff736635d6f9bd6df8a4b6b3083bb831fa11ccadfe37c96ed64cfcf6753",
+    "drivers/irqchip/irq-gic-v3-its.c": "0686b537ddf5754e92d8954a58f2575fb9b6d04b633b374d704185bcd1aa0bde",
+    "drivers/irqchip/irq-gic-v3.c": "d8b7937cee163e1a0bab9619dcf9f316d1c849e11846ad6011cbc93d61d60c46",
+    "drivers/of/platform.c": "5c670486e3ec04cfe976d40b3cd4758c2ae2abe2176551cba0a8b7b75a1a3c85",
+    "drivers/pinctrl/qcom/pinctrl-cliffs.c": "f80d2183e209765ac411b7e7799a95d66d5063f3d4106f2c92c0c3bf782b5aff",
+    "drivers/soc/qcom/cmd-db.c": "e6082231f11d6e85f663840ea40d4fdba36d41b76683fcdabadd002681f92f2f",
+    "drivers/soc/qcom/qcom_aoss.c": "224ef035730e9cb25cac99baa37e1c15bbd351e0a3bcf9897a7cfaf4e8ee67cb",
+    "drivers/soc/qcom/rpmh-rsc.c": "2b684127b60e9ce437b844a75145371f3898509a50f2543f2000c4d2a70fcb7d",
+    "drivers/soc/qcom/smem.c": "f3218c42f54746e59fc55658c33ef0a6a5a7c7ca80b423a1d35788c2332f24ab",
+    "drivers/spmi/spmi-pmic-arb.c": "609b9bc2dbf1f877ba6fb45e9717070d831d5f5eda5a78158d8cb250c95749be",
+    "drivers/ufs/host/ufs-qcom.c": "471b37bf18a5cde34ced3885a1a70a160a5897a62c4601d05338b3f4e14b1b2d",
+    "drivers/usb/dwc3/core.c": "86029d684206144d1e0ce8dae6b5727dfef887b510da2bc3d44f548bf9a9286f",
+    "drivers/usb/phy/phy-generic.c": "80a16370036fae7a8fb64aa01968a233728bdf35bb702c52b14c943fff3951d1"
+  },
+  "rows": [
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@0"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@100"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@200"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@300"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@400"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@500"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@600"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu",
+      "compatible": [
+        "qcom,kryo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/cpus.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+      ],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {
+        "qcom,kryo": [
+          "Documentation/devicetree/bindings/arm/cpus.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml"
+        ]
+      },
+      "path": "/cpus/cpu@700"
+    },
+    {
+      "available_in_tree": true,
+      "category": "firmware-shared-memory",
+      "compatible": [
+        "qcom,cmd-db"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/of/platform.c",
+        "drivers/soc/qcom/cmd-db.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/reserved-memory/qcom,cmd-db.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,cmd-db": [
+          "drivers/of/platform.c",
+          "drivers/soc/qcom/cmd-db.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,cmd-db": [
+          "Documentation/devicetree/bindings/reserved-memory/qcom,cmd-db.yaml"
+        ]
+      },
+      "path": "/reserved-memory/aop_cmd_db_region@81c60000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "firmware-shared-memory",
+      "compatible": [
+        "qcom,smem"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/of/platform.c",
+        "drivers/soc/qcom/smem.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/net/qcom,ipa.yaml",
+        "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml",
+        "Documentation/devicetree/bindings/soc/qcom/qcom,smem.yaml",
+        "Documentation/devicetree/bindings/soc/qcom/qcom,smp2p.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,smem": [
+          "drivers/of/platform.c",
+          "drivers/soc/qcom/smem.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,smem": [
+          "Documentation/devicetree/bindings/net/qcom,ipa.yaml",
+          "Documentation/devicetree/bindings/opp/opp-v2-kryo-cpu.yaml",
+          "Documentation/devicetree/bindings/soc/qcom/qcom,smem.yaml",
+          "Documentation/devicetree/bindings/soc/qcom/qcom,smp2p.yaml"
+        ]
+      },
+      "path": "/reserved-memory/smem_region@81d00000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmu-v500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/anoc_1_qtb@16f1000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/anoc_2_qtb@171a000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/cam_hf_qtb@14d2000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/lpass_qtb@7b3000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/mdp_hf_qtb@14d0000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/nsp_qtb@7d3000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/pcie_qtb@16cd000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/apps-smmu@15000000/sf_qtb@1451000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,cliffs-debugcc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/clock-controller@0"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,cliffs-gcc",
+        "syscon"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/qcom/gcc-cliffs.c"
+      ],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,cliffs-gcc": [
+          "drivers/clk/qcom/gcc-cliffs.c"
+        ]
+      },
+      "literal_schema_mentions": {},
+      "path": "/soc/clock-controller@100000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,pineapple-tcsrcc",
+        "syscon"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/clock-controller@1f40000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,cliffs-gpucc",
+        "syscon"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/clock-controller@3d90000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,cliffs-videocc",
+        "syscon"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/clock-controller@aaf0000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,cliffs-camcc",
+        "syscon"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/clock-controller@ade0000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,cliffs-dispcc",
+        "syscon"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/clock-controller@af00000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "fixed-clock"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/clk-fixed-rate.c",
+        "drivers/clk/ti/clk.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+        "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+        "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+        "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+        "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+        "Documentation/devicetree/bindings/clock/calxeda.yaml",
+        "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+        "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+        "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+        "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+        "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+        "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+        "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+        "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+        "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+        "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+        "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+        "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+        "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+        "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+        "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+        "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "fixed-clock": [
+          "drivers/clk/clk-fixed-rate.c",
+          "drivers/clk/ti/clk.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "fixed-clock": [
+          "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+          "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+          "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+          "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+          "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+          "Documentation/devicetree/bindings/clock/calxeda.yaml",
+          "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+          "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+          "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+          "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+          "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+          "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+          "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+          "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+          "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+          "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+          "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+          "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+          "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+          "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+          "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+          "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+        ]
+      },
+      "path": "/soc/clocks/pcie_0_pipe_clk"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "fixed-clock"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/clk-fixed-rate.c",
+        "drivers/clk/ti/clk.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+        "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+        "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+        "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+        "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+        "Documentation/devicetree/bindings/clock/calxeda.yaml",
+        "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+        "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+        "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+        "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+        "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+        "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+        "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+        "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+        "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+        "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+        "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+        "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+        "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+        "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+        "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+        "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "fixed-clock": [
+          "drivers/clk/clk-fixed-rate.c",
+          "drivers/clk/ti/clk.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "fixed-clock": [
+          "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+          "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+          "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+          "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+          "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+          "Documentation/devicetree/bindings/clock/calxeda.yaml",
+          "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+          "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+          "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+          "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+          "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+          "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+          "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+          "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+          "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+          "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+          "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+          "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+          "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+          "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+          "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+          "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+        ]
+      },
+      "path": "/soc/clocks/sleep_clk"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "fixed-clock"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/clk-fixed-rate.c",
+        "drivers/clk/ti/clk.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+        "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+        "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+        "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+        "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+        "Documentation/devicetree/bindings/clock/calxeda.yaml",
+        "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+        "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+        "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+        "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+        "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+        "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+        "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+        "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+        "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+        "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+        "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+        "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+        "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+        "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+        "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+        "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "fixed-clock": [
+          "drivers/clk/clk-fixed-rate.c",
+          "drivers/clk/ti/clk.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "fixed-clock": [
+          "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+          "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+          "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+          "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+          "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+          "Documentation/devicetree/bindings/clock/calxeda.yaml",
+          "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+          "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+          "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+          "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+          "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+          "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+          "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+          "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+          "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+          "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+          "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+          "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+          "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+          "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+          "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+          "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+        ]
+      },
+      "path": "/soc/clocks/ufs_phy_rx_symbol_0_clk"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "fixed-clock"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/clk-fixed-rate.c",
+        "drivers/clk/ti/clk.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+        "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+        "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+        "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+        "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+        "Documentation/devicetree/bindings/clock/calxeda.yaml",
+        "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+        "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+        "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+        "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+        "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+        "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+        "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+        "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+        "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+        "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+        "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+        "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+        "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+        "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+        "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+        "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "fixed-clock": [
+          "drivers/clk/clk-fixed-rate.c",
+          "drivers/clk/ti/clk.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "fixed-clock": [
+          "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+          "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+          "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+          "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+          "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+          "Documentation/devicetree/bindings/clock/calxeda.yaml",
+          "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+          "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+          "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+          "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+          "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+          "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+          "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+          "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+          "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+          "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+          "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+          "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+          "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+          "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+          "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+          "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+        ]
+      },
+      "path": "/soc/clocks/ufs_phy_rx_symbol_1_clk"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "fixed-clock"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/clk-fixed-rate.c",
+        "drivers/clk/ti/clk.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+        "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+        "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+        "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+        "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+        "Documentation/devicetree/bindings/clock/calxeda.yaml",
+        "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+        "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+        "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+        "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+        "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+        "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+        "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+        "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+        "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+        "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+        "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+        "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+        "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+        "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+        "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+        "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "fixed-clock": [
+          "drivers/clk/clk-fixed-rate.c",
+          "drivers/clk/ti/clk.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "fixed-clock": [
+          "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+          "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+          "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+          "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+          "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+          "Documentation/devicetree/bindings/clock/calxeda.yaml",
+          "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+          "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+          "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+          "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+          "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+          "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+          "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+          "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+          "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+          "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+          "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+          "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+          "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+          "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+          "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+          "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+        ]
+      },
+      "path": "/soc/clocks/ufs_phy_tx_symbol_0_clk"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "fixed-clock"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/clk-fixed-rate.c",
+        "drivers/clk/ti/clk.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+        "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+        "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+        "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+        "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+        "Documentation/devicetree/bindings/clock/calxeda.yaml",
+        "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+        "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+        "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+        "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+        "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+        "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+        "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+        "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+        "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+        "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+        "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+        "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+        "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+        "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+        "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+        "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "fixed-clock": [
+          "drivers/clk/clk-fixed-rate.c",
+          "drivers/clk/ti/clk.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "fixed-clock": [
+          "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+          "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+          "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+          "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+          "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+          "Documentation/devicetree/bindings/clock/calxeda.yaml",
+          "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+          "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+          "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+          "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+          "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+          "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+          "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+          "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+          "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+          "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+          "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+          "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+          "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+          "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+          "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+          "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+        ]
+      },
+      "path": "/soc/clocks/usb3_phy_wrapper_gcc_usb30_pipe_clk"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "fixed-clock"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clk/clk-fixed-rate.c",
+        "drivers/clk/ti/clk.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+        "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+        "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+        "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+        "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+        "Documentation/devicetree/bindings/clock/calxeda.yaml",
+        "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+        "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+        "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+        "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+        "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+        "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+        "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+        "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+        "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+        "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+        "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+        "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+        "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+        "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+        "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+        "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+        "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+        "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "fixed-clock": [
+          "drivers/clk/clk-fixed-rate.c",
+          "drivers/clk/ti/clk.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "fixed-clock": [
+          "Documentation/devicetree/bindings/arm/altera/socfpga-clk-manager.yaml",
+          "Documentation/devicetree/bindings/arm/calxeda/hb-sregs.yaml",
+          "Documentation/devicetree/bindings/clock/apple,nco.yaml",
+          "Documentation/devicetree/bindings/clock/baikal,bt1-ccu-pll.yaml",
+          "Documentation/devicetree/bindings/clock/brcm,iproc-clocks.yaml",
+          "Documentation/devicetree/bindings/clock/calxeda.yaml",
+          "Documentation/devicetree/bindings/clock/canaan,k210-clk.yaml",
+          "Documentation/devicetree/bindings/clock/fixed-clock.yaml",
+          "Documentation/devicetree/bindings/clock/idt,versaclock5.yaml",
+          "Documentation/devicetree/bindings/clock/loongson,ls2k-clk.yaml",
+          "Documentation/devicetree/bindings/clock/microchip,sparx5-dpll.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,9series.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,emev2-smu.yaml",
+          "Documentation/devicetree/bindings/clock/renesas,versaclock7.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5260-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5410-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos5433-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,exynos7-clock.yaml",
+          "Documentation/devicetree/bindings/clock/samsung,s5pv210-clock.yaml",
+          "Documentation/devicetree/bindings/clock/sunplus,sp7021-clkc.yaml",
+          "Documentation/devicetree/bindings/clock/ti,lmk04832.yaml",
+          "Documentation/devicetree/bindings/clock/toshiba,tmpv770x-pipllct.yaml",
+          "Documentation/devicetree/bindings/media/i2c/sony,imx258.yaml",
+          "Documentation/devicetree/bindings/mfd/canaan,k210-sysctl.yaml",
+          "Documentation/devicetree/bindings/mfd/cirrus,lochnagar.yaml",
+          "Documentation/devicetree/bindings/regulator/renesas,raa215300.yaml",
+          "Documentation/devicetree/bindings/rtc/nxp,pcf85063.yaml",
+          "Documentation/devicetree/bindings/rtc/st,m41t80.yaml",
+          "Documentation/devicetree/bindings/sound/adi,adau1372.yaml",
+          "Documentation/devicetree/bindings/sound/ti,tlv320adc3xxx.yaml"
+        ]
+      },
+      "path": "/soc/clocks/xo_board"
+    },
+    {
+      "available_in_tree": true,
+      "category": "usb",
+      "compatible": [
+        "qcom,usb-snps-eusb2-phy"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/hsphy@88e3000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-clk_virt"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@0"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-mc_virt"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-mmss_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@1400000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-cnoc_main"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@1500000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-cnoc_cfg"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@1600000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-system_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@1680000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-pcie_anoc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@16C0000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-aggre1_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@16E0000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-aggre2_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@1700000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-gem_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@24100000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-nsp_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@320C0000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-lpass_lpiaon_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@7400000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-lpass_lpicx_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@7430000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interconnect",
+      "compatible": [
+        "qcom,cliffs-lpass_ag_noc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interconnect@7E40000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interrupt",
+      "compatible": [
+        "arm,gic-v3"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/irqchip/irq-gic-v3.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/arm,trace-buffer-extension.yaml",
+        "Documentation/devicetree/bindings/interrupt-controller/arm,gic-v3.yaml",
+        "Documentation/devicetree/bindings/perf/spe-pmu.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "arm,gic-v3": [
+          "drivers/irqchip/irq-gic-v3.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "arm,gic-v3": [
+          "Documentation/devicetree/bindings/arm/arm,trace-buffer-extension.yaml",
+          "Documentation/devicetree/bindings/interrupt-controller/arm,gic-v3.yaml",
+          "Documentation/devicetree/bindings/perf/spe-pmu.yaml"
+        ]
+      },
+      "path": "/soc/interrupt-controller@17100000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interrupt",
+      "compatible": [
+        "arm,gic-v3-its"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/irqchip/irq-gic-v3-its-fsl-mc-msi.c",
+        "drivers/irqchip/irq-gic-v3-its.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/interrupt-controller/arm,gic-v3.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "arm,gic-v3-its": [
+          "drivers/irqchip/irq-gic-v3-its-fsl-mc-msi.c",
+          "drivers/irqchip/irq-gic-v3-its.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "arm,gic-v3-its": [
+          "Documentation/devicetree/bindings/interrupt-controller/arm,gic-v3.yaml"
+        ]
+      },
+      "path": "/soc/interrupt-controller@17100000/msi-controller@17140000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interrupt",
+      "compatible": [
+        "qcom,cliffs-pdc",
+        "qcom,pdc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/interrupt-controller@b220000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmu-v500",
+        "qcom,adreno-smmu"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,adreno-smmu": [
+          "drivers/iommu/arm/arm-smmu/arm-smmu-qcom.c"
+        ]
+      },
+      "literal_schema_mentions": {},
+      "path": "/soc/kgsl-smmu@3da0000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "iommu",
+      "compatible": [
+        "qcom,qsmmuv500-tbu",
+        "qcom,qtb500"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/kgsl-smmu@3da0000/gpu_qtb@3de8000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "interrupt",
+      "compatible": [
+        "qcom,cliffs-pcie-pdc",
+        "qcom,pcie-pdc"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/pdc@b350000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "pinctrl",
+      "compatible": [
+        "qcom,cliffs-pinctrl"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/pinctrl/qcom/pinctrl-cliffs.c"
+      ],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,cliffs-pinctrl": [
+          "drivers/pinctrl/qcom/pinctrl-cliffs.c"
+        ]
+      },
+      "literal_schema_mentions": {},
+      "path": "/soc/pinctrl@f000000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,aoss-qmp"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/soc/qcom/qcom_aoss.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/soc/qcom/qcom,aoss-qmp.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,aoss-qmp": [
+          "drivers/soc/qcom/qcom_aoss.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,aoss-qmp": [
+          "Documentation/devicetree/bindings/soc/qcom/qcom,aoss-qmp.yaml"
+        ]
+      },
+      "path": "/soc/power-controller@c300000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu-control",
+      "compatible": [
+        "arm,psci-1.0"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/cpuidle/cpuidle-psci-domain.c",
+        "drivers/firmware/psci/psci.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/arm/psci.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "arm,psci-1.0": [
+          "drivers/cpuidle/cpuidle-psci-domain.c",
+          "drivers/firmware/psci/psci.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "arm,psci-1.0": [
+          "Documentation/devicetree/bindings/arm/psci.yaml"
+        ]
+      },
+      "path": "/soc/psci"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,spmi-pmic-arb"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/spmi/spmi-pmic-arb.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/mfd/qcom,spmi-pmic.yaml",
+        "Documentation/devicetree/bindings/spmi/qcom,spmi-pmic-arb.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,spmi-pmic-arb": [
+          "drivers/spmi/spmi-pmic-arb.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,spmi-pmic-arb": [
+          "Documentation/devicetree/bindings/mfd/qcom,spmi-pmic.yaml",
+          "Documentation/devicetree/bindings/spmi/qcom,spmi-pmic-arb.yaml"
+        ]
+      },
+      "path": "/soc/qcom,spmi@c42d000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "usb",
+      "compatible": [
+        "qcom,pmic-eusb2-repeater"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/qcom,spmi@c42d000/qcom,pm7550ba@7/eusb2-repeater@fd00"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,spmi-pmic-arb"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/spmi/spmi-pmic-arb.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/mfd/qcom,spmi-pmic.yaml",
+        "Documentation/devicetree/bindings/spmi/qcom,spmi-pmic-arb.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,spmi-pmic-arb": [
+          "drivers/spmi/spmi-pmic-arb.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,spmi-pmic-arb": [
+          "Documentation/devicetree/bindings/mfd/qcom,spmi-pmic.yaml",
+          "Documentation/devicetree/bindings/spmi/qcom,spmi-pmic-arb.yaml"
+        ]
+      },
+      "path": "/soc/qcom,spmi@c432000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-rsc"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/soc/qcom/rpmh-rsc.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/soc/qcom/qcom,rpmh-rsc.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,rpmh-rsc": [
+          "drivers/soc/qcom/rpmh-rsc.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,rpmh-rsc": [
+          "Documentation/devicetree/bindings/soc/qcom/qcom,rpmh-rsc.yaml"
+        ]
+      },
+      "path": "/soc/rsc@17a00000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "clock",
+      "compatible": [
+        "qcom,cliffs-rpmh-clk"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/clock-controller"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-bobb1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-cxlvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ebilvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-gfxlvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-lcxlvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob10"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob11"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob12"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob13"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob14"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob16"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob17"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob18"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob19"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob2"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob20"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob21"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob22"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob23"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob4"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob5"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob7"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob8"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldob9"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoc1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoc3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldod1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldod3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoe1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoe2"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoe3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoe4"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoe5"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoe6"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldoe7"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldom1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldom2"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldom3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldom4"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldom6"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldom7"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldon1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldon2"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldon3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldon4"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldon5"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldon6"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-ldon7"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-lmxlvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-mmcxlvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-msslvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-mxclvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-mxlvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-arc-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-nsplvl"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-smpb1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-smpb2"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-smpb3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-smpe1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-smpe2"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-smpe3"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-vrm-regulator"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/rsc@17a00000/drv@2/rpmh-regulator-smpj1"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-rsc"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/soc/qcom/rpmh-rsc.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/soc/qcom/qcom,rpmh-rsc.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,rpmh-rsc": [
+          "drivers/soc/qcom/rpmh-rsc.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,rpmh-rsc": [
+          "Documentation/devicetree/bindings/soc/qcom/qcom,rpmh-rsc.yaml"
+        ]
+      },
+      "path": "/soc/rsc@add4000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "power-spmi",
+      "compatible": [
+        "qcom,rpmh-rsc"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/soc/qcom/rpmh-rsc.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/soc/qcom/qcom,rpmh-rsc.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,rpmh-rsc": [
+          "drivers/soc/qcom/rpmh-rsc.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,rpmh-rsc": [
+          "Documentation/devicetree/bindings/soc/qcom/qcom,rpmh-rsc.yaml"
+        ]
+      },
+      "path": "/soc/rsc@af20000"
+    },
+    {
+      "available_in_tree": false,
+      "category": "usb",
+      "compatible": [
+        "qcom,usb-ssphy-qmp-dp-combo"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/ssphy@88e8000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "usb",
+      "compatible": [
+        "qcom,dwc-usb3-msm"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/ssusb@a600000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "usb",
+      "compatible": [
+        "snps,dwc3"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/usb/dwc3/core.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/usb/amlogic,meson-g12a-usb-ctrl.yaml",
+        "Documentation/devicetree/bindings/usb/dwc3-xilinx.yaml",
+        "Documentation/devicetree/bindings/usb/fsl,imx8mp-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/fsl,imx8mq-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/fsl,ls1028a.yaml",
+        "Documentation/devicetree/bindings/usb/hisilicon,hi3798mv200-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/intel,keembay-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/qcom,dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/realtek,rtd-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/rockchip,dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/rockchip,rk3399-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/samsung,exynos-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/snps,dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/ti,am62-usb.yaml",
+        "Documentation/devicetree/bindings/usb/ti,keystone-dwc3.yaml",
+        "Documentation/devicetree/bindings/usb/usb-drd.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "snps,dwc3": [
+          "drivers/usb/dwc3/core.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "snps,dwc3": [
+          "Documentation/devicetree/bindings/usb/amlogic,meson-g12a-usb-ctrl.yaml",
+          "Documentation/devicetree/bindings/usb/dwc3-xilinx.yaml",
+          "Documentation/devicetree/bindings/usb/fsl,imx8mp-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/fsl,imx8mq-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/fsl,ls1028a.yaml",
+          "Documentation/devicetree/bindings/usb/hisilicon,hi3798mv200-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/intel,keembay-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/qcom,dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/realtek,rtd-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/rockchip,dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/rockchip,rk3399-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/samsung,exynos-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/snps,dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/ti,am62-usb.yaml",
+          "Documentation/devicetree/bindings/usb/ti,keystone-dwc3.yaml",
+          "Documentation/devicetree/bindings/usb/usb-drd.yaml"
+        ]
+      },
+      "path": "/soc/ssusb@a600000/dwc3@a600000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "cpu-control",
+      "compatible": [
+        "arm,armv8-timer"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/clocksource/arm_arch_timer.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/timer/arm,arch_timer.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "arm,armv8-timer": [
+          "drivers/clocksource/arm_arch_timer.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "arm,armv8-timer": [
+          "Documentation/devicetree/bindings/timer/arm,arch_timer.yaml"
+        ]
+      },
+      "path": "/soc/timer"
+    },
+    {
+      "available_in_tree": true,
+      "category": "ufs",
+      "compatible": [
+        "qcom,ufshc"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/ufs/host/ufs-qcom.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/ufs/qcom,sc7180-ufshc.yaml",
+        "Documentation/devicetree/bindings/ufs/qcom,sm8650-ufshc.yaml",
+        "Documentation/devicetree/bindings/ufs/qcom,ufs.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "qcom,ufshc": [
+          "drivers/ufs/host/ufs-qcom.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "qcom,ufshc": [
+          "Documentation/devicetree/bindings/ufs/qcom,sc7180-ufshc.yaml",
+          "Documentation/devicetree/bindings/ufs/qcom,sm8650-ufshc.yaml",
+          "Documentation/devicetree/bindings/ufs/qcom,ufs.yaml"
+        ]
+      },
+      "path": "/soc/ufshc@1d84000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "ufs",
+      "compatible": [
+        "qcom,ufs-phy-qmp-v4-cliffs"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/ufsphy_mem@1d80000"
+    },
+    {
+      "available_in_tree": true,
+      "category": "usb",
+      "compatible": [
+        "qcom,usb-audio-qmi-dev"
+      ],
+      "first_compatible_driver_matches": [],
+      "first_compatible_schema_mentions": [],
+      "has_literal_driver_candidate": false,
+      "literal_driver_matches": {},
+      "literal_schema_mentions": {},
+      "path": "/soc/usb_audio_qmi_dev"
+    },
+    {
+      "available_in_tree": true,
+      "category": "usb",
+      "compatible": [
+        "usb-nop-xceiv"
+      ],
+      "first_compatible_driver_matches": [
+        "drivers/usb/phy/phy-generic.c"
+      ],
+      "first_compatible_schema_mentions": [
+        "Documentation/devicetree/bindings/usb/ingenic,musb.yaml",
+        "Documentation/devicetree/bindings/usb/usb-nop-xceiv.yaml"
+      ],
+      "has_literal_driver_candidate": true,
+      "literal_driver_matches": {
+        "usb-nop-xceiv": [
+          "drivers/usb/phy/phy-generic.c"
+        ]
+      },
+      "literal_schema_mentions": {
+        "usb-nop-xceiv": [
+          "Documentation/devicetree/bindings/usb/ingenic,musb.yaml",
+          "Documentation/devicetree/bindings/usb/usb-nop-xceiv.yaml"
+        ]
+      },
+      "path": "/soc/usb_nop_phy"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Current source literal match initializers/OF declaration macros and primary compatible schema mentions only; not config, binding, probe, ABI, phandle or hardware validation. Macro expansion and dynamically assembled tables are not analyzed.",
+  "source_base_commit": "a957ac8de61b21aa196f4dda47300907ceda5316",
+  "summary": {
+    "selected_nodes_with_compatible": 135,
+    "without_first_compatible_driver_match": 111,
+    "without_literal_driver_candidate": 110
+  }
+}
