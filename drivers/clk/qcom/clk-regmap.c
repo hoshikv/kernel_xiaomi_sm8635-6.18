@@ -84,6 +84,72 @@ void clk_disable_regmap(struct clk_hw *hw)
 }
 EXPORT_SYMBOL_GPL(clk_disable_regmap);
 
+
+/* The CCF prepare lock serializes each clock's cached level and vote. */
+int clk_prepare_regmap(struct clk_hw *hw)
+{
+	struct clk_vdd_class_data *data = &to_clk_regmap(hw)->vdd_data;
+	int level, ret;
+
+	if (!data->rate_max)
+		return 0;
+	level = clk_find_vdd_level(hw, data, clk_hw_get_rate(hw));
+	if (level < 0)
+		return level;
+	ret = clk_vote_vdd_level(data, level);
+	if (!ret)
+		data->vdd_level = level;
+	return ret;
+}
+EXPORT_SYMBOL_GPL(clk_prepare_regmap);
+
+void clk_unprepare_regmap(struct clk_hw *hw)
+{
+	struct clk_vdd_class_data *data = &to_clk_regmap(hw)->vdd_data;
+
+	if (data->rate_max)
+		clk_unvote_vdd_level(data, data->vdd_level);
+}
+EXPORT_SYMBOL_GPL(clk_unprepare_regmap);
+
+static int clk_change_vdd_level(struct clk_hw *hw, unsigned long rate, bool pre)
+{
+	struct clk_vdd_class_data *data = &to_clk_regmap(hw)->vdd_data;
+	int level, ret;
+
+	if (!data->rate_max)
+		return 0;
+	level = clk_find_vdd_level(hw, data, rate);
+	if (level < 0)
+		return level;
+	if ((pre && level <= data->vdd_level) || (!pre && level >= data->vdd_level))
+		return 0;
+	if (clk_hw_is_prepared(hw)) {
+		/* Raise the new vote before releasing the old one. */
+		ret = clk_vote_vdd_level(data, level);
+		if (ret)
+			return ret;
+		/* Failed releases retain a redundant high vote, never undervolt. */
+		clk_unvote_vdd_level(data, data->vdd_level);
+	}
+	data->vdd_level = level;
+	return 0;
+}
+
+int clk_pre_change_regmap(struct clk_hw *hw, unsigned long old_rate,
+			  unsigned long new_rate)
+{
+	return clk_change_vdd_level(hw, new_rate, true);
+}
+EXPORT_SYMBOL_GPL(clk_pre_change_regmap);
+
+int clk_post_change_regmap(struct clk_hw *hw, unsigned long old_rate,
+			   unsigned long new_rate)
+{
+	return clk_change_vdd_level(hw, new_rate, false);
+}
+EXPORT_SYMBOL_GPL(clk_post_change_regmap);
+
 /**
  * devm_clk_register_regmap - register a clk_regmap clock
  *

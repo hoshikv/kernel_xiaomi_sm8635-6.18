@@ -1278,6 +1278,16 @@ config SM_GCC_8550
 	  Say Y if you want to use peripheral devices such as UART,
 	  SPI, I2C, USB, SD/UFS, PCIe etc.
 
+config SM_GCC_CLIFFS
+	tristate "Cliffs (SM8635) Global Clock Controller"
+	depends on ARM64 || COMPILE_TEST
+	depends on REGULATOR
+	help
+	  Support for the global clock controller on Cliffs/SM8635 devices.
+	  This port requires real corner-aware vdd_cx and vdd_mx regulator
+	  providers; ordinary microvolt supplies are not interchangeable.
+	  Keep disabled until the platform power-provider contract is ported.
+
 config SM_GCC_8650
 	tristate "SM8650 Global Clock Controller"
 	depends on ARM64 || COMPILE_TEST

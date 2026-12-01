@@ -18,6 +18,7 @@
 #include <linux/reboot.h>
 #include <linux/seq_file.h>
 #include <linux/slab.h>
+#include <linux/sizes.h>
 #include <linux/spinlock.h>
 #include <linux/string_choices.h>
 
@@ -25,6 +26,7 @@
 #include <linux/pinctrl/pinconf-generic.h>
 #include <linux/pinctrl/pinconf.h>
 #include <linux/pinctrl/pinmux.h>
+#include <linux/pinctrl/qcom-pinctrl.h>
 
 #include <linux/soc/qcom/irq.h>
 
@@ -38,6 +40,18 @@
 #define MAX_NR_GPIO 300
 #define MAX_NR_TILES 4
 #define PS_HOLD_OFFSET 0x820
+#define QUP_MASK GENMASK(5, 0)
+
+#define MSM_PIN_CONFIG_APPS	(PIN_CONFIG_END + 1)
+#define MSM_PIN_CONFIG_REMOTE	(PIN_CONFIG_END + 2)
+#define MSM_PIN_CONFIG_I2C_PULL	(PIN_CONFIG_END + 3)
+#define MSM_LEGACY_I2C_PULL_BIT	13
+
+static const struct pinconf_generic_params msm_legacy_gpio_bindings[] = {
+	{ "qcom,apps", MSM_PIN_CONFIG_APPS, 0 },
+	{ "qcom,remote", MSM_PIN_CONFIG_REMOTE, 0 },
+	{ "qcom,i2c_pull", MSM_PIN_CONFIG_I2C_PULL, 0 },
+};
 
 /**
  * struct msm_pinctrl - state for a pinctrl-msm device
@@ -82,6 +96,118 @@ struct msm_pinctrl {
 	u32 phys_base[MAX_NR_TILES];
 };
 
+/* Serializes the optional legacy provider and its MMIO against teardown. */
+static DEFINE_RAW_SPINLOCK(msm_legacy_lock);
+static struct msm_pinctrl *msm_legacy_pctrl;
+
+static int msm_qup_access(u32 mode, u32 val, bool write)
+{
+	const struct pinctrl_qup *reg;
+	struct msm_pinctrl *pctrl;
+	unsigned long flags;
+	unsigned int i;
+	int ret = -ENODEV;
+
+	raw_spin_lock_irqsave(&msm_legacy_lock, flags);
+	pctrl = msm_legacy_pctrl;
+	if (!pctrl)
+		goto out;
+
+	ret = -ENOENT;
+	for (i = 0; i < pctrl->soc->nqup_regs; i++) {
+		reg = &pctrl->soc->qup_regs[i];
+		if (reg->mode != mode)
+			continue;
+
+		if (write) {
+			writel_relaxed(val & QUP_MASK, pctrl->regs[0] + reg->offset);
+			ret = 0;
+		} else {
+			ret = readl_relaxed(pctrl->regs[0] + reg->offset) & QUP_MASK;
+		}
+		break;
+	}
+out:
+	raw_spin_unlock_irqrestore(&msm_legacy_lock, flags);
+	return ret;
+}
+
+int msm_qup_read(unsigned int mode)
+{
+	return msm_qup_access(mode, 0, false);
+}
+EXPORT_SYMBOL(msm_qup_read);
+
+int msm_qup_write(u32 mode, u32 val)
+{
+	return msm_qup_access(mode, val, true);
+}
+EXPORT_SYMBOL(msm_qup_write);
+
+static int msm_qup_validate_regs(struct platform_device *pdev,
+			       const struct msm_pinctrl_soc_data *soc)
+{
+	const struct pinctrl_qup *reg;
+	struct resource *res;
+	unsigned int i, j;
+
+	if (!soc->nqup_regs)
+		return 0;
+
+	/* The legacy API addresses the first resource of a non-tiled TLMM. */
+	if (!soc->qup_regs || soc->tiles)
+		return dev_err_probe(&pdev->dev, -EINVAL, "Invalid QUP register table\n");
+
+	res = platform_get_resource(pdev, IORESOURCE_MEM, 0);
+	if (!res || resource_size(res) < sizeof(u32))
+		return -EINVAL;
+
+	for (i = 0; i < soc->nqup_regs; i++) {
+		reg = &soc->qup_regs[i];
+		if (!IS_ALIGNED(reg->offset, sizeof(u32)) ||
+		    reg->offset > resource_size(res) - sizeof(u32))
+			return dev_err_probe(&pdev->dev, -EINVAL, "QUP register outside TLMM\n");
+
+		for (j = 0; j < i; j++)
+			if (reg->mode == soc->qup_regs[j].mode)
+				return dev_err_probe(&pdev->dev, -EINVAL,
+						     "Duplicate QUP controller ID\n");
+	}
+
+	return 0;
+}
+
+static void msm_legacy_unregister(void *data)
+{
+	unsigned long flags;
+
+	raw_spin_lock_irqsave(&msm_legacy_lock, flags);
+	if (msm_legacy_pctrl == data)
+		msm_legacy_pctrl = NULL;
+	raw_spin_unlock_irqrestore(&msm_legacy_lock, flags);
+}
+
+static int msm_legacy_register(struct msm_pinctrl *pctrl)
+{
+	unsigned long flags;
+	int ret = 0;
+
+	if (!pctrl->soc->nqup_regs && !pctrl->soc->legacy_gpio_api)
+		return 0;
+
+	raw_spin_lock_irqsave(&msm_legacy_lock, flags);
+	if (msm_legacy_pctrl)
+		ret = -EBUSY;
+	else
+		msm_legacy_pctrl = pctrl;
+	raw_spin_unlock_irqrestore(&msm_legacy_lock, flags);
+	if (ret)
+		return dev_err_probe(pctrl->dev, ret, "Legacy TLMM provider already registered\n");
+
+	/* Registered last, so access is revoked before any MMIO is unmapped. */
+	return devm_add_action_or_reset(pctrl->dev, msm_legacy_unregister, pctrl);
+}
+
 #define MSM_ACCESSOR(name) \
 static u32 msm_readl_##name(struct msm_pinctrl *pctrl, \
 			    const struct msm_pingroup *g) \
@@ -99,6 +225,95 @@ MSM_ACCESSOR(io)
 MSM_ACCESSOR(intr_cfg)
 MSM_ACCESSOR(intr_status)
 MSM_ACCESSOR(intr_target)
+
+int msm_gpio_mpm_wake_set(unsigned int gpio, bool enable)
+{
+	const struct msm_pingroup *g;
+	struct msm_pinctrl *pctrl;
+	unsigned long flags;
+	u32 val;
+	int ret = -ENODEV;
+
+	raw_spin_lock_irqsave(&msm_legacy_lock, flags);
+	pctrl = msm_legacy_pctrl;
+	if (!pctrl || !pctrl->soc->legacy_gpio_api)
+		goto out;
+
+	ret = -EINVAL;
+	if (gpio >= pctrl->soc->ngroups ||
+	    !gpiochip_line_is_valid(&pctrl->chip, gpio))
+		goto out;
+
+	g = &pctrl->soc->groups[gpio];
+	/* Cliffs has no separate MPM wake registers; require a real PDC route. */
+	ret = -EOPNOTSUPP;
+	if (!g->intr_cfg_reg || !g->intr_wakeup_present_bit ||
+	    !test_bit(gpio, pctrl->skip_wake_irqs))
+		goto out;
+
+	raw_spin_lock(&pctrl->lock);
+	val = msm_readl_intr_cfg(pctrl, g);
+	if (val & BIT(g->intr_wakeup_present_bit)) {
+		if (enable)
+			val |= BIT(g->intr_wakeup_enable_bit);
+		else
+			val &= ~BIT(g->intr_wakeup_enable_bit);
+		msm_writel_intr_cfg(val, pctrl, g);
+		ret = 0;
+	}
+	raw_spin_unlock(&pctrl->lock);
+out:
+	raw_spin_unlock_irqrestore(&msm_legacy_lock, flags);
+	return ret;
+}
+EXPORT_SYMBOL(msm_gpio_mpm_wake_set);
+
+bool msm_gpio_get_pin_address(unsigned int gpio, struct resource *res)
+{
+	const struct msm_pingroup *g;
+	struct platform_device *pdev;
+	struct msm_pinctrl *pctrl;
+	struct resource *tile_res;
+	unsigned long flags;
+	unsigned int offset;
+	bool found = false;
+
+	if (!res)
+		return false;
+
+	raw_spin_lock_irqsave(&msm_legacy_lock, flags);
+	pctrl = msm_legacy_pctrl;
+	if (!pctrl || !pctrl->soc->legacy_gpio_api || pctrl->chip.base < 0 ||
+	    gpio < (unsigned int)pctrl->chip.base)
+		goto out;
+
+	offset = gpio - (unsigned int)pctrl->chip.base;
+	if (offset >= pctrl->soc->ngroups ||
+	    !gpiochip_line_is_valid(&pctrl->chip, offset))
+		goto out;
+
+	g = &pctrl->soc->groups[offset];
+	pdev = to_platform_device(pctrl->dev);
+	if (pctrl->soc->tiles) {
+		if (g->tile >= pctrl->soc->ntiles)
+			goto out;
+		tile_res = platform_get_resource_byname(pdev, IORESOURCE_MEM,
+						       pctrl->soc->tiles[g->tile]);
+	} else {
+		tile_res = platform_get_resource(pdev, IORESOURCE_MEM, 0);
+	}
+	if (!tile_res || resource_size(tile_res) < SZ_4K ||
+	    g->ctl_reg > resource_size(tile_res) - SZ_4K)
+		goto out;
+
+	res->start = tile_res->start + g->ctl_reg;
+	res->end = res->start + SZ_4K - 1;
+	found = true;
+out:
+	raw_spin_unlock_irqrestore(&msm_legacy_lock, flags);
+	return found;
+}
+EXPORT_SYMBOL(msm_gpio_get_pin_address);
 
 static void msm_ack_intr_status(struct msm_pinctrl *pctrl,
 				const struct msm_pingroup *g)
@@ -221,7 +436,10 @@ static int msm_pinmux_set_mux(struct pinctrl_dev *pctldev,
 		val &= ~mask;
 		val |= i << g->mux_bit;
 		/* Claim ownership of pin if egpio capable */
-		if (egpio_func && val & BIT(g->egpio_present))
+		if (egpio_func && val & BIT(g->egpio_present) &&
+		    (!pctrl->soc->egpio_group_only ||
+		     (egpio_func < g->nfuncs &&
+		      g->funcs[egpio_func] < pctrl->soc->nfunctions)))
 			val |= BIT(g->egpio_enable);
 	}
 
@@ -301,6 +519,19 @@ static int msm_config_reg(struct msm_pinctrl *pctrl,
 		*bit = g->oe_bit;
 		*mask = 1;
 		break;
+	case MSM_PIN_CONFIG_APPS:
+	case MSM_PIN_CONFIG_REMOTE:
+		if (!pctrl->soc->legacy_pinconf || !g->nfuncs)
+			return -EOPNOTSUPP;
+		*bit = g->egpio_enable;
+		*mask = 1;
+		break;
+	case MSM_PIN_CONFIG_I2C_PULL:
+		if (!pctrl->soc->legacy_pinconf || !g->nfuncs)
+			return -EOPNOTSUPP;
+		*bit = MSM_LEGACY_I2C_PULL_BIT;
+		*mask = 1;
+		break;
 	default:
 		return -ENOTSUPP;
 	}
@@ -369,7 +600,7 @@ static int msm_config_group_get(struct pinctrl_dev *pctldev,
 	case PIN_CONFIG_BIAS_PULL_UP:
 		if (pctrl->soc->pull_no_keeper)
 			arg = arg == MSM_PULL_UP_NO_KEEPER;
-		else if (arg & BIT(g->i2c_pull_bit))
+		else if (!pctrl->soc->legacy_pinconf && arg & BIT(g->i2c_pull_bit))
 			arg = MSM_I2C_STRONG_PULL_UP;
 		else
 			arg = arg == MSM_PULL_UP;
@@ -397,6 +628,19 @@ static int msm_config_group_get(struct pinctrl_dev *pctldev,
 		if (!arg)
 			return -EINVAL;
 		break;
+	case MSM_PIN_CONFIG_APPS:
+		if (!(val & BIT(g->egpio_present)) || !arg)
+			return -EINVAL;
+		arg = 1;
+		break;
+	case MSM_PIN_CONFIG_REMOTE:
+		if (!(val & BIT(g->egpio_present)) || arg)
+			return -EINVAL;
+		arg = 1;
+		break;
+	case MSM_PIN_CONFIG_I2C_PULL:
+		arg = 1;
+		break;
 	default:
 		return -ENOTSUPP;
 	}
@@ -419,6 +663,7 @@ static int msm_config_group_set(struct pinctrl_dev *pctldev,
 	unsigned arg;
 	unsigned bit;
 	int ret;
+	int owner = -1;
 	u32 val;
 	int i;
 
@@ -509,6 +754,15 @@ static int msm_config_group_set(struct pinctrl_dev *pctldev,
 		case PIN_CONFIG_OUTPUT_ENABLE:
 			arg = !!arg;
 			break;
+		case MSM_PIN_CONFIG_APPS:
+			owner = 1;
+			break;
+		case MSM_PIN_CONFIG_REMOTE:
+			owner = 0;
+			break;
+		case MSM_PIN_CONFIG_I2C_PULL:
+			arg = 1;
+			break;
 		default:
 			dev_err(pctrl->dev, "Unsupported config parameter: %x\n",
 				param);
@@ -521,11 +775,25 @@ static int msm_config_group_set(struct pinctrl_dev *pctldev,
 			return -EINVAL;
 		}
 
+		if (param == MSM_PIN_CONFIG_APPS || param == MSM_PIN_CONFIG_REMOTE)
+			continue;
+
 		raw_spin_lock_irqsave(&pctrl->lock, flags);
 		val = msm_readl_ctl(pctrl, g);
 		val &= ~(mask << bit);
 		val |= arg << bit;
 		msm_writel_ctl(val, pctrl, g);
+		raw_spin_unlock_irqrestore(&pctrl->lock, flags);
+	}
+
+	if (owner >= 0) {
+		raw_spin_lock_irqsave(&pctrl->lock, flags);
+		val = msm_readl_ctl(pctrl, g);
+		if (val & BIT(g->egpio_present)) {
+			val &= ~BIT(g->egpio_enable);
+			val |= owner << g->egpio_enable;
+			msm_writel_ctl(val, pctrl, g);
+		}
 		raw_spin_unlock_irqrestore(&pctrl->lock, flags);
 	}
 
@@ -1547,6 +1815,10 @@ int msm_pinctrl_probe(struct platform_device *pdev,
 
 	raw_spin_lock_init(&pctrl->lock);
 
+	ret = msm_qup_validate_regs(pdev, soc_data);
+	if (ret)
+		return ret;
+
 	if (soc_data->tiles) {
 		for (i = 0; i < soc_data->ntiles; i++) {
 			res = platform_get_resource_byname(pdev, IORESOURCE_MEM,
@@ -1576,6 +1848,10 @@ int msm_pinctrl_probe(struct platform_device *pdev,
 	pctrl->desc.name = dev_name(&pdev->dev);
 	pctrl->desc.pins = pctrl->soc->pins;
 	pctrl->desc.npins = pctrl->soc->npins;
+	if (soc_data->legacy_pinconf) {
+		pctrl->desc.num_custom_params = ARRAY_SIZE(msm_legacy_gpio_bindings);
+		pctrl->desc.custom_params = msm_legacy_gpio_bindings;
+	}
 
 	pctrl->pctrl = devm_pinctrl_register(&pdev->dev, &pctrl->desc, pctrl);
 	if (IS_ERR(pctrl->pctrl)) {
@@ -1592,6 +1868,10 @@ int msm_pinctrl_probe(struct platform_device *pdev,
 	}
 
 	ret = msm_gpio_init(pctrl);
+	if (ret)
+		return ret;
+
+	ret = msm_legacy_register(pctrl);
 	if (ret)
 		return ret;
 

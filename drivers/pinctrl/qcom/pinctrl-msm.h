@@ -135,6 +135,16 @@ struct msm_gpio_wakeirq_map {
 };
 
 /**
+ * struct pinctrl_qup - TLMM QUP I3C mode register
+ * @mode: Legacy IBI controller ID used by msm_qup_read()/msm_qup_write().
+ * @offset: Byte offset of the register in the first TLMM resource.
+ */
+struct pinctrl_qup {
+	unsigned int mode;
+	u32 offset;
+};
+
+/**
  * struct msm_pinctrl_soc_data - Qualcomm pin controller driver configuration
  * @pins:	    An array describing all pins the pin controller affects.
  * @npins:	    The number of entries in @pins.
@@ -149,6 +159,11 @@ struct msm_gpio_wakeirq_map {
  * @wakeirq_dual_edge_errata: If true then GPIOs using the wakeirq_map need
  *                            to be aware that their parent can't handle dual
  *                            edge interrupts.
+ * @qup_regs: Optional QUP I3C mode registers in a single-resource TLMM.
+ * @nqup_regs: Number of entries in @qup_regs.
+ * @legacy_pinconf: Enable downstream qcom,apps/remote/i2c_pull DT properties.
+ * @legacy_gpio_api: Publish this TLMM through the legacy GPIO helper APIs.
+ * @egpio_group_only: Claim eGPIO ownership only for groups exposing an eGPIO mux.
  * @gpio_func: Which function number is GPIO (usually 0).
  * @egpio_func: If non-zero then this SoC supports eGPIO. Even though in
  *              hardware this is a mux 1-level above the TLMM, we'll treat
@@ -173,6 +188,11 @@ struct msm_pinctrl_soc_data {
 	const struct msm_gpio_wakeirq_map *wakeirq_map;
 	unsigned int nwakeirq_map;
 	bool wakeirq_dual_edge_errata;
+	const struct pinctrl_qup *qup_regs;
+	unsigned int nqup_regs;
+	bool legacy_pinconf;
+	bool legacy_gpio_api;
+	bool egpio_group_only;
 	unsigned int gpio_func;
 	unsigned int egpio_func;
 };

@@ -8,6 +8,9 @@
 
 #include <linux/reset-controller.h>
 
+/* Reserved ABI entries must never fall through to register zero. */
+#define QCOM_RESET_UNSUPPORTED (~0U)
+
 struct qcom_reset_map {
 	unsigned int reg;
 	u8 bit;
