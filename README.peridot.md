@@ -38,11 +38,17 @@ stage.
 * Eleven arm64 component objects pass `W=1` with the resolved test config,
   including two unchanged SM8650 drivers. This uses the local distro compiler,
   not the pinned ACK release environment; it does not certify a boot.
+* A full local `Image` plus modules link completed with the same explicit test
+  configuration. Hashes, module vermagic, exported legacy symbols and the
+  toolchain limitations are recorded in
+  [the full-link report](porting/reports/bringup-2026-12-01/full-link-report.json).
 
 See [device evidence](porting/docs/DEVICE-EVIDENCE.md),
 [pinctrl](porting/docs/PINCTRL-PORT.md),
 [SoC/storage](porting/docs/SOC-STORAGE-PORT.md), and
-[device tree](porting/docs/DEVICE-TREE-PORT.md).
+[device tree](porting/docs/DEVICE-TREE-PORT.md). The UFS-specific gaps and
+  native-vs-downstream register comparison are in
+  [the UFS assessment](porting/docs/UFS-ASSESSMENT.md).
 Run `bash porting/scripts/check-components.sh ABSOLUTE_OUT_DIR` for the
 bounded compilation check. CI also verifies the pinned references and builds
 them with the ACK tree's own DTC/libfdt.

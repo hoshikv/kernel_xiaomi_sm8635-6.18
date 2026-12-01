@@ -1,0 +1,2650 @@
+{
+  "test": "full local arm64 Image and modules link check",
+  "verified_at_utc": "2026-12-01T06:53:59.994552+00:00",
+  "build_exit_code": 0,
+  "exit_code_evidence": "Host exec session 68318 completed with exit_code=0.",
+  "command": "make O=<volume>/out/components ARCH=arm64 LLVM=1 HOSTCC=gcc HOSTCXX=g++ -j8 Image modules",
+  "kernel_release": "6.18.39-4k-g972e0971c94c-dirty",
+  "vmlinux_elf_type": "ET_DYN (valid arm64 PIE kernel)",
+  "source_head_at_verification": "181fd7ddd87ff475f8cc95e8aad1b6720e665a39",
+  "upstream_revision": "138c7acc83d7a377e26da64fa7ee9e4e869c70ef",
+  "build_identity_note": "Build started while port sources were uncommitted at 972e0971c94c. Generated UTS release retains that dirty label; final Cliffs modules record scmversion g181fd7ddd87f. Do not interpret either label as a release tag. Port input hashes match the separately verified component report.",
+  "generated_compile_header": "#define UTS_MACHINE\t\t\"aarch64\"\n#define LINUX_COMPILE_BY\t\"hoshikava\"\n#define LINUX_COMPILE_HOST\t\"ThinkpadT490\"\n#define LINUX_COMPILER\t\t\"clang version 23.1.5, LLD 23.1.5\"\n",
+  "config_sha256": "5442dcb2faa2289c159e240b9b57543d8bb77b607114a471132a446d5d0d2e85",
+  "rust_enabled": false,
+  "rust_binder_enabled": false,
+  "artifacts": {
+    "arch/arm64/boot/Image": {
+      "size": 43338240,
+      "sha256": "92f22c06fecdc9b36f26adef14b4b37b6267d31682925852507bde729f1da9e0"
+    },
+    "vmlinux": {
+      "size": 217395168,
+      "sha256": "d06a74611c1f1b7d0cab97a537ec61748116a78ae0dd673ca14d18e399f8460e"
+    },
+    "System.map": {
+      "size": 7285087,
+      "sha256": "c99fd626926cadd665c685dbf4a650e4c405a10e1016bf816e75a2688dc025b2"
+    },
+    "Module.symvers": {
+      "size": 1131664,
+      "sha256": "f7054bcc3987102e597b610c2edb6b5740b2035e298f046f257bd217ff114ad2"
+    },
+    "modules.order": {
+      "size": 3026,
+      "sha256": "d2fda9fbc4fcec08ccbd7bc401d56842fad58ca4f9bea14c724fe62618d7e99e"
+    },
+    ".config": {
+      "size": 243723,
+      "sha256": "5442dcb2faa2289c159e240b9b57543d8bb77b607114a471132a446d5d0d2e85"
+    },
+    "include/generated/compile.h": {
+      "size": 169,
+      "sha256": "40ffd8b20609d25b6fefcc94b542efb131b4df921207c55487acc6553eada863"
+    },
+    "include/generated/utsrelease.h": {
+      "size": 53,
+      "sha256": "d0bf46e85b1a4c74f36c414b160862b56b5acfa48b41ad4142da0af6151e266b"
+    },
+    "include/config/kernel.release": {
+      "size": 31,
+      "sha256": "79fdba6a9362ea070cbbb91529934887ed300d5213ace2e36d2af74db19621b8"
+    }
+  },
+  "module_count": 111,
+  "modules": [
+    {
+      "path": "arch/arm64/geniezone/gzvm.ko",
+      "size": 1597584,
+      "sha256": "2db5fb28c035581e7c0237c9062d00cf901451cad0bd42f7ab0212ac1513c8ca",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Cmediatek,geniezone",
+        "of:N*T*Cmediatek,geniezoneC*"
+      ]
+    },
+    {
+      "path": "drivers/android/tests/binder_alloc_kunit.ko",
+      "size": 337112,
+      "sha256": "a0b66da31c70e15c19b1265c119df19e395ddbf5bcd96a6c02f64f9ac2f5d658",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/base/regmap/regmap-kunit.ko",
+      "size": 505592,
+      "sha256": "a7f577cf3c530be84cd1e9de69c907a1b9a37dd32c043fa446ad6fa14932c733",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/base/regmap/regmap-ram.ko",
+      "size": 214392,
+      "sha256": "7348198e71748ab0e4acc6bd76222fbd7fa55d26fe049a7cfe07082b18eea958",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/base/regmap/regmap-raw-ram.ko",
+      "size": 217328,
+      "sha256": "6f66be21c59a5069a95068de5fd2e1ceb4780fe6a2a992e9ff8703b89d4bfe89",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/block/virtio_blk.ko",
+      "size": 335152,
+      "sha256": "51b2ddbcd102af227c05ea1450bfeeb330296c6412899e03b908b5741d865edc",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "virtio:d00000002v*"
+      ]
+    },
+    {
+      "path": "drivers/block/zram/zram.ko",
+      "size": 878344,
+      "sha256": "c46849e9ecc9d71f9ab917256e4f310f5ea44608ed36f35acccc8d59b348e6c5",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/bluetooth/btbcm.ko",
+      "size": 446056,
+      "sha256": "a048e59a495ad27883f3f83b63ec23cdc3d9a83086a3ee9c300efda67e1bc090",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/bluetooth/btqca.ko",
+      "size": 449040,
+      "sha256": "bfb005f5a42b076e6cd38a76792c336d2e0f599ceec93b2f28e93a6824a3c1b7",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/bluetooth/btsdio.ko",
+      "size": 442456,
+      "sha256": "af8f41b9dbf2e0f118eff8c0d6ac5f56918bc59b28d2a0bc205ecf09a0692431",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "sdio:c02v*d*",
+        "sdio:c03v*d*"
+      ]
+    },
+    {
+      "path": "drivers/bluetooth/hci_uart.ko",
+      "size": 1945120,
+      "sha256": "46866edb96b5e1625a092b0a944c82fbba786c0d120a53bc5a69236b2957e3ae",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "tty-ldisc-15",
+        "of:N*T*Cti,cc2560",
+        "of:N*T*Cti,cc2560C*",
+        "of:N*T*Cti,wl1271-st",
+        "of:N*T*Cti,wl1271-stC*",
+        "of:N*T*Cti,wl1273-st",
+        "of:N*T*Cti,wl1273-stC*",
+        "of:N*T*Cti,wl1281-st",
+        "of:N*T*Cti,wl1281-stC*",
+        "of:N*T*Cti,wl1283-st",
+        "of:N*T*Cti,wl1283-stC*",
+        "of:N*T*Cti,wl1285-st",
+        "of:N*T*Cti,wl1285-stC*",
+        "of:N*T*Cti,wl1801-st",
+        "of:N*T*Cti,wl1801-stC*",
+        "of:N*T*Cti,wl1805-st",
+        "of:N*T*Cti,wl1805-stC*",
+        "of:N*T*Cti,wl1807-st",
+        "of:N*T*Cti,wl1807-stC*",
+        "of:N*T*Cti,wl1831-st",
+        "of:N*T*Cti,wl1831-stC*",
+        "of:N*T*Cti,wl1835-st",
+        "of:N*T*Cti,wl1835-stC*",
+        "of:N*T*Cti,wl1837-st",
+        "of:N*T*Cti,wl1837-stC*",
+        "of:N*T*Cbrcm,bcm20702a1",
+        "of:N*T*Cbrcm,bcm20702a1C*",
+        "of:N*T*Cbrcm,bcm4329-bt",
+        "of:N*T*Cbrcm,bcm4329-btC*",
+        "of:N*T*Cbrcm,bcm4330-bt",
+        "of:N*T*Cbrcm,bcm4330-btC*",
+        "of:N*T*Cbrcm,bcm4334-bt",
+        "of:N*T*Cbrcm,bcm4334-btC*",
+        "of:N*T*Cbrcm,bcm4345c5",
+        "of:N*T*Cbrcm,bcm4345c5C*",
+        "of:N*T*Cbrcm,bcm43430a0-bt",
+        "of:N*T*Cbrcm,bcm43430a0-btC*",
+        "of:N*T*Cbrcm,bcm43430a1-bt",
+        "of:N*T*Cbrcm,bcm43430a1-btC*",
+        "of:N*T*Cbrcm,bcm43438-bt",
+        "of:N*T*Cbrcm,bcm43438-btC*",
+        "of:N*T*Cbrcm,bcm4349-bt",
+        "of:N*T*Cbrcm,bcm4349-btC*",
+        "of:N*T*Cbrcm,bcm43540-bt",
+        "of:N*T*Cbrcm,bcm43540-btC*",
+        "of:N*T*Cbrcm,bcm4335a0",
+        "of:N*T*Cbrcm,bcm4335a0C*",
+        "of:N*T*Ccypress,cyw4373a0-bt",
+        "of:N*T*Ccypress,cyw4373a0-btC*",
+        "of:N*T*Cinfineon,cyw55572-bt",
+        "of:N*T*Cinfineon,cyw55572-btC*",
+        "of:N*T*Cqcom,qca2066-bt",
+        "of:N*T*Cqcom,qca2066-btC*",
+        "of:N*T*Cqcom,qca6174-bt",
+        "of:N*T*Cqcom,qca6174-btC*",
+        "of:N*T*Cqcom,qca6390-bt",
+        "of:N*T*Cqcom,qca6390-btC*",
+        "of:N*T*Cqcom,qca9377-bt",
+        "of:N*T*Cqcom,qca9377-btC*",
+        "of:N*T*Cqcom,wcn3950-bt",
+        "of:N*T*Cqcom,wcn3950-btC*",
+        "of:N*T*Cqcom,wcn3988-bt",
+        "of:N*T*Cqcom,wcn3988-btC*",
+        "of:N*T*Cqcom,wcn3990-bt",
+        "of:N*T*Cqcom,wcn3990-btC*",
+        "of:N*T*Cqcom,wcn3991-bt",
+        "of:N*T*Cqcom,wcn3991-btC*",
+        "of:N*T*Cqcom,wcn3998-bt",
+        "of:N*T*Cqcom,wcn3998-btC*",
+        "of:N*T*Cqcom,wcn6750-bt",
+        "of:N*T*Cqcom,wcn6750-btC*",
+        "of:N*T*Cqcom,wcn6855-bt",
+        "of:N*T*Cqcom,wcn6855-btC*",
+        "of:N*T*Cqcom,wcn7850-bt",
+        "of:N*T*Cqcom,wcn7850-btC*"
+      ]
+    },
+    {
+      "path": "drivers/char/hw_random/cctrng.ko",
+      "size": 243144,
+      "sha256": "f4ce4fc6063d97c5837102df5239ee8edd430556b8d95432d50db08dbd19a91c",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Carm,cryptocell-713-trng",
+        "of:N*T*Carm,cryptocell-713-trngC*",
+        "of:N*T*Carm,cryptocell-703-trng",
+        "of:N*T*Carm,cryptocell-703-trngC*"
+      ]
+    },
+    {
+      "path": "drivers/char/virtio_console.ko",
+      "size": 366328,
+      "sha256": "a1a6f7ff09eb74cf1ce93ff5dc4c03f95ee4ee58178ff626b2f7cf175f557b70",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "virtio:d00000003v*",
+        "virtio:d0000000Bv*"
+      ]
+    },
+    {
+      "path": "drivers/clk/clk-gate_test.ko",
+      "size": 285208,
+      "sha256": "953a57af6c474c3d782a2c844cd0b4b5f785ec5deaa89556732aad8f4d159f7b",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/clk/clk-test.ko",
+      "size": 561016,
+      "sha256": "159f40f1bbef07e3b35bafcfe2d981f65a5826e51dd987a8061c06debf0cbb70",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/clk/clk_kunit_helpers.ko",
+      "size": 206976,
+      "sha256": "39155c930ad186ebd9be98aeb20dbca6cb041b827b4399192694115baa9ffee0",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/clk/qcom/gcc-cliffs.ko",
+      "size": 317024,
+      "sha256": "8f034bbbc1e0b2accefc63bbb47d871ac67b57f9708f7eef32819545bb146f82",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Cqcom,cliffs-gcc",
+        "of:N*T*Cqcom,cliffs-gccC*"
+      ]
+    },
+    {
+      "path": "drivers/gnss/gnss.ko",
+      "size": 244096,
+      "sha256": "971115b08030be6df8e54e274d2dc0c3d85bb56b01481284a41be96839492de3",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/hid/hid-uclogic-test.ko",
+      "size": 201184,
+      "sha256": "5cd87d347e1af1994e54b08b859551fd4a06997cde30a24e89725e27fd60c5f1",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/hwtracing/coresight/coresight-etm4x.ko",
+      "size": 967704,
+      "sha256": "008092a1997c4d0e9013db361ac212e3a7730bf0911d596f10806b7b29784772",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "amba:d???BB95D",
+        "amba:d???BB95E",
+        "amba:d???BB95A",
+        "amba:d???BB959",
+        "amba:d???BB9DA",
+        "amba:d???BBD05",
+        "amba:d???BBD0A",
+        "amba:d???BBD0C",
+        "amba:d???BBD41",
+        "amba:d???F0205",
+        "amba:d???F0211",
+        "amba:d???BB802",
+        "amba:d???BB803",
+        "amba:d???BB805",
+        "amba:d???BB804",
+        "amba:d???BBD0D",
+        "amba:d???CC0AF",
+        "amba:d???B6D01",
+        "amba:d???B6D02",
+        "amba:d???[89ABCDEF]????"
+      ]
+    },
+    {
+      "path": "drivers/hwtracing/coresight/coresight-funnel.ko",
+      "size": 331696,
+      "sha256": "75eff79ac2b430d0025ac36e7f47095661825dfa253d064bc703a8de9a9d633c",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Carm,coresight-static-funnel",
+        "of:N*T*Carm,coresight-static-funnelC*",
+        "amba:d???BB908",
+        "amba:d???BB9EB"
+      ]
+    },
+    {
+      "path": "drivers/hwtracing/coresight/coresight-replicator.ko",
+      "size": 330824,
+      "sha256": "5468dcc4a914ccdb0d07419f95099ccf03f982e2cdb0c6a9f9f31ea0ebd0d5dd",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Carm,coresight-replicator",
+        "of:N*T*Carm,coresight-replicatorC*",
+        "of:N*T*Carm,coresight-static-replicator",
+        "of:N*T*Carm,coresight-static-replicatorC*",
+        "amba:d???BB909",
+        "amba:d???BB9EC"
+      ]
+    },
+    {
+      "path": "drivers/hwtracing/coresight/coresight-trbe.ko",
+      "size": 381664,
+      "sha256": "99853989de2ac3291e25cd899e53e7ad80840be6bf232636b18abc1ad6c45e6e",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Carm,trace-buffer-extension",
+        "of:N*T*Carm,trace-buffer-extensionC*"
+      ]
+    },
+    {
+      "path": "drivers/hwtracing/coresight/coresight.ko",
+      "size": 2036440,
+      "sha256": "51b9fa6d364dc53002670838b4170a9188f2b3224ea901e315268e2fedb4370c",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/iio/test/iio-test-format.ko",
+      "size": 267624,
+      "sha256": "ace4b93f4895157730652ad1cbf9953e9ec680758778dc3a4a165ebcfc1b87c3",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/input/tests/input_test.ko",
+      "size": 231008,
+      "sha256": "d1787da53b7903f5eb74bde8cdcb1a8d4b9965bfd95edb8fe28efd0ec9794930",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/misc/open-dice.ko",
+      "size": 220912,
+      "sha256": "73d81a87463454e568e26f527eb719ae467d16a09fe7e97ee43c29a49387035a",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/misc/vcpu_stall_detector.ko",
+      "size": 228176,
+      "sha256": "8541da49f50cbeabc3275ed89bfc93d4806e3d54f476d4285de72a1015567438",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Cqemu,vcpu-stall-detector",
+        "of:N*T*Cqemu,vcpu-stall-detectorC*"
+      ]
+    },
+    {
+      "path": "drivers/net/can/dev/can-dev.ko",
+      "size": 1673584,
+      "sha256": "008a7b44875405b909d05fe0defa0e9790d85add9542bca241ca5763cf22bfc3",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "rtnl-link-can"
+      ]
+    },
+    {
+      "path": "drivers/net/can/slcan/slcan.ko",
+      "size": 665504,
+      "sha256": "e27413e06d1b51bc4e9d229fefd9db833d39ef607c0bbf8b366054311d55eff9",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "tty-ldisc-17"
+      ]
+    },
+    {
+      "path": "drivers/net/can/vcan.ko",
+      "size": 387888,
+      "sha256": "64efa83f3e10310e23508b7c0d9adfb1f80e64acf91c5b4231857d7a67019025",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "rtnl-link-vcan"
+      ]
+    },
+    {
+      "path": "drivers/net/macsec.ko",
+      "size": 682992,
+      "sha256": "c68be8dc9ace034bb91897d618946fe11ea6591b3ae5dae5cf049f738faea553",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "rtnl-link-macsec",
+        "net-pf-16-proto-16-family-macsec"
+      ]
+    },
+    {
+      "path": "drivers/net/mii.ko",
+      "size": 372192,
+      "sha256": "8426f112702799208a18cb82f1b1f975d02cc482534e55e13b6fdb22fb3a934d",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/net/ppp/bsd_comp.ko",
+      "size": 213552,
+      "sha256": "1c266af434eaa6d88d84d7067b629abafe192810c73ba2ea074c81f3dd5f9aa3",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "ppp-compress-21"
+      ]
+    },
+    {
+      "path": "drivers/net/ppp/ppp_deflate.ko",
+      "size": 215336,
+      "sha256": "f3bf6720d3c35f24f0e5dc7406bc8e98910766b4b8186dc654c2579b2f14e701",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "ppp-compress-26",
+        "ppp-compress-24"
+      ]
+    },
+    {
+      "path": "drivers/net/ppp/ppp_generic.ko",
+      "size": 560488,
+      "sha256": "408d04d52a06fa945d6df996e781a86b5367735e404dd8b739e3c54da2ec3eb2",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "char-major-108-0",
+        "rtnl-link-ppp",
+        "devname:ppp"
+      ]
+    },
+    {
+      "path": "drivers/net/ppp/ppp_mppe.ko",
+      "size": 218240,
+      "sha256": "d7c5eb8a70d21bddce8b10c0ad19c2c63ec554f0addf827691141659ee7cc8f1",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "ppp-compress-18"
+      ]
+    },
+    {
+      "path": "drivers/net/ppp/pppox.ko",
+      "size": 366712,
+      "sha256": "3d8a0718ee01b2fcf4a4454c4b0fd9a5210781f4f10c1f01ed4436856aac00b0",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-24"
+      ]
+    },
+    {
+      "path": "drivers/net/ppp/pptp.ko",
+      "size": 440128,
+      "sha256": "ea287b2f2a932b4591c1f4d32c0dcdceb6fa86011f2fc45bfc60d4ae53192012",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-24-proto-2"
+      ]
+    },
+    {
+      "path": "drivers/net/slip/slhc.ko",
+      "size": 406936,
+      "sha256": "209a5e35ad7fce037523df2ac5b44a19dc456e4949eccc798fb12847141025ad",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/net/usb/aqc111.ko",
+      "size": 455672,
+      "sha256": "c81e8d2a8afd3f2198837ba6cc15f222b816e1701d03e3dedfec108266d58a02",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v2ECApC101d*dc*dsc*dp*icFFisc*ip*in*",
+        "usb:v2ECApC101d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v0B95p2790d*dc*dsc*dp*icFFisc*ip*in*",
+        "usb:v0B95p2790d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v0B95p2791d*dc*dsc*dp*icFFisc*ip*in*",
+        "usb:v0B95p2791d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v20F4pE05Ad*dc*dsc*dp*icFFisc*ip*in*",
+        "usb:v20F4pE05Ad*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1C04p0015d*dc*dsc*dp*icFFisc*ip*in*",
+        "usb:v1C04p0015d*dc*dsc*dp*ic02isc06ip00in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/asix.ko",
+      "size": 941896,
+      "sha256": "4d2e37f39a76225c2b114d8568b8a36e43829d6521afe3346ec848e2d04c08d0",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v077Bp2226d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0846p1040d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2001p1A00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B95p1720d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v07B8p420Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v08DDp90FFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v08DDp0114d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0557p2009d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0411p003Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0411p006Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v6189p182Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0DF6p0056d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0DF6p061Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v07AAp0017d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1189p0893d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1631p6200d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v04F1p3008d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp7203d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B95p772Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B95p7720d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B95p1780d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0789p0160d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v13B1p0018d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1557p7720d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v07D1p3C05d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2001p3C05d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2001p1A02d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1737p0039d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v04BBp0930d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v050Dp5055d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05ACp1402d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B95p772Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v14EApAB11d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0DB0pA877d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B95p7E2Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B95p172Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v066Bp20F9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v33F7p0004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1D2Ap0801d*dc*dsc*dp*ic*isc*ip*in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/ax88179_178a.ko",
+      "size": 515152,
+      "sha256": "a59b9697a6e249c05dd5467d11b9cb3c6f0511c2b02d300a329dff3681101229",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v0B95p1790d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v0B95p178Ad*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v04B4p3610d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v2001p4A00d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v0DF6p0072d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v04E8pA100d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v17EFp304Bd*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v050Dp0128d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v0930p0A13d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v0711p0179d*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v07C9p000Ed*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v07C9p000Fd*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v07C9p0010d*dc*dsc*dp*icFFiscFFip00in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/cdc_eem.ko",
+      "size": 380968,
+      "sha256": "6655195bf97f72da21c3cda27e2e56c3a6cb4d2c601b11d05f123e3947764cbb",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v*p*d*dc*dsc*dp*ic02isc0Cip07in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/cdc_ether.ko",
+      "size": 401736,
+      "sha256": "4ca6262fadca3d9b14172c2028ef275aaabf3d79dbe27fc91f8484a57f1df4bc",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v04DDp8004d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v04DDp8005d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v04DDp8005d*dc*dsc*dp*ic02isc0Aip00in*",
+        "usb:v04DDp8006d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v04DDp8006d*dc*dsc*dp*ic02isc0Aip00in*",
+        "usb:v04DDp8007d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v04DDp8007d*dc*dsc*dp*ic02isc0Aip00in*",
+        "usb:v04DDp9031d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v04DDp9032d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v04DDp9032d*dc*dsc*dp*ic02isc0Aip00in*",
+        "usb:v04DDp9050d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v07B4p0F02d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1004p61AAd*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v046DpC11Fd*dc*dsc*dp*ic02isc0Aip00in*",
+        "usb:v1410pB001d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1410p9010d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v413Cp8195d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v413Cp8196d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v413Cp819Bd*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1410p9011d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v03F0p421Dd*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v16D5p650Ad*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v12D1p14ACd*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0BDAp8153d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v17EFp721Ed*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v17EFpA359d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v2ECApC101d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v0B95p2790d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v0B95p2791d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v20F4pE05Ad*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1C04p0015d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v19D2p1003d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v19D2p1015d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v19D2p1173d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v19D2p1177d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v19D2p1181d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1BC7p*d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v413Cp81BAd*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v12D1p15C1d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v19D2p*d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1546p1143d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1546p1104d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1546p1313d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1546p1343d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1E2Dp0061d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1E2Dp0055d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1E2Dp005Bd*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v1E2Dp0069d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc0Aip00in*",
+        "usb:v12D1p*d*dc*dsc*dp*ic02isc06ipFFin*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/cdc_ncm.ko",
+      "size": 479424,
+      "sha256": "06d3150dd9864f3b0eb6ab913b9795d8ef9121e5256201205681b55ef4b321ce",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v05ACp12A8d*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v05ACp12A8d*dc*dsc*dp*ic*isc*ip*in04*",
+        "usb:v05ACp12ABd*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v05ACp12ABd*dc*dsc*dp*ic*isc*ip*in04*",
+        "usb:v0BDBp*d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v1BC7p0036d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v413Cp81BBd*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v413Cp81BCd*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v413Cp*d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v0930p*d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v12D1p*d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v1519p0443d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v1546p1010d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v8087p095Ad*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v17E9p*d*dc*dsc*dp*ic02isc0Dip00in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc0Dip00in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/r8152.ko",
+      "size": 1711976,
+      "sha256": "5c82c91df0dda7970286dd5362b1f96048dd7c1bd15f33a8a0e1bee8c4222eb9",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v0BDAp8050d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0BDAp8053d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0BDAp8152d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0BDAp8153d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0BDAp8155d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0BDAp8156d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Ep07ABd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Ep07C6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Ep0927d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Ep0C5Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v04E8pA101d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp304Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp3054d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp3062d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp3069d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp3082d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp3098d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp7205d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp720Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp7214d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp721Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFpA359d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFpA387d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v13B1p0041d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0955p09FFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2357p0601d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2357p0602d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2001pB301d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v413CpB097d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B05p1976d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v20F4pE02Bd*dc*dsc*dp*ic*isc*ip*in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/r8153_ecm.ko",
+      "size": 368688,
+      "sha256": "4c2aa101510f1c9e97e098456b30b9ae1fde8917375af7f26cdf1f65ef60736d",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v0BDAp8153d*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v17EFp721Ed*dc*dsc*dp*ic02isc06ip00in*",
+        "usb:v17EFpA359d*dc*dsc*dp*ic02isc06ip00in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/rtl8150.ko",
+      "size": 430304,
+      "sha256": "b5588ab0287063a8f006c6770992f514d8a19397b81e59fa65834d58b8658215",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v0BDAp8150d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0411p0012d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v3980p0003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v07B8p401Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1557p8150d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0586p401Ad*dc*dsc*dp*ic*isc*ip*in*"
+      ]
+    },
+    {
+      "path": "drivers/net/usb/usbnet.ko",
+      "size": 523640,
+      "sha256": "87b920a5def3834539b59b127d6796f4a85f000320fb5265bf829912395e8ca8",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/net/wwan/wwan.ko",
+      "size": 444936,
+      "sha256": "e24235c4b9b5c8d4e50bc05801bb22eaf1fce13937a5c7eab1c5e7c9c7ff9c48",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/of/of_kunit_helpers.ko",
+      "size": 196016,
+      "sha256": "b24ae3e6980636fe357123936cf5a4d17fb9e762ef3c1e8ebb0afd8205986915",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/perf/dwc_pcie_pmu.ko",
+      "size": 363456,
+      "sha256": "9325b574e5d5ab3e6d5271f7b0d2b435c26f618e7cf4fade328a68510786f68f",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/pinctrl/qcom/pinctrl-cliffs.ko",
+      "size": 365672,
+      "sha256": "b1c96b1795dfd089d8bacdb3797f53807e855db1115f07e0d6c4e6184ad13fe5",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "of:N*T*Cqcom,cliffs-pinctrl",
+        "of:N*T*Cqcom,cliffs-pinctrlC*"
+      ]
+    },
+    {
+      "path": "drivers/power/sequencing/pwrseq-core.ko",
+      "size": 271144,
+      "sha256": "30a548d00ad88a0beb048e3f86e5f7efd41ca304f1e554651cfc965460c1c621",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/pps/pps_core.ko",
+      "size": 441144,
+      "sha256": "ae056534cc370e243b4a184c72a2d2c11e18ee6f37ece7db352e9ba6d282ec6c",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/ptp/ptp.ko",
+      "size": 764680,
+      "sha256": "289fa7f14c276c73dbd28c8f27965cf2c37e0d534a69c154e2abaafbe8d82d7d",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/rtc/test_rtc_lib.ko",
+      "size": 200384,
+      "sha256": "8458c9e6d8dcb4cb5e68141bc930faec988b0b1af3c6c023decb77c79d9fa06b",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/thunderbolt/thunderbolt.ko",
+      "size": 4061584,
+      "sha256": "f5ed6edc8225e14c08290c1b0bf56af388fa10960ff939f6b34b26d1d03420bd",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "pci:v00008086d00001513sv00002222sd00001111bc08sc80i00*",
+        "pci:v00008086d00001547sv00002222sd00001111bc08sc80i00*",
+        "pci:v00008086d0000156Asv*sd*bc08sc80i00*",
+        "pci:v00008086d0000156Csv*sd*bc08sc80i00*",
+        "pci:v00008086d00001575sv*sd*bc*sc*i*",
+        "pci:v00008086d00001577sv*sd*bc*sc*i*",
+        "pci:v00008086d000015DDsv*sd*bc*sc*i*",
+        "pci:v00008086d000015BFsv*sd*bc*sc*i*",
+        "pci:v00008086d000015DCsv*sd*bc*sc*i*",
+        "pci:v00008086d000015D9sv*sd*bc*sc*i*",
+        "pci:v00008086d000015D2sv*sd*bc*sc*i*",
+        "pci:v00008086d000015DEsv*sd*bc*sc*i*",
+        "pci:v00008086d000015E8sv*sd*bc*sc*i*",
+        "pci:v00008086d000015EBsv*sd*bc*sc*i*",
+        "pci:v00008086d00008A17sv*sd*bc*sc*i*",
+        "pci:v00008086d00008A0Dsv*sd*bc*sc*i*",
+        "pci:v00008086d00009A1Bsv*sd*bc*sc*i*",
+        "pci:v00008086d00009A1Dsv*sd*bc*sc*i*",
+        "pci:v00008086d00009A1Fsv*sd*bc*sc*i*",
+        "pci:v00008086d00009A21sv*sd*bc*sc*i*",
+        "pci:v00008086d0000463Esv*sd*bc*sc*i*",
+        "pci:v00008086d0000466Dsv*sd*bc*sc*i*",
+        "pci:v00008086d0000A73Esv*sd*bc*sc*i*",
+        "pci:v00008086d0000A76Dsv*sd*bc*sc*i*",
+        "pci:v00008086d00007EB2sv*sd*bc*sc*i*",
+        "pci:v00008086d00007EC2sv*sd*bc*sc*i*",
+        "pci:v00008086d00007EC3sv*sd*bc*sc*i*",
+        "pci:v00008086d0000A833sv*sd*bc*sc*i*",
+        "pci:v00008086d0000A834sv*sd*bc*sc*i*",
+        "pci:v00008086d0000E333sv*sd*bc*sc*i*",
+        "pci:v00008086d0000E334sv*sd*bc*sc*i*",
+        "pci:v00008086d0000E433sv*sd*bc*sc*i*",
+        "pci:v00008086d0000E434sv*sd*bc*sc*i*",
+        "pci:v00008086d00004D33sv*sd*bc*sc*i*",
+        "pci:v00008086d00005781sv*sd*bc*sc*i*",
+        "pci:v00008086d00005784sv*sd*bc*sc*i*",
+        "pci:v*d*sv*sd*bc0Csc03i40*"
+      ]
+    },
+    {
+      "path": "drivers/usb/class/cdc-acm.ko",
+      "size": 368352,
+      "sha256": "56ad37f1b27a046107751692417a811737955732333ac7718017cc6387390a27",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "char-major-166-*",
+        "usb:v0424p274Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v076Dp0006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp7000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0870p0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Bp023Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Bp0247d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Bp0248d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v045Bp024Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v04B8p0D12d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0E8Dp0003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0E8Dp2000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0E8Dp3329d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0482p0203d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v079Bp000Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0ACEp1602d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0ACEp1608d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0ACEp1611d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v11CAp0201d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1901p0006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1965p0017d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1965p0018d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p7000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0803p3095d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0572p1321d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0572p1324d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0572p1328d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0572p1349d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v20DFp0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2184p001Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2184p0036d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p6425d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D91d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D92d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D93d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D95d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D96d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D97d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D99d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B8p2D9Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0572p1329d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0572p1340d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05F9p4002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1BBBp0003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1576p03B1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:vFFF0p0100d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v09D8p0320d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0020d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0CA6pA050d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2912p0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0421p042Dd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p04D8d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p04C9d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0419d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p044Dd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0001d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0475d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0508d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0418d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0425d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0486d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p04DFd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p000Ed*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0445d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p042Fd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p048Ed*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0420d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p04E6d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p04B2d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0134d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p046Ed*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p002Fd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0088d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p00FCd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0042d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p00B0d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p00ABd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0481d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0007d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0071d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p04F0d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0070d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0099d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0128d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p008Fd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p00A0d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p007Bd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0094d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p003Ad*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p00E9d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0108d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p01F5d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p02E3d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0178d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p010Ed*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p02D9d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p01D0d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0223d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0275d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p026Cd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0154d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p04CEd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p01D4d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0302d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p0335d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v0421p03CDd*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v04E7p6651d*dc*dsc*dp*ic02isc02ipFFin*",
+        "usb:v03EBp0030d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v04E8p685Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v058Bp0041d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v108Cp0159d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v108Cp0168d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v108Cp0169d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1BC7p0021d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1BC7p0023d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v27C6p5395d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v32A7p0000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A86p55D3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v17EFp6161d*dc*dsc*dp*ic02isc*ip*in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc02ip00in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc02ip01in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc02ip02in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc02ip03in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc02ip04in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc02ip05in*",
+        "usb:v*p*d*dc*dsc*dp*ic02isc02ip06in*",
+        "usb:v1519p0452d*dc*dsc*dp*ic*isc*ip*in*"
+      ]
+    },
+    {
+      "path": "drivers/usb/mon/usbmon.ko",
+      "size": 698184,
+      "sha256": "9cd6e7661621b5aef11c43281addefa155262ff8ab85917066ac7a3043217437",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/usb/serial/ftdi_sio.ko",
+      "size": 484768,
+      "sha256": "7b52d2ed4bfc567fe8e3ee8e5ce15044d6ee1964b763fbcd64505e6acd341a92",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "usb:v0403p0000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF7C0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF608d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF60Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFFA8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p9F80d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA559d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pABB8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pABB9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD010d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD012d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD013d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD014d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD015d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD016d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD017d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pB810d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pB811d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pB812d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF2D0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC60d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD070d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD071d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pC850d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p8372d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFBFAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6010d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6014d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6015d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6040d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6041d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6042d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6043d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6044d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6045d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p6048d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pCAA0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA10d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBFD8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBFD9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBFDAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBFDBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBFDCd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBFDDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v104Dp3000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v104Dp3002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v104Dp3006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1209p1002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1209p1006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF0C8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF0E9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF0EEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD780d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC08d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC09d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC0Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC0Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC0Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC0Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC0Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC0Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC82d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC8Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC8Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0DCDp0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFE38d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA01d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA02d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA03d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA04d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA05d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA06d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB80d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF070d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p4F50d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0100d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0101d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0102d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0103d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0104d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0105d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0106d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0107d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0108d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0109d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp010Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp010Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp010Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp010Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp010Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp010Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0110d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0111d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0112d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0113d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0114d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0115d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0116d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0117d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0118d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0119d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp011Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp011Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp011Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp011Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp011Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp011Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0120d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0121d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0122d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0123d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0124d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0125d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0126d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0127d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0128d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0129d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp012Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp012Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp012Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp012Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp012Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp012Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0130d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0131d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0132d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0133d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0134d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0135d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0136d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0137d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0138d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0139d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp013Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp013Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp013Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp013Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp013Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp013Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0140d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0141d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0142d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0143d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0144d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0145d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0146d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0147d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0148d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0149d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp014Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp014Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp014Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp014Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp014Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp014Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0150d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0151d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0152d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0153d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0154d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0155d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0156d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0157d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0158d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0159d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp015Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp015Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp015Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp015Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp015Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp015Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0160d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0161d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0162d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0163d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0164d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0165d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0166d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0167d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0168d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0169d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp016Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp016Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp016Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp016Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp016Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp016Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0170d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0171d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0172d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0173d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0174d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0175d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0176d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0177d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0178d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0179d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp017Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp017Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp017Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp017Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp017Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp017Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0180d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0181d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0182d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0183d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0184d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0185d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0186d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0187d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0188d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0189d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp018Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp018Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp018Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp018Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp018Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp018Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0190d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0191d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0192d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0193d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0194d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0195d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0196d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0197d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0198d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp0199d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp019Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp019Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp019Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp019Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp019Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp019Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A7d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01A9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01AAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01ABd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01ACd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01ADd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01AEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01AFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B7d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01B9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01BAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01BBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01BCd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01BDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01BEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01BFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C7d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01C9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01CAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01CBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01CCd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01CDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01CEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01CFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D7d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01D9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01DAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01DBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01DCd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01DDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01DEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01DFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E7d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01E9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01EAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01EBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01ECd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01EDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01EEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01EFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F7d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01F9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01FAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01FBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01FCd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01FDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01FEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp01FFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp4701d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9300d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9301d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9302d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9303d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9304d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9305d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9306d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9307d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9308d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9309d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp930Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp930Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp930Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp930Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp930Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp930Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9310d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9311d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9312d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9313d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9314d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9315d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9316d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9317d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9318d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp9319d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp931Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp931Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp931Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp931Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp931Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B3Dp931Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF0C0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF208d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEBE0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF857d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2101d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2102d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2103d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2104d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p9020d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2211d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2221d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2212d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2222d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2213d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2223d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2411d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2421d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2431d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2441d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2412d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2422d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2432d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2442d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2413d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2423d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2433d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2443d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2811d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2821d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2831d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2841d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2851d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2861d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2871d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2881d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2812d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2822d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2832d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2842d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2852d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2862d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2872d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2882d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2813d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2823d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2833d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2843d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2853d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2863d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2873d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52p2883d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52pA02Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52pA02Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52pA02Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C52pA02Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0ACDp0300d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B39p0421d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0B39p0103d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA78d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF850d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC70d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC71d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC72d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFC73d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE808d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE809d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE80Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE80Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE80Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE80Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE80Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE80Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE888d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE889d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE88Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE88Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE88Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE88Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE88Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE88Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB5Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB5Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB58d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF06Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE6C8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF06Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF38d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF39d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF3Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF3Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF3Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF3Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF3Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF3Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA33d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p8A98d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403p7C90d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403p7C91d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p7C92d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p7C93d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p9090d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFD48d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFD49d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFD4Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFD4Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B1FpC006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE008d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE009d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE00Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB59d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB5Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB5Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB5Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB5Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF068d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF069d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF06Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF06Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF06Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF06Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F6d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0F7d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0E8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0EFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0E9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0EAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0EBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0ECd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0EDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0EEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF440d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF441d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF448d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF449d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF44Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF44Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF44Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF9D0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF9D1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF9D2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF9D3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF9D4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF9D5d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFAD0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v093Cp0601d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v093Cp0701d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0F94p0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0F94p0005d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF680d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF460d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v103Ep03E8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFD60d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0647p0100d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v06CEp8311d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v06D3p0284d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC01d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC02d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC03d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC11d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC12d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC16d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC17d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC18d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC19d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC25d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC26d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC27d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC33d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC34d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC49d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pAC50d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0856pBA02d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE520d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF3C0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF3C1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pF3C2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD388d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD389d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD38Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD38Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD38Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD38Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD38Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD38Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2639p0102d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2639p0101d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2639pD00Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2639p0300d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2639p0301d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2639p0200d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD491d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1342p0202d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE548d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEE8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEE9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEEAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEEBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEECd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEEDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEEEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEEEFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEC88d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEC89d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:vDEEEp0300d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:vDEEEp0302d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:vDEEEp0303d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDF28d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDF30d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDF32d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDF31d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDF33d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDF35d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0D46p2020d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0D46p2021d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0D3Ap0300d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF20d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEA90d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDC00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDC01d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFA88d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pC7D0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pC991d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pC1E0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0018d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0009d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p000Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p000Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p000Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p000Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0010d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0012d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C26p0013d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDD20d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE050d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFAF0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v128Dp0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v128Dp0003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD678d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pCC48d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pCC49d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pCC4Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C7Dp0005d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDA70d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDA71d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDA72d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDA73d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDA74d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v23F2p0003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1781p0C30d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A28p6010d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p9E50d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E50d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E51d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E52d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E53d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E54d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E55d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E56d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E57d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E58d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E59d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E5Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E5Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E5Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E5Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E5Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E5Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E60d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E61d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E62d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E63d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E64d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E65d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E66d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E67d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E68d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E69d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2100p9E6Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEE18d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE40Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B91p0064d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE700d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD738d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD739d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p8698d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v15BAp0003d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v15BAp002Bd*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v15BAp0004d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v15BAp002Ad*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v1457p5118d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBAF8d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBCD8d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBCD9d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBCDAd*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBD90d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBDC8d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0584pB020d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0584pB03Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pED22d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0100d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0101d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0102d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0103d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0104d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0105d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0106d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0107d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0300d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0301d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0400d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0500d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0700d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0800d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0900d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0A00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0B00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0C00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0D00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0E00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p0F00d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p1000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p8000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p8001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p8002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p8003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p8004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v5050p8005d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEF50d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pEF51d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1BC9p6001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFB99d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v03EBp2109d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1CF1p0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1CF1p0004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0456pF000d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0456pF001d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v04D8p000Ad*dc*dsc*dp*icFFiscFFip00in*",
+        "usb:v1514p2008d*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v0C6Cp04B2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v9E88p9E8Fd*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0FD8p0001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0C33p0010d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0A0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE0A1d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1000d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1005d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1007d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1008d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1009d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p100Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p100Ed*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p100Fd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1012d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1013d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1014d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1015d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A72p1016d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v165Cp0002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1A79p6001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p9E90d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pA6D0d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pED74d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pED72d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pED73d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pED71d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p9378d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p9379d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p937Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p937Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pBCA0d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBCA1d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBCA2d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pBCA4d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pE729d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD578d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1C0Cp0102d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403pDAF8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDAF9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDAFAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDAFBd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDAFCd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDAFDd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDAFEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pDAFFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF18d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF1Cd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pFF1Dd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA951d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA9A0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p9868d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v20B7p0713d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0483p3746d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0483p3747d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p8A28d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pCFF8d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403p6002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p8E08d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p0011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p87D0d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1021d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9005d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9006d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9007d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p9008d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1017d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p5001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2021d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2022d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2023d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2024d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p6001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1019d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p1013d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p3011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p3012d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p7001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2011d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p2012d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p8001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p8002d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p8003d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v05D1p8004d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pCB08d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v058Bp0028d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v058Bp0043d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v1901p0015d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9A8d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9A9d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9AAd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9ABd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9ACd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9ADd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9AEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pD9AFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA548d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA549d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA54Ad*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA54Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA5ACd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA5ADd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA5AEd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pA5AFd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403p8050d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0403pC811d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B5Cp0103d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B5Cp0104d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1B5Cp0105d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0A5Cp6422d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0451pC32Ad*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v04B4p009Bd*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v04B4pF900d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1E8Ep6001d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1C40p0477d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v22B7p150Dd*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403p8348d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0920p7500d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2CAFp13A2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v2CAFp13A3d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v0590p00B2d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1546p0502d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1546p0503d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v1546p0506d*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v0403p7150d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v0403p7151d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v1CD7p0217d*dc*dsc*dp*ic*isc*ip*in*",
+        "usb:v09FBp6022d*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v09FBp6025d*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v09FBp6026d*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v09FBp6026d*dc*dsc*dp*ic*isc*ip*in03*",
+        "usb:v09FBp6029d*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v09FBp602Ad*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v09FBp602Ad*dc*dsc*dp*ic*isc*ip*in03*",
+        "usb:v09FBp602Cd*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v09FBp602Dd*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v09FBp602Dd*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v09FBp602Ed*dc*dsc*dp*ic*isc*ip*in01*",
+        "usb:v09FBp602Ed*dc*dsc*dp*ic*isc*ip*in02*",
+        "usb:v09FBp602Ed*dc*dsc*dp*ic*isc*ip*in03*",
+        "usb:v0403pF458d*dc*dsc*dp*ic*isc*ip*in*"
+      ]
+    },
+    {
+      "path": "drivers/usb/serial/usbserial.ko",
+      "size": 608296,
+      "sha256": "c8dfe23243c0b235763454df72cc613b13f0e4d3df3ba25263de5f35754ab071",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/virtio/virtio_balloon.ko",
+      "size": 339680,
+      "sha256": "2f643ef48a2005c4cdc9433d1ed94b79bb671495be04b97036717cfcad85ed8a",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "virtio:d00000005v*"
+      ]
+    },
+    {
+      "path": "drivers/virtio/virtio_pci.ko",
+      "size": 579480,
+      "sha256": "69fc96b5d37a6c3f13d25f1a0f44f99cbd40af5018cb7a02f2c07acff67d363c",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "pci:v00001AF4d*sv*sd*bc*sc*i*"
+      ]
+    },
+    {
+      "path": "drivers/virtio/virtio_pci_legacy_dev.ko",
+      "size": 234264,
+      "sha256": "ce194e625b0490393e8bd752dc7307ee2656040ae33597dca7a0dcb1d2d61eed",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "drivers/virtio/virtio_pci_modern_dev.ko",
+      "size": 261992,
+      "sha256": "ea654f059de1504fc1b38efab3e8d7e3f5582dac5c5f5d39e69911607048e7a2",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "fs/ext4/ext4-inode-test.ko",
+      "size": 232752,
+      "sha256": "25697a7e2133902c0001febb4bdc026cfed9f1d4ac8fa023731cb384b98cadd0",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "fs/fat/fat_test.ko",
+      "size": 293880,
+      "sha256": "71fe73fd5bdf03eea595ac61c2829ac603ce998631848110e893848ddb2cc8b3",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "fs/netfs/netfs.ko",
+      "size": 2951696,
+      "sha256": "f8f138a8bcd7551c68594adb3ae66313b627c0ef6d791aed77620329fc452476",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "kernel/kheaders.ko",
+      "size": 4818056,
+      "sha256": "789bd780702d6971e4a079f1e4070bca699513f3210a81e6fb82348ee7bcd73d",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "kernel/time/time_test.ko",
+      "size": 196256,
+      "sha256": "c25d3c898ef1a8728a4b97fbc90a74a73da083e4938ed01298048fc10b333e2d",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "lib/crc/crc-ccitt.ko",
+      "size": 110424,
+      "sha256": "686de5a2203534695e2e7139adb5588c71cc873ab0cf5a49e01b96600b6d5554",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "lib/crypto/libarc4.ko",
+      "size": 111392,
+      "sha256": "b8571a63a3afce18cc3c22d1e1b320bd96a3bf6ddbd530858d9df3e94572fa06",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "lib/kunit/kunit-example-test.ko",
+      "size": 248512,
+      "sha256": "6a05404923e298c35a30a221702e03a089e32f4e60bf575b3d5be657318f32c7",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "lib/kunit/kunit-test.ko",
+      "size": 346496,
+      "sha256": "972559afc20fb2582cd67f0c8016a70db77afe46d6b40a18cb059a92a49c1d20",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "lib/kunit/kunit.ko",
+      "size": 1387736,
+      "sha256": "df9b0f380ca238c789cb8761298b82f48ad1b1cbd8b99f51db89f2acab4bcc42",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "lib/kunit/platform-test.ko",
+      "size": 237896,
+      "sha256": "b0e4f398594cd39bfc808b341befe7a8b089fcfddcc5b3b1abe2375eed2a41ee",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "mm/zsmalloc.ko",
+      "size": 362104,
+      "sha256": "66b78a522d8862e5fddeada9e2a823e7d6d5a1b5506f748dd5729f0d4e5eb446",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/6lowpan.ko",
+      "size": 1016872,
+      "sha256": "f40b09027623a8defacc38804860bc085fca0815f45880b08c0cd7cb80ade451",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/nhc_dest.ko",
+      "size": 359480,
+      "sha256": "bd46aca7ee667605c0d096dc34ac2edc634dcf1344925fa5c3df59d10115cf06",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/nhc_fragment.ko",
+      "size": 359432,
+      "sha256": "a87f701b884966237848a6d265b012da5027fe0a8a76b8f008c0e60f04fa79d3",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/nhc_hop.ko",
+      "size": 359464,
+      "sha256": "3412dc6d91644613eac41cc54fdcb0991bfac102bc879ae1dbb4b68acccbf037",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/nhc_ipv6.ko",
+      "size": 359416,
+      "sha256": "04a96038f35a17e1228353d6f817da82dd7ca50d0778008426a2194dda03ef0a",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/nhc_mobility.ko",
+      "size": 359440,
+      "sha256": "ede67bae39efa27ce76f58d3f6680b35db26cd6bcafab122482a8e7d816d8eff",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/nhc_routing.ko",
+      "size": 359424,
+      "sha256": "88002a15087d8fce6c1ba679341c18e6257e34988976b113e0f4bf1eb7668c24",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/6lowpan/nhc_udp.ko",
+      "size": 377224,
+      "sha256": "d3fe542a9f81669164d568053534e1d2e2d0028036b3f49d41f14bcba7ea079f",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/8021q/8021q.ko",
+      "size": 1097528,
+      "sha256": "d6d208b30fd3e8fdc71b63201ae50a74082cda945a60bf6a4308e70670196879",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "rtnl-link-vlan"
+      ]
+    },
+    {
+      "path": "net/9p/9pnet.ko",
+      "size": 898160,
+      "sha256": "bbfccf4156dc9d73a69880b9bb95ec65b156170d9de3233818ec444c02dc8709",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/9p/9pnet_fd.ko",
+      "size": 440816,
+      "sha256": "20e62f86274357a249dce6d41aceb736c1ab83bd69b6e89fccc828aa4aad1c0e",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "9p-tcp",
+        "9p-unix",
+        "9p-fd"
+      ]
+    },
+    {
+      "path": "net/bluetooth/bluetooth.ko",
+      "size": 7802304,
+      "sha256": "5b023b67c96d28e17536337cffc68ccfb65f387883387377b2710e938abc7685",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-31"
+      ]
+    },
+    {
+      "path": "net/bluetooth/hidp/hidp.ko",
+      "size": 807528,
+      "sha256": "b06b065c2c08d0ddb2c2212a7faae25eff9bb17bf6250701d0e5a3e8970aa247",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "bt-proto-6"
+      ]
+    },
+    {
+      "path": "net/bluetooth/rfcomm/rfcomm.ko",
+      "size": 1227600,
+      "sha256": "d76533a4188910c964b38343890d4afd2d142e3c37a879e05f11f5b3735b2e3e",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "bt-proto-3"
+      ]
+    },
+    {
+      "path": "net/can/can-bcm.ko",
+      "size": 466168,
+      "sha256": "9745842b49ba0c8caa65a2910cefef82267a1f9aa9bbf1ee0be2b579f609c6a4",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "can-proto-2"
+      ]
+    },
+    {
+      "path": "net/can/can-gw.ko",
+      "size": 425376,
+      "sha256": "876233ce18fcd11648465ef14df3e217e785802637c3af44f3dc5c717d3f5bb8",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "can-gw"
+      ]
+    },
+    {
+      "path": "net/can/can-raw.ko",
+      "size": 465632,
+      "sha256": "e9ce9d21e3ca86fb2c3d03a444aa91a2a65415cbf39e31f4d5b2b62fa23411fc",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "can-proto-1"
+      ]
+    },
+    {
+      "path": "net/can/can.ko",
+      "size": 647120,
+      "sha256": "f994d99f33ba003d4969f8746fc54490cd318093dc5b1bc336e6aeb6303dc894",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-29"
+      ]
+    },
+    {
+      "path": "net/core/dev_addr_lists_test.ko",
+      "size": 370392,
+      "sha256": "8e4bf152398f79ba8f374d463359725b9f875819af07761f086d0081dc397d22",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/ieee802154/6lowpan/ieee802154_6lowpan.ko",
+      "size": 1049024,
+      "sha256": "b3e4d3780860075327e29473f90545a4ec8ba27a125314fa3d9f93616f977c49",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "rtnl-link-lowpan"
+      ]
+    },
+    {
+      "path": "net/ieee802154/ieee802154.ko",
+      "size": 2496824,
+      "sha256": "829561cd5d948881c4d52d8fd596190a68711118f842a2194cc9f3b4bf13dc72",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/ieee802154/ieee802154_socket.ko",
+      "size": 461400,
+      "sha256": "c832c6140737f8d8a8dc7e060bd5fb07ff852501b1043ee91f327fbcc12cccfe",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-36"
+      ]
+    },
+    {
+      "path": "net/l2tp/l2tp_core.ko",
+      "size": 623952,
+      "sha256": "af2bc13962204e3f8ace9bf29c24b8b5dd6666d2003f7e0182bc1d33237d7da5",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/l2tp/l2tp_ppp.ko",
+      "size": 484952,
+      "sha256": "e5ca72910806f9ddde0f78391ee08cce1688144849370218f73f3e12c57fe8ea",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-24-proto-1",
+        "net-l2tp-type-7"
+      ]
+    },
+    {
+      "path": "net/mac802154/mac802154.ko",
+      "size": 2773128,
+      "sha256": "4c2827b1c56423f0b8c393427b59d566117b6232850e493daa7104e805e06acb",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/nfc/nfc.ko",
+      "size": 2048912,
+      "sha256": "f49fda7e0b16120d6232385ea7d9a567f428a217fa16c08be9cf9f369ffe2631",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-39",
+        "net-pf-16-proto-16-family-nfc"
+      ]
+    },
+    {
+      "path": "net/rfkill/rfkill.ko",
+      "size": 304736,
+      "sha256": "bda94209bea007e7149e7dd04557873a1320a88513473f750505bd75493ff689",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "char-major-10-242",
+        "devname:rfkill"
+      ]
+    },
+    {
+      "path": "net/tipc/tipc.ko",
+      "size": 6667880,
+      "sha256": "84d358e65be0ae445f390eea121cf57e05187c41dc70fd9edc8353803a242fc4",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "net/tipc/tipc_diag.ko",
+      "size": 355160,
+      "sha256": "68768dd639a3795e4f76b1fe6e858db5bae6bc3067a799c1ccedb2624848220b",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "net-pf-16-proto-4-type-30"
+      ]
+    },
+    {
+      "path": "net/vmw_vsock/vmw_vsock_virtio_transport.ko",
+      "size": 423960,
+      "sha256": "ba0100b3e2f7a8f12b593eede8bde243a8035bafba5a06b18ed0e3472ae20cb4",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": [
+        "virtio:d00000013v*"
+      ]
+    },
+    {
+      "path": "sound/soc/soc-topology-test.ko",
+      "size": 315768,
+      "sha256": "f92d45e4a4233d67c8da415d805dca687adf837437169d09ad7f1d9a96f18704",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    },
+    {
+      "path": "sound/soc/soc-utils-test.ko",
+      "size": 204792,
+      "sha256": "fdd53c8fc6f85bba97e557e3d74b40606dd13c57d1cc830227f4ecfa344f980c",
+      "vermagic": "6.18.39-4k-g972e0971c94c-dirty SMP preempt mod_unload modversions aarch64",
+      "scmversion": [
+        "g181fd7ddd87f"
+      ],
+      "aliases": []
+    }
+  ],
+  "required_tlmm_exports": {
+    "msm_qup_read": {
+      "crc": "0x0ce9f098",
+      "provider": "vmlinux",
+      "export": "EXPORT_SYMBOL"
+    },
+    "msm_qup_write": {
+      "crc": "0xe7059f23",
+      "provider": "vmlinux",
+      "export": "EXPORT_SYMBOL"
+    },
+    "msm_gpio_mpm_wake_set": {
+      "crc": "0xd7c04c7b",
+      "provider": "vmlinux",
+      "export": "EXPORT_SYMBOL"
+    },
+    "msm_gpio_get_pin_address": {
+      "crc": "0xd1db6549",
+      "provider": "vmlinux",
+      "export": "EXPORT_SYMBOL"
+    }
+  },
+  "source_files_sha256": {
+    "drivers/pinctrl/qcom/pinctrl-cliffs.c": "f80d2183e209765ac411b7e7799a95d66d5063f3d4106f2c92c0c3bf782b5aff",
+    "drivers/pinctrl/qcom/pinctrl-msm.c": "6d1bc9a3edaedf6c732516f5d658381c934fea4633af5e9348cb90e4bc34bcf6",
+    "drivers/pinctrl/qcom/pinctrl-sm8650.c": "bd28b693d86f2da470ad47097992a53f19c1c7829e8dc0c0a8b679b8aba0d0e8",
+    "drivers/clk/qcom/gcc-cliffs.c": "56a3072f50e4de4b2ca542d3005b8120ce4ef56e4dacea177e663604b7e8d050",
+    "drivers/clk/qcom/vdd-class.c": "51c590cd46907af28973704f3248ab3d51e013d003a9b39c598c3e3b08a2c1a7",
+    "drivers/clk/qcom/clk-regmap.c": "daa35fd4f93a5abf9f69bff8adbb3da7ba4c3fb6339c6dadc8935a4490c4d859",
+    "drivers/clk/qcom/clk-rcg2.c": "df8d60c74217c62982cb5af0d9a7e9a0d2ecd676d0b697435c4b99d203b8476b",
+    "drivers/clk/qcom/clk-branch.c": "21f7d9817066f8dc3204bedd7ae709de973e8b55da9743f3f4c2d864c36fc5a7",
+    "drivers/clk/qcom/clk-alpha-pll.c": "75cb5769645aad99d22be9842f571719e164128946d7d2c68895ede372fdf219",
+    "drivers/clk/qcom/reset.c": "8d4fa753ce661b4a3dbc96181974b5bc10a60f1ba4411d4929eb40f7c683905c",
+    "drivers/clk/qcom/gcc-sm8650.c": "db698ec94a8e507151bac73c90dbda24226f74cadbbcd86a7525ef85ab0faef2",
+    "drivers/clk/qcom/clk-alpha-pll.h": "193dd48eb2a2e756afc10f0cc8ce1e6d549caaa487fdc84d16143ea557e9b9de",
+    "drivers/clk/qcom/clk-regmap.h": "bffb2677c269ef95bfb362d04a24f94bb8eeeaf231e4498fe20dc3efea46dd83",
+    "drivers/clk/qcom/clk-branch.h": "2006af2853c11d52e37f79c47f8b6cc1959c2c97a27f2bb97eeb300827c1a947",
+    "drivers/clk/qcom/clk-rcg.h": "eba338e3624c950e51382ce743e406473474231541797b7d8a2fa590db89363d",
+    "drivers/clk/qcom/reset.h": "b4fdb7ba369e34c890745a28083bc068f3c4b4a2d71abaa774669edb74184109",
+    "drivers/clk/qcom/vdd-class.h": "4c9f2beb8993bde16747284bfabf95565ef84cd5a91a8918d4b890e2c46c736e",
+    "drivers/clk/qcom/vdd-level.h": "af90e9f14375d28917934fad9e180cd30934e624cdf52e2b4f227f3380c19e1f",
+    "drivers/pinctrl/qcom/pinctrl-msm.h": "dc28ff936ffe5c68003737768371ec3f0b7c3d3481b4533d348eaa0b59be3d08",
+    "include/linux/pinctrl/qcom-pinctrl.h": "8ac876dc66c1855ba0f40ad4a5b710939ab71f643c63bea19886977e5b8a74c8",
+    "include/dt-bindings/clock/qcom,gcc-cliffs.h": "34f8d0c0230cd1a45de53696dda0128a107cad3fe6f5c1cc12f2f62dbbd133de"
+  },
+  "build_log": {
+    "local_path": "logs/kernel-link-check.log",
+    "size": 184264,
+    "sha256": "9b1355aa981ac0f643baab67ebbf417e32d0683d1e44e0bd4d379dc6b9cb8ecd",
+    "warning_or_error_lines": 0
+  },
+  "limitations": [
+    "Distro Clang 23.1.5 and host GCC 16.2.1, not pinned ACK Clang/Rust/Kleaf environment.",
+    "Resolved config has no Rust or Rust Binder; this is an explicitly modified GKI-derived compiler/link test.",
+    "RPMh/ARC transport, complete board driver closure, UFS/ICE/MCQ, native board DT and rebuilt vendor modules remain unresolved.",
+    "Image and modules are uninstalled local build artifacts, not a Peridot boot package. No on-device load, I/O, boot, flash or reboot test."
+  ]
+}
