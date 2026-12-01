@@ -1553,6 +1553,24 @@ const struct clk_ops clk_rcg2_shared_ops = {
 };
 EXPORT_SYMBOL_GPL(clk_rcg2_shared_ops);
 
+/* Shared parking and voltage votes for explicitly opted-in controllers. */
+const struct clk_ops clk_rcg2_shared_vdd_ops = {
+	.prepare = clk_prepare_regmap,
+	.unprepare = clk_unprepare_regmap,
+	.pre_rate_change = clk_pre_change_regmap,
+	.post_rate_change = clk_post_change_regmap,
+	.init = clk_rcg2_shared_init,
+	.enable = clk_rcg2_shared_enable,
+	.disable = clk_rcg2_shared_disable,
+	.get_parent = clk_rcg2_shared_get_parent,
+	.set_parent = clk_rcg2_shared_set_parent,
+	.recalc_rate = clk_rcg2_shared_recalc_rate,
+	.determine_rate = clk_rcg2_determine_rate,
+	.set_rate = clk_rcg2_shared_set_rate,
+	.set_rate_and_parent = clk_rcg2_shared_set_rate_and_parent,
+};
+EXPORT_SYMBOL_GPL(clk_rcg2_shared_vdd_ops);
+
 const struct clk_ops clk_rcg2_shared_floor_ops = {
 	.enable = clk_rcg2_shared_enable,
 	.disable = clk_rcg2_shared_disable,
@@ -1733,6 +1751,17 @@ static const struct clk_ops clk_rcg2_dfs_ops = {
 	.recalc_rate = clk_rcg2_dfs_recalc_rate,
 };
 
+static const struct clk_ops clk_rcg2_dfs_vdd_ops = {
+	.prepare = clk_prepare_regmap,
+	.unprepare = clk_unprepare_regmap,
+	.pre_rate_change = clk_pre_change_regmap,
+	.post_rate_change = clk_post_change_regmap,
+	.is_enabled = clk_rcg2_is_enabled,
+	.get_parent = clk_rcg2_get_parent,
+	.determine_rate = clk_rcg2_dfs_determine_rate,
+	.recalc_rate = clk_rcg2_dfs_recalc_rate,
+};
+
 static int clk_rcg2_enable_dfs(const struct clk_rcg_dfs_data *data,
 			       struct regmap *regmap)
 {
@@ -1753,7 +1782,8 @@ static int clk_rcg2_enable_dfs(const struct clk_rcg_dfs_data *data,
 	 * their own I/O region
 	 */
 	init->flags |= CLK_GET_RATE_NOCACHE;
-	init->ops = &clk_rcg2_dfs_ops;
+	init->ops = rcg->clkr.vdd_data.rate_max ?
+		&clk_rcg2_dfs_vdd_ops : &clk_rcg2_dfs_ops;
 
 	rcg->freq_tbl = NULL;
 
