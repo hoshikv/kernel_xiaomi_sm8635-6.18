@@ -1,0 +1,122 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Upstream-style Linux 6.18 Device Tree for Xiaomi POCO F6 (peridot, SM8635).
+ */
+
+/dts-v1/;
+
+#include <dt-bindings/regulator/qcom,rpmh-regulator.h>
+#include "sm8635-cliffs.dtsi"
+
+/ {
+	model = "Xiaomi POCO F6 (Peridot, SM8635)";
+	compatible = "xiaomi,peridot", "qcom,cliffs-mtp", "qcom,cliffs";
+	qcom,msm-id = <614 0x10000>, <632 0x10000>;
+	qcom,board-id = <8 0>;
+	xiaomi,miboard-id = <0x8 0>;
+
+	chosen {
+		bootargs = "ignore_loglevel loglevel=8 initcall_debug printk.time=1";
+	};
+};
+
+&apps_rsc {
+	regulators-0 {
+		compatible = "qcom,pmxr2230-rpmh-regulators";
+		qcom,pmic-id = "b";
+
+		vreg_s2b_1p3: smps2 {
+			regulator-name = "vreg_s2b_1p3";
+			regulator-min-microvolt = <1256000>;
+			regulator-max-microvolt = <1408000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_RET>;
+		};
+
+		vreg_l2b_0p9: ldo2 {
+			regulator-name = "vreg_l2b_0p9";
+			regulator-min-microvolt = <880000>;
+			regulator-max-microvolt = <950000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+			regulator-allow-set-load;
+			regulator-allowed-modes = <RPMH_REGULATOR_MODE_LPM
+						   RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l4b_1p2: ldo4 {
+			regulator-name = "vreg_l4b_1p2";
+			regulator-min-microvolt = <1200000>;
+			regulator-max-microvolt = <1200000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+			regulator-allow-set-load;
+			regulator-allowed-modes = <RPMH_REGULATOR_MODE_LPM
+						   RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l5b_1p2: ldo5 {
+			regulator-name = "vreg_l5b_1p2";
+			regulator-min-microvolt = <1200000>;
+			regulator-max-microvolt = <1200000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+			regulator-allow-set-load;
+			regulator-allowed-modes = <RPMH_REGULATOR_MODE_LPM
+						   RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l12b_2p9: ldo12 {
+			regulator-name = "vreg_l12b_2p9";
+			regulator-min-microvolt = <2400000>;
+			regulator-max-microvolt = <2960000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+			regulator-allow-set-load;
+			regulator-allowed-modes = <RPMH_REGULATOR_MODE_LPM
+						   RPMH_REGULATOR_MODE_HPM>;
+		};
+	};
+
+	regulators-1 {
+		compatible = "qcom,pm8550vs-rpmh-regulators";
+		qcom,pmic-id = "d";
+
+		vreg_l1d_0p9: ldo1 {
+			regulator-name = "vreg_l1d_0p9";
+			regulator-min-microvolt = <866000>;
+			regulator-max-microvolt = <958000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+			regulator-allow-set-load;
+			regulator-allowed-modes = <RPMH_REGULATOR_MODE_LPM
+						   RPMH_REGULATOR_MODE_HPM>;
+		};
+
+		vreg_l3d_1p2: ldo3 {
+			regulator-name = "vreg_l3d_1p2";
+			regulator-min-microvolt = <1140000>;
+			regulator-max-microvolt = <1260000>;
+			regulator-initial-mode = <RPMH_REGULATOR_MODE_HPM>;
+			regulator-allow-set-load;
+			regulator-allowed-modes = <RPMH_REGULATOR_MODE_LPM
+						   RPMH_REGULATOR_MODE_HPM>;
+		};
+	};
+};
+
+&ufs_mem_phy {
+	vdda-phy-supply = <&vreg_l1d_0p9>;
+	vdda-phy-max-microamp = <213030>;
+	vdda-phy-min-microvolt = <912000>;
+	vdda-pll-supply = <&vreg_l4b_1p2>;
+	vdda-pll-max-microamp = <18340>;
+	vdda-qref-supply = <&vreg_l2b_0p9>;
+	vdda-qref-max-microamp = <64500>;
+	status = "okay";
+};
+
+&ufs_mem_hc {
+	reset-gpios = <&tlmm 178 GPIO_ACTIVE_LOW>;
+	vcc-supply = <&vreg_l12b_2p9>;
+	vcc-max-microamp = <1200000>;
+	vccq-supply = <&vreg_l3d_1p2>;
+	vccq-max-microamp = <1200000>;
+	qcom,vddp-ref-clk-supply = <&vreg_l5b_1p2>;
+	qcom,vddp-ref-clk-max-microamp = <100>;
+	status = "okay";
+};

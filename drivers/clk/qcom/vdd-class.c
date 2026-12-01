@@ -58,6 +58,9 @@ static int clk_vote_vdd_class(struct clk_vdd_class *vdd, unsigned int level,
 {
 	int ret;
 
+	if (vdd->bypass)
+		return 0;
+
 	if (level >= vdd->num_levels || !vdd->regulator)
 		return -EINVAL;
 
@@ -213,8 +216,34 @@ int devm_clk_vdd_init(struct device *dev, struct clk_vdd_class **classes,
 		      unsigned int count)
 {
 	struct clk_vdd_controller *controller;
+	bool has_legacy_supply = false;
 	unsigned int i;
 	int ret;
+
+	for (i = 0; i < count; i++) {
+		char property[48];
+
+		snprintf(property, sizeof(property), "%s-supply", classes[i]->class_name);
+		if (of_property_present(dev->of_node, property)) {
+			has_legacy_supply = true;
+			break;
+		}
+	}
+
+	/*
+	 * Upstream-style device trees express CX/MX corner requirements via
+	 * RPMhPD power-domains instead of downstream qcom,rpmh-arc-regulator
+	 * supplies. Bypass legacy ARC regulator voting in that mode.
+	 */
+	if (!has_legacy_supply && of_property_present(dev->of_node, "power-domains")) {
+		for (i = 0; i < count; i++) {
+			classes[i]->regulator = NULL;
+			classes[i]->proxy_voted = false;
+			classes[i]->bypass = true;
+		}
+		dev_info(dev, "using power-domains; bypassing legacy ARC regulator votes\n");
+		return 0;
+	}
 
 	controller = devm_kzalloc(dev, sizeof(*controller), GFP_KERNEL);
 	if (!controller)

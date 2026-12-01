@@ -18,6 +18,7 @@ struct clk_vdd_class {
 	unsigned int num_levels;
 	unsigned int cur_level;
 	bool proxy_voted;
+	bool bypass;
 };
 
 struct clk_vdd_class_data {
