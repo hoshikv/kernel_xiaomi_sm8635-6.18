@@ -19,8 +19,20 @@
   directs users to build-config-less Kleaf. The baseline helper invokes Kleaf.
 * A declared Kconfig symbol is not proof that a driver supports the device.
   Static reports do not resolve Kconfig dependencies or certify a build.
-* Boot image header v4 / 4 KiB page size are legacy build settings, not measured
-  bootloader capabilities. Verify DTB/DTBO packaging, bootconfig, vendor_boot,
-  vendor_dlkm/system_dlkm layout, module signatures, AVB and recovery separately.
+* Captured active-slot boot/vendor_boot/init_boot images use header v4;
+  boot and vendor_boot page sizes are 4096 bytes. This measures the current
+  image format, not every format the bootloader can accept. DTB/DTBO,
+  bootconfig, module partitions, signatures, AVB and recovery still need
+  a matched 6.18 packaging implementation. The captured vendor ramdisk table
+  truncates its single fragment relative to the header's full ramdisk area;
+  see DEVICE-EVIDENCE.md before using repacking tools.
 * Panel/GPU/camera/firmware userspace interfaces must remain compatible with
   the chosen ROM. No proprietary firmware or 6.1 `.ko` is embedded here.
+
+* The current capture has multiple 6.1 module build identities, including
+  vendor-ramdisk copies and system_dlkm artifacts. A matching loaded module
+  name does not prove which duplicate artifact was loaded. The live 6.1
+  system working is not evidence of compatibility with the 6.18 KMI.
+* Published OSS reserved memory differs from the running FDT, including ADSP
+  and display carveouts. Do not replace the current DTB with the reference
+  merely because it compiles.

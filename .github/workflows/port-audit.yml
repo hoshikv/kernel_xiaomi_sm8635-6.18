@@ -1,4 +1,4 @@
-name: Peridot port structure and source audit
+name: Peridot bring-up checks
 on:
   workflow_dispatch:
     inputs:
@@ -9,6 +9,10 @@ on:
   push:
     branches: [main]
     paths:
+      - drivers/clk/qcom/**
+      - drivers/pinctrl/qcom/**
+      - include/dt-bindings/clock/qcom,gcc-cliffs.h
+      - include/linux/pinctrl/qcom-pinctrl.h
       - porting/**
       - '!porting/reports/**'
       - .github/workflows/port-audit.yml
@@ -20,21 +24,46 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Install host and cross-compilation dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang llvm lld gcc g++ make flex bison bc \
+            libssl-dev libelf-dev libdw-dev libzstd-dev zlib1g-dev dwarves \
+            python3-pyelftools device-tree-compiler lz4
+          mkdir -p "$GITHUB_WORKSPACE/../porting-ci/tmp"
+          echo "TMPDIR=$GITHUB_WORKSPACE/../porting-ci/tmp" >> "$GITHUB_ENV"
       - name: Validate source pins and snapshots
         run: python3 porting/scripts/validate.py
       - name: Check audit parser behavior
-        run: python3 -m unittest discover -s porting/tests -v
+        run: /usr/bin/python3 -m unittest discover -s porting/tests -v
       - name: Check shell syntax
-        run: bash -n porting/ci/import-upstream.sh porting/scripts/build-baseline.sh
+        run: |
+          bash -n porting/ci/import-upstream.sh porting/scripts/build-baseline.sh porting/scripts/check-components.sh
+          sh -n porting/device-tree/build-ack-host-tools.sh
       - name: Audit target Kconfig and board DTS against pinned 6.1 references
         run: |
           python3 porting/scripts/audit.py --kernel-tree . --output porting/reports/generated
           cat porting/reports/generated/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Test actual-source voltage voting with sanitizers
+        run: |
+          python3 porting/tests/clock-vdd/run.py \
+            --out "$GITHUB_WORKSPACE/../porting-ci/clock-vdd" \
+            --cc gcc --sanitize address,undefined
+      - name: Compile Cliffs and shared-driver component objects
+        run: bash porting/scripts/check-components.sh "$GITHUB_WORKSPACE/../porting-ci/components"
+      - name: Verify and compile pinned downstream DT reference
+        run: |
+          python3 porting/device-tree/reference.py verify
+          bash porting/device-tree/build-ack-host-tools.sh "$GITHUB_WORKSPACE/../porting-ci/dtc"
+          python3 porting/device-tree/reference.py build \
+            --out "$GITHUB_WORKSPACE/../porting-ci/device-tree" \
+            --dtc "$GITHUB_WORKSPACE/../porting-ci/dtc/dtc" \
+            --fdtoverlay "$GITHUB_WORKSPACE/../porting-ci/dtc/fdtoverlay"
       - name: Upload migration evidence
         if: github.event_name == 'workflow_dispatch' && inputs.upload_artifact
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

@@ -1,0 +1,47 @@
+{
+  "test": "arm64 W=1 component compilation",
+  "target_compiler": "clang version 23.1.5",
+  "host_compiler": "gcc (GCC) 16.2.1 20260810",
+  "config_sha256": "5442dcb2faa2289c159e240b9b57543d8bb77b607114a471132a446d5d0d2e85",
+  "objects": {
+    "drivers/pinctrl/qcom/pinctrl-cliffs.o": "0a790bee6580b19d0059c0ce70e20cee460c1021a09dd8a55a1976b488367831",
+    "drivers/pinctrl/qcom/pinctrl-msm.o": "63034c9b7b08b013c466d17680178f591ab9a4b8deb3be1f878092429dab6341",
+    "drivers/pinctrl/qcom/pinctrl-sm8650.o": "4db463a96e10c4528eb4576ad6e633f6a10bd34c3296a746e1a8fd387cd7b7c2",
+    "drivers/clk/qcom/gcc-cliffs.o": "07ade27c76af6c65116614f31af61fa09598270f92e1a1000efde467d32f057b",
+    "drivers/clk/qcom/vdd-class.o": "8d9196282799acbf6498d3da084c4a916e63c1f4edbb3ba88619498d0f0f3605",
+    "drivers/clk/qcom/clk-regmap.o": "17a49e38e323f1ca4352b9e65f0fd2878c9eb3e8bdec178ca4b03cd428763ecd",
+    "drivers/clk/qcom/clk-rcg2.o": "2c0000dde1f6110e0f2ab2a4c7c6f058bf863a174557d9762fdc6c38fbecb64b",
+    "drivers/clk/qcom/clk-branch.o": "03870820c0a2f9a1dbb57667965e3d447fcd74ad0b35a866108ac3ce95f2566a",
+    "drivers/clk/qcom/clk-alpha-pll.o": "1a7f702cad226d0d7c2211f03131e1994685136ef4e20a40ba6ef51e787843b1",
+    "drivers/clk/qcom/reset.o": "f6db9c61fe123ca63e26255ba3f666bc57ec2dcf63f1068307735939702288cb",
+    "drivers/clk/qcom/gcc-sm8650.o": "ac28a7722e525f1de07350f902bbb78bd5e9df3dc17fcd1ebfb504723d20c512"
+  },
+  "limitations": [
+    "Not pinned ACK release tooling.",
+    "No final vmlinux/module link or modpost.",
+    "No on-device load or boot test."
+  ],
+  "source_files_sha256": {
+    "drivers/pinctrl/qcom/pinctrl-cliffs.c": "f80d2183e209765ac411b7e7799a95d66d5063f3d4106f2c92c0c3bf782b5aff",
+    "drivers/pinctrl/qcom/pinctrl-msm.c": "6d1bc9a3edaedf6c732516f5d658381c934fea4633af5e9348cb90e4bc34bcf6",
+    "drivers/pinctrl/qcom/pinctrl-sm8650.c": "bd28b693d86f2da470ad47097992a53f19c1c7829e8dc0c0a8b679b8aba0d0e8",
+    "drivers/clk/qcom/gcc-cliffs.c": "56a3072f50e4de4b2ca542d3005b8120ce4ef56e4dacea177e663604b7e8d050",
+    "drivers/clk/qcom/vdd-class.c": "51c590cd46907af28973704f3248ab3d51e013d003a9b39c598c3e3b08a2c1a7",
+    "drivers/clk/qcom/clk-regmap.c": "daa35fd4f93a5abf9f69bff8adbb3da7ba4c3fb6339c6dadc8935a4490c4d859",
+    "drivers/clk/qcom/clk-rcg2.c": "df8d60c74217c62982cb5af0d9a7e9a0d2ecd676d0b697435c4b99d203b8476b",
+    "drivers/clk/qcom/clk-branch.c": "21f7d9817066f8dc3204bedd7ae709de973e8b55da9743f3f4c2d864c36fc5a7",
+    "drivers/clk/qcom/clk-alpha-pll.c": "75cb5769645aad99d22be9842f571719e164128946d7d2c68895ede372fdf219",
+    "drivers/clk/qcom/reset.c": "8d4fa753ce661b4a3dbc96181974b5bc10a60f1ba4411d4929eb40f7c683905c",
+    "drivers/clk/qcom/gcc-sm8650.c": "db698ec94a8e507151bac73c90dbda24226f74cadbbcd86a7525ef85ab0faef2",
+    "drivers/clk/qcom/clk-alpha-pll.h": "193dd48eb2a2e756afc10f0cc8ce1e6d549caaa487fdc84d16143ea557e9b9de",
+    "drivers/clk/qcom/clk-regmap.h": "bffb2677c269ef95bfb362d04a24f94bb8eeeaf231e4498fe20dc3efea46dd83",
+    "drivers/clk/qcom/clk-branch.h": "2006af2853c11d52e37f79c47f8b6cc1959c2c97a27f2bb97eeb300827c1a947",
+    "drivers/clk/qcom/clk-rcg.h": "eba338e3624c950e51382ce743e406473474231541797b7d8a2fa590db89363d",
+    "drivers/clk/qcom/reset.h": "b4fdb7ba369e34c890745a28083bc068f3c4b4a2d71abaa774669edb74184109",
+    "drivers/clk/qcom/vdd-class.h": "4c9f2beb8993bde16747284bfabf95565ef84cd5a91a8918d4b890e2c46c736e",
+    "drivers/clk/qcom/vdd-level.h": "af90e9f14375d28917934fad9e180cd30934e624cdf52e2b4f227f3380c19e1f",
+    "drivers/pinctrl/qcom/pinctrl-msm.h": "dc28ff936ffe5c68003737768371ec3f0b7c3d3481b4533d348eaa0b59be3d08",
+    "include/linux/pinctrl/qcom-pinctrl.h": "8ac876dc66c1855ba0f40ad4a5b710939ab71f643c63bea19886977e5b8a74c8",
+    "include/dt-bindings/clock/qcom,gcc-cliffs.h": "34f8d0c0230cd1a45de53696dda0128a107cad3fe6f5c1cc12f2f62dbbd133de"
+  }
+}

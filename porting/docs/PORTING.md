@@ -48,6 +48,11 @@ Review BORE, ADIOS, Kprofiles, Boeffla and OPlus changes independently. They are
 not prerequisites for the base 6.18 port. Preserve upstream security settings
 unless a documented compatibility decision requires a change.
 
-No stages after source import/scaffolding have passed yet. Build, boot and
-hardware results must be recorded with the exact kernel/module/toolchain pins.
+Initial code for Cliffs TLMM and GCC now exists, with component compilation
+and source-based guard/vote tests. The published DTS reference compiles, and
+live-device differences have been measured. This is partial progress in stage 1;
+the complete SoC/storage closure and all stage exits remain open. The pinned
+Kleaf baseline, final release link, hardware boot and subsystem tests are not
+substituted by component checks. See DEVICE-EVIDENCE.md and the subsystem
+port reports. Record every result with kernel/module/toolchain pins.
 Use `../patches/series` and the ordered queue folders to keep changes reviewable.
