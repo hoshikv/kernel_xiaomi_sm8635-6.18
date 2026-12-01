@@ -47,6 +47,10 @@ inputs += [pathlib.Path(n) for n in ['drivers/clk/qcom/clk-alpha-pll.h',
 'drivers/pinctrl/qcom/pinctrl-msm.h','include/linux/pinctrl/qcom-pinctrl.h',
 'include/dt-bindings/clock/qcom,gcc-cliffs.h']]
 report['source_files_sha256']={str(n):hashlib.sha256(n.read_bytes()).hexdigest() for n in inputs}
+config=(out/'.config').read_text()
+report['rust_enabled']='CONFIG_RUST=y' in config.splitlines()
+report['rust_binder_enabled']=any(x in config.splitlines() for x in ['CONFIG_ANDROID_BINDER_IPC_RUST=y','CONFIG_ANDROID_BINDER_IPC_RUST=m'])
+
 (out/'component-report.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))
 PY

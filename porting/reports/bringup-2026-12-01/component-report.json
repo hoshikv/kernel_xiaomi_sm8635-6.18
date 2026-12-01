@@ -43,5 +43,7 @@
     "drivers/pinctrl/qcom/pinctrl-msm.h": "dc28ff936ffe5c68003737768371ec3f0b7c3d3481b4533d348eaa0b59be3d08",
     "include/linux/pinctrl/qcom-pinctrl.h": "8ac876dc66c1855ba0f40ad4a5b710939ab71f643c63bea19886977e5b8a74c8",
     "include/dt-bindings/clock/qcom,gcc-cliffs.h": "34f8d0c0230cd1a45de53696dda0128a107cad3fe6f5c1cc12f2f62dbbd133de"
-  }
+  },
+  "rust_enabled": false,
+  "rust_binder_enabled": false
 }

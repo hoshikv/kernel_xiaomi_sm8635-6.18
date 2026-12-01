@@ -101,3 +101,12 @@ Cliffs interconnect/SMMU/storage/SCM dependency closure; matching vendor driver
 source builds; native binding/schema migration; matched boot/module-partition
 packaging; then captured hardware boot logs. No boot or blob compatibility
 claim is made until those tests provide evidence.
+
+## Local compiler checks are not a release configuration
+
+The local distro Clang 23/GCC host checks resolve a modified GKI-derived
+component configuration. Although the input GKI defconfig requests Rust and
+Rust Binder, those are **not enabled in the locally resolved config**. This
+is recorded explicitly in the component report. The full local Image/link
+experiment uses that same configuration; even success would not replace the
+pinned Clang r596125 / Rust 1.91.1.p4 Kleaf baseline or establish a release.
