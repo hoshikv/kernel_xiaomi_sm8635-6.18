@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "bytes": 364003,
+      "file": "cliffs.dtb",
+      "sha256": "6739074fbe114aecfd3044e5f05c400e512442fd92d5d352de461eba5e760cab"
+    },
+    {
+      "bytes": 364007,
+      "file": "cliffs7.dtb",
+      "sha256": "b05c287c627cec45f082b9e2d38ccc395333668a07ed20c6aad08cbc75643bd5"
+    },
+    {
+      "bytes": 364007,
+      "file": "cliffsp.dtb",
+      "sha256": "2d2855716e04ec1217c5dfa4e4f9c5a9ffdb86113e51444e30cbb55768de8250"
+    },
+    {
+      "bytes": 364011,
+      "file": "cliffs7p.dtb",
+      "sha256": "31042ac3273c90cd433664afce046798b6a7bd19953494c493a4c0b98ae479a3"
+    },
+    {
+      "bytes": 70756,
+      "file": "peridot-sm8635-overlay.dtbo",
+      "sha256": "6eb5bfbdd3e4bb49bf87c626c87bad5624a59d6ecb9c29ff30bb3160204bf42f"
+    },
+    {
+      "bytes": 414787,
+      "file": "cliffs-peridot.dtb",
+      "sha256": "dfa8bcbd394d94f8e56f9f76f9a58c636406e5ec55f9c1054c61177f0ee3d1af"
+    },
+    {
+      "bytes": 414791,
+      "file": "cliffs7-peridot.dtb",
+      "sha256": "abd20de44dd4ea48ecf21f5099eafa3870bc3a14082837f4e0a91f999ebaa044"
+    },
+    {
+      "bytes": 414791,
+      "file": "cliffsp-peridot.dtb",
+      "sha256": "dc0e236ed1ce747ce9d13de07cfd30d59ea00381156983f01a33934432d8e1b2"
+    },
+    {
+      "bytes": 414795,
+      "file": "cliffs7p-peridot.dtb",
+      "sha256": "59ababef6bbe3dfcc2e3b740de7463652ef05e90d537f9a12919200aba8bafc4"
+    }
+  ],
+  "comparison_with_host_dtc_1_8_1": true,
+  "overlay_root_metadata": "libfdt/fdtoverlay does not merge overlay-root model, compatible or selection IDs. These remain separate bootloader selector metadata; no root-property fixup is fabricated by this tool.",
+  "reference_only": true,
+  "schema_version": 1,
+  "tools": {
+    "cpp": "cpp (GCC) 16.2.1 20260810",
+    "dtc": "Version: DTC 1.7.2-g52f07dcc"
+  },
+  "validation_scope": "Preprocessing, DTC syntax, symbol fixups and libfdt overlay application only. No dtbs_check, target driver verification, bootability or flashing claim.",
+  "verification": {
+    "direct_external_headers": 31,
+    "dts_dtsi": 38,
+    "header_entries_including_symlinks_and_targets": 35,
+    "pinned_files": 75,
+    "sources": {
+      "dts": {
+        "commit": "0eeb0f4d031e0554c96c0a9a886cf35242fe8748",
+        "ref": "peridot-u-oss",
+        "url": "https://github.com/MiCode/kernel_devicetree.git"
+      },
+      "headers": {
+        "commit": "a45d4bfc9c7357cbff7713ef2f60dab718bd6aac",
+        "ref": "main",
+        "url": "https://github.com/hoshikv/kernel_xiaomi_sm8635.git"
+      }
+    },
+    "verified": true
+  },
+  "warning_counts": {
+    "cliffs": {
+      "avoid_default_addr_size": 9,
+      "avoid_unnecessary_addr_size": 1,
+      "gpios_property": 2,
+      "graph_child_address": 1,
+      "graph_port": 25,
+      "i2c_bus_reg": 1,
+      "pci_device_bus_num": 1,
+      "pci_device_reg": 1,
+      "ranges_format": 1,
+      "reg_format": 4,
+      "simple_bus_reg": 1,
+      "spi_bus_reg": 1,
+      "unique_unit_address": 1,
+      "unit_address_format": 1,
+      "unit_address_vs_reg": 43
+    },
+    "cliffs7": {
+      "avoid_default_addr_size": 9,
+      "avoid_unnecessary_addr_size": 1,
+      "gpios_property": 2,
+      "graph_child_address": 1,
+      "graph_port": 25,
+      "i2c_bus_reg": 1,
+      "pci_device_bus_num": 1,
+      "pci_device_reg": 1,
+      "ranges_format": 1,
+      "reg_format": 4,
+      "simple_bus_reg": 1,
+      "spi_bus_reg": 1,
+      "unique_unit_address": 1,
+      "unit_address_format": 1,
+      "unit_address_vs_reg": 43
+    },
+    "cliffs7p": {
+      "avoid_default_addr_size": 9,
+      "avoid_unnecessary_addr_size": 1,
+      "gpios_property": 2,
+      "graph_child_address": 1,
+      "graph_port": 25,
+      "i2c_bus_reg": 1,
+      "pci_device_bus_num": 1,
+      "pci_device_reg": 1,
+      "ranges_format": 1,
+      "reg_format": 4,
+      "simple_bus_reg": 1,
+      "spi_bus_reg": 1,
+      "unique_unit_address": 1,
+      "unit_address_format": 1,
+      "unit_address_vs_reg": 43
+    },
+    "cliffsp": {
+      "avoid_default_addr_size": 9,
+      "avoid_unnecessary_addr_size": 1,
+      "gpios_property": 2,
+      "graph_child_address": 1,
+      "graph_port": 25,
+      "i2c_bus_reg": 1,
+      "pci_device_bus_num": 1,
+      "pci_device_reg": 1,
+      "ranges_format": 1,
+      "reg_format": 4,
+      "simple_bus_reg": 1,
+      "spi_bus_reg": 1,
+      "unique_unit_address": 1,
+      "unit_address_format": 1,
+      "unit_address_vs_reg": 43
+    },
+    "peridot-sm8635-overlay": {
+      "avoid_default_addr_size": 28,
+      "avoid_unnecessary_addr_size": 1,
+      "i2c_bus_reg": 1,
+      "pci_device_bus_num": 1,
+      "pci_device_reg": 1,
+      "reg_format": 14,
+      "simple_bus_reg": 1,
+      "spi_bus_reg": 1,
+      "unique_unit_address": 1,
+      "unit_address_format": 1,
+      "unit_address_vs_reg": 37
+    }
+  }
+}

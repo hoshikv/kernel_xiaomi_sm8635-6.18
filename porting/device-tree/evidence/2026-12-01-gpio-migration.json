@@ -1,0 +1,72 @@
+{
+  "all_four_merges_contain_native_property_and_remove_legacy": true,
+  "artifacts": [
+    {
+      "bytes": 363984,
+      "file": "cliffs.dtb",
+      "sha256": "d55a6133580874eb34cc02bcb3fc427810d2c27227caf074c45fee6323bf1717"
+    },
+    {
+      "bytes": 363988,
+      "file": "cliffs7.dtb",
+      "sha256": "4815b02db3aed1ceb1b8a74ba0340881e8769f4ae8986f0fe0411bb0019799aa"
+    },
+    {
+      "bytes": 363988,
+      "file": "cliffsp.dtb",
+      "sha256": "7a1be67c3e06977d31182fa48cdee3249a06d1eba54db97473873e097501fcc0"
+    },
+    {
+      "bytes": 363992,
+      "file": "cliffs7p.dtb",
+      "sha256": "2e2c43a29be2f8f0d939250eb6df62ff4e947195023cb57fde3715634a40c0f7"
+    },
+    {
+      "bytes": 70756,
+      "file": "peridot-sm8635-overlay.dtbo",
+      "sha256": "6eb5bfbdd3e4bb49bf87c626c87bad5624a59d6ecb9c29ff30bb3160204bf42f"
+    },
+    {
+      "bytes": 414768,
+      "file": "cliffs-peridot.dtb",
+      "sha256": "3831485fc1772eb06927ffde72462e6e0da578445ecfb45a46025aacc834f3a8"
+    },
+    {
+      "bytes": 414772,
+      "file": "cliffs7-peridot.dtb",
+      "sha256": "ad4a854994f4ed70c86ecca1fb5c5c17fe233bfb4201ee089370dd092f557b20"
+    },
+    {
+      "bytes": 414772,
+      "file": "cliffsp-peridot.dtb",
+      "sha256": "8564d5f839e428d50bc29ec872c7013ec7137d163d1273eaaf10b94b6f35ab01"
+    },
+    {
+      "bytes": 414776,
+      "file": "cliffs7p-peridot.dtb",
+      "sha256": "81719be95479819f3553a7561dd4a283cdc13d53dff933a89ee65f925a18bba1"
+    }
+  ],
+  "migration": "0001-tlmm-native-reserved-gpio-ranges.patch",
+  "native_start_count_pairs": [
+    8,
+    4,
+    56,
+    5
+  ],
+  "original_reference_unchanged": true,
+  "patch_sha256": "f196c8c5b0ad208eaf0ad6e289063d5d71c170f5b49d4891411ac51a2b853d2d",
+  "reserved_gpio_set": [
+    8,
+    9,
+    10,
+    11,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "schema_version": 1,
+  "scope": "Isolated source-copy migration, DTC compilation and overlay application only; not schema or hardware validation"
+}

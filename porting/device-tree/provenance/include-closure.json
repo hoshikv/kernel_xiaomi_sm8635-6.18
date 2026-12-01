@@ -1,0 +1,220 @@
+{
+  "entrypoints": [
+    "qcom/peridot-sm8635-overlay.dts",
+    "qcom/cliffs.dts",
+    "qcom/cliffs7.dts",
+    "qcom/cliffsp.dts",
+    "qcom/cliffs7p.dts"
+  ],
+  "files": {
+    "qcom/peridot-sm8635-overlay.dts": [
+      "qcom/peridot-sm8635.dtsi"
+    ],
+    "qcom/peridot-sm8635.dtsi": [
+      "qcom/peridot-pinctrl.dtsi",
+      "qcom/xiaomi-sm8635-common.dtsi",
+      "qcom/cliffs-pm7550ba.dtsi"
+    ],
+    "qcom/peridot-pinctrl.dtsi": [],
+    "qcom/xiaomi-sm8635-common.dtsi": [
+      "qcom/cliffs-mtp.dtsi"
+    ],
+    "qcom/cliffs-mtp.dtsi": [
+      "qcom/cliffs-pmic-overlay.dtsi",
+      "qcom/cliffs-thermal-overlay.dtsi"
+    ],
+    "qcom/cliffs-pmic-overlay.dtsi": [
+      "qcom/pmk8550.dtsi",
+      "qcom/pmxr2230.dtsi",
+      "qcom/pm8550vs.dtsi",
+      "qcom/pm8550ve.dtsi",
+      "qcom/pmr735a.dtsi",
+      "qcom/pm8010.dtsi"
+    ],
+    "qcom/pmk8550.dtsi": [],
+    "qcom/pmxr2230.dtsi": [],
+    "qcom/pm8550vs.dtsi": [],
+    "qcom/pm8550ve.dtsi": [],
+    "qcom/pmr735a.dtsi": [],
+    "qcom/pm8010.dtsi": [],
+    "qcom/cliffs-thermal-overlay.dtsi": [],
+    "qcom/cliffs-pm7550ba.dtsi": [
+      "qcom/pm7550ba.dtsi"
+    ],
+    "qcom/pm7550ba.dtsi": [],
+    "qcom/cliffs.dts": [
+      "qcom/cliffs.dtsi"
+    ],
+    "qcom/cliffs.dtsi": [
+      "qcom/cliffs-coresight.dtsi",
+      "qcom/cliffs-debug.dtsi",
+      "qcom/cliffs-regulators.dtsi",
+      "qcom/cliffs-pinctrl.dtsi",
+      "qcom/cliffs-reserved-memory.dtsi",
+      "qcom/msm-arm-smmu-cliffs.dtsi",
+      "qcom/cliffs-dma-heaps.dtsi",
+      "qcom/pineapple-gdsc.dtsi",
+      "qcom/ipcc-test.dtsi",
+      "qcom/cliffs-usb.dtsi",
+      "qcom/cliffs-qupv3.dtsi",
+      "qcom/cliffs-pcie.dtsi",
+      "qcom/msm-rdbg.dtsi",
+      "qcom/cliffs-thermal.dtsi"
+    ],
+    "qcom/cliffs-coresight.dtsi": [],
+    "qcom/cliffs-debug.dtsi": [],
+    "qcom/cliffs-regulators.dtsi": [],
+    "qcom/cliffs-pinctrl.dtsi": [],
+    "qcom/cliffs-reserved-memory.dtsi": [],
+    "qcom/msm-arm-smmu-cliffs.dtsi": [],
+    "qcom/cliffs-dma-heaps.dtsi": [],
+    "qcom/pineapple-gdsc.dtsi": [],
+    "qcom/ipcc-test.dtsi": [],
+    "qcom/cliffs-usb.dtsi": [],
+    "qcom/cliffs-qupv3.dtsi": [],
+    "qcom/cliffs-pcie.dtsi": [],
+    "qcom/msm-rdbg.dtsi": [],
+    "qcom/cliffs-thermal.dtsi": [
+      "qcom/cliffs-thermal-modem.dtsi"
+    ],
+    "qcom/cliffs-thermal-modem.dtsi": [],
+    "qcom/cliffs7.dts": [
+      "qcom/cliffs7.dtsi"
+    ],
+    "qcom/cliffs7.dtsi": [
+      "qcom/cliffs.dtsi"
+    ],
+    "qcom/cliffsp.dts": [
+      "qcom/cliffsp.dtsi"
+    ],
+    "qcom/cliffsp.dtsi": [
+      "qcom/cliffs.dtsi"
+    ],
+    "qcom/cliffs7p.dts": [
+      "qcom/cliffs7p.dtsi"
+    ],
+    "qcom/cliffs7p.dtsi": [
+      "qcom/cliffs7.dtsi"
+    ]
+  },
+  "external_headers": {
+    "dt-bindings/gpio/gpio.h": [
+      "qcom/cliffs-mtp.dtsi",
+      "qcom/cliffs-pmic-overlay.dtsi",
+      "qcom/cliffs.dtsi",
+      "qcom/cliffs-pcie.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-adc5-gen3-pmxr2230.h": [
+      "qcom/cliffs-pmic-overlay.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-adc5-gen3-smb139x.h": [
+      "qcom/cliffs-pmic-overlay.dtsi"
+    ],
+    "dt-bindings/spmi/spmi.h": [
+      "qcom/cliffs-pmic-overlay.dtsi",
+      "qcom/pmk8550.dtsi",
+      "qcom/pmxr2230.dtsi",
+      "qcom/pm8550vs.dtsi",
+      "qcom/pm8550ve.dtsi",
+      "qcom/pmr735a.dtsi",
+      "qcom/pm8010.dtsi",
+      "qcom/pm7550ba.dtsi",
+      "qcom/cliffs-pm7550ba.dtsi",
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/input/input.h": [
+      "qcom/pmk8550.dtsi"
+    ],
+    "dt-bindings/interrupt-controller/irq.h": [
+      "qcom/pmk8550.dtsi",
+      "qcom/pmxr2230.dtsi",
+      "qcom/pm8550vs.dtsi",
+      "qcom/pm8550ve.dtsi",
+      "qcom/pmr735a.dtsi",
+      "qcom/pm8010.dtsi",
+      "qcom/pm7550ba.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-adc5-gen3-pmk8550.h": [
+      "qcom/pmk8550.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550.h": [
+      "qcom/pmk8550.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550b.h": [
+      "qcom/pmk8550.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550vx.h": [
+      "qcom/pmk8550.dtsi"
+    ],
+    "dt-bindings/thermal/thermal_qti.h": [
+      "qcom/cliffs-thermal-overlay.dtsi",
+      "qcom/cliffs-thermal.dtsi",
+      "qcom/cliffs-thermal-modem.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-vadc.h": [
+      "qcom/cliffs-pm7550ba.dtsi"
+    ],
+    "dt-bindings/iio/qcom,spmi-adc5-gen3-pm7550ba.h": [
+      "qcom/cliffs-pm7550ba.dtsi"
+    ],
+    "dt-bindings/clock/qcom,camcc-cliffs.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/clock/qcom,dispcc-pineapple.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/clock/qcom,gcc-cliffs.h": [
+      "qcom/cliffs.dtsi",
+      "qcom/cliffs-usb.dtsi",
+      "qcom/cliffs-pcie.dtsi"
+    ],
+    "dt-bindings/clock/qcom,gpucc-cliffs.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/clock/qcom,rpmh.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/clock/qcom,tcsrcc-pineapple.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/clock/qcom,videocc-pineapple.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/interrupt-controller/arm-gic.h": [
+      "qcom/cliffs.dtsi",
+      "qcom/msm-arm-smmu-cliffs.dtsi"
+    ],
+    "dt-bindings/soc/qcom,ipcc.h": [
+      "qcom/cliffs.dtsi",
+      "qcom/ipcc-test.dtsi"
+    ],
+    "dt-bindings/soc/qcom,rpmh-rsc.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/interconnect/qcom,icc.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/interconnect/qcom,cliffs.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/regulator/qcom,rpmh-regulator-levels.h": [
+      "qcom/cliffs.dtsi",
+      "qcom/cliffs-regulators.dtsi"
+    ],
+    "dt-bindings/power/qcom-aoss-qmp.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/clock/qcom,aop-qmp.h": [
+      "qcom/cliffs.dtsi"
+    ],
+    "dt-bindings/soc/qcom,dcc_v2.h": [
+      "qcom/cliffs-debug.dtsi"
+    ],
+    "dt-bindings/arm/msm/qcom_dma_heap_dt_constants.h": [
+      "qcom/cliffs-dma-heaps.dtsi"
+    ],
+    "dt-bindings/phy/qcom,usb3-4nm-qmp-combo.h": [
+      "qcom/cliffs-usb.dtsi"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+From: Peridot 6.18 port
+Subject: [REFERENCE MIGRATION] arm64: dts: cliffs: use native reserved GPIO ranges
+
+Apply only to a working copy of the pinned reference source, from its
+reference/ directory. Preserve the imported reference bytes and manifest.
+
+The legacy property lists individual GPIOs. Native gpiolib interprets
+gpio-reserved-ranges as start/count pairs, so these nine GPIOs are exactly
+represented by <8 4 56 5>. This migration addresses only this property.
+It does not establish driver, schema, firmware or board boot readiness.
+
+--- a/qcom/cliffs.dtsi
++++ b/qcom/cliffs.dtsi
+@@ -732,7 +732,7 @@
+ 		interrupt-controller;
+ 		#interrupt-cells = <2>;
+ 		wakeup-parent = <&pdc>;
+-		qcom,gpios-reserved = <8 9 10 11 56 57 58 59 60>;
++		gpio-reserved-ranges = <8 4 56 5>;
+ 	};
+ 
+ 	spmi_bus: spmi0_bus: qcom,spmi@c42d000 {

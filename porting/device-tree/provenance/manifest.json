@@ -1,0 +1,702 @@
+{
+  "schema_version": 1,
+  "purpose": "Unmodified downstream 6.1 reference closure; not an ACK 6.18 boot tree",
+  "sources": {
+    "dts": {
+      "url": "https://github.com/MiCode/kernel_devicetree.git",
+      "commit": "0eeb0f4d031e0554c96c0a9a886cf35242fe8748",
+      "ref": "peridot-u-oss"
+    },
+    "headers": {
+      "url": "https://github.com/hoshikv/kernel_xiaomi_sm8635.git",
+      "commit": "a45d4bfc9c7357cbff7713ef2f60dab718bd6aac",
+      "ref": "main"
+    }
+  },
+  "entrypoints": [
+    "qcom/peridot-sm8635-overlay.dts",
+    "qcom/cliffs.dts",
+    "qcom/cliffs7.dts",
+    "qcom/cliffsp.dts",
+    "qcom/cliffs7p.dts"
+  ],
+  "files": [
+    {
+      "path": "reference/qcom/cliffs-coresight.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-coresight.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "44a873349d7ba04db2c9905e48033ddc5b908c30",
+      "sha256": "e56be50ff573803ad4fd7774a5ef1c9c3350218cda107e432bcd9c9dd1370e46",
+      "bytes": 91632
+    },
+    {
+      "path": "reference/qcom/cliffs-debug.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-debug.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "9844f1ad6cc1d4c2567e1a4c7e9a2afbfc010ad4",
+      "sha256": "2d99fd5f44cebd26f4b9c393daecb5c87528bca5ee73fb12a5f34abb6f2ef1eb",
+      "bytes": 75125
+    },
+    {
+      "path": "reference/qcom/cliffs-dma-heaps.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-dma-heaps.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "e1246a2b5651c5a3746a52e8d919fd2ec0067bb7",
+      "sha256": "ffc64a607eb2c1db7a3cbf9f74ca932e7dcc45cc02af4aedbd9f35b3eb150930",
+      "bytes": 752
+    },
+    {
+      "path": "reference/qcom/cliffs-mtp.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-mtp.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "623c1496edef5a2abc301ac1a57ddb4cab11f456",
+      "sha256": "2d76a410021b60fb9a7f06d90da270eb6c2b88da8c8a5639e11ba171f5d16928",
+      "bytes": 8269
+    },
+    {
+      "path": "reference/qcom/cliffs-pcie.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-pcie.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "5092c87f062e60003f16f5194fa07a0cd71ab78b",
+      "sha256": "f16cbc2233941ee5dffd3160f3e600f476f616969acc4e72ee63f19769f4a2ac",
+      "bytes": 8157
+    },
+    {
+      "path": "reference/qcom/cliffs-pinctrl.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-pinctrl.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "57ac6f4029f2e004b8e105d3e41458c6a5e48e29",
+      "sha256": "02ca4adeed3fa693317566f2849b7274599aea6c374bf542153c64c467601072",
+      "bytes": 36329
+    },
+    {
+      "path": "reference/qcom/cliffs-pm7550ba.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-pm7550ba.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "6d57433fbb358e380b2e5e9793fb5c3d8ef4f7e8",
+      "sha256": "2fed4bcc64ad3b33125973a6916e68781be107911ee7fe5efb566ab3e9861b46",
+      "bytes": 4115
+    },
+    {
+      "path": "reference/qcom/cliffs-pmic-overlay.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-pmic-overlay.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "eadcdffdd56d8b3d224b43c2720c5874515bebba",
+      "sha256": "e30716124d56dce75c9a2c6fd5a1325504aaff38a849e3d64ad1dcc32417d547",
+      "bytes": 4839
+    },
+    {
+      "path": "reference/qcom/cliffs-qupv3.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-qupv3.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "54e3e17fde2837070aa6d3d525940b75f6d969d3",
+      "sha256": "2f6e309d676c09dfe7fec267247a27d65f72674326c651451b5fd9bed15584fb",
+      "bytes": 31024
+    },
+    {
+      "path": "reference/qcom/cliffs-regulators.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-regulators.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "c353e7ead9d23571327fc012e3ffbefb6410f8c6",
+      "sha256": "a0837c8b8bcc8789636ccc722bd76c366fa066d06d95228edb3babd95461255a",
+      "bytes": 35499
+    },
+    {
+      "path": "reference/qcom/cliffs-reserved-memory.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-reserved-memory.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "9d8a3963999abd40bcbb78f58383435e074ef37f",
+      "sha256": "9fb1362218b3f6ad21653acbb5152ae7f6314dadf2cc53570a12b4ee4cdaf00a",
+      "bytes": 4901
+    },
+    {
+      "path": "reference/qcom/cliffs-thermal-modem.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-thermal-modem.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "08a02040ca8e6541a14038abdc48752916145614",
+      "sha256": "fc17328aee660d6002b275e1a377d1c4e5eb8af760590e84ca13e91381f2276e",
+      "bytes": 8976
+    },
+    {
+      "path": "reference/qcom/cliffs-thermal-overlay.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-thermal-overlay.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "42d3d09d32d12b3a36a4c4ff627e0f4ae8fbd8ed",
+      "sha256": "130fac92b9e03a6e31a7392e408981e6f8d8b16c176338ba3423b6e3021f650d",
+      "bytes": 1762
+    },
+    {
+      "path": "reference/qcom/cliffs-thermal.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-thermal.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "5deba1419186d00e57e8697d5a712eedc2ee7b65",
+      "sha256": "a126fa5ee3f77d40ec11d53d006722cd71552ff76b85009c0fcdca42b04e02e2",
+      "bytes": 25204
+    },
+    {
+      "path": "reference/qcom/cliffs-usb.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs-usb.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "ba3bf9afd42fe23ed520a91f775f7ccb5252e504",
+      "sha256": "8f96338bb35a15b6fae55388bcd69b5a1bc10d7fc89cccd3406dc24965f4eda0",
+      "bytes": 12183
+    },
+    {
+      "path": "reference/qcom/cliffs.dts",
+      "source": "dts",
+      "source_path": "qcom/cliffs.dts",
+      "git_mode": "100644",
+      "git_blob_sha1": "2c9ba1f0f102dd49314ccd35c8341c0543e41e38",
+      "sha256": "ae4e0d8b4c2edf999ff4c95614cd01f7248affc453c399aed1b577c1a7d3563e",
+      "bytes": 146
+    },
+    {
+      "path": "reference/qcom/cliffs.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "08db0136af17b7394a2cded35d0d00cb005fb3f8",
+      "sha256": "61a01d1f40af6c7a72b94c1baf96974219e448ab9450479b98d3ff5d5ad34656",
+      "bytes": 79193
+    },
+    {
+      "path": "reference/qcom/cliffs7.dts",
+      "source": "dts",
+      "source_path": "qcom/cliffs7.dts",
+      "git_mode": "100644",
+      "git_blob_sha1": "4b95fa70e3fad865adae7e61d2b65337004f9aed",
+      "sha256": "3263003e0769f5d40653a9a1269e8a62a77c15b0d329e61bfc3da9232e54a54f",
+      "bytes": 149
+    },
+    {
+      "path": "reference/qcom/cliffs7.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs7.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "061931d3313e035507af5bb3d6236a7b3fa02b45",
+      "sha256": "12abb05b08a102ede321d340140f1f7f9c15d5b8fb0ddfb45212a10a4e515053",
+      "bytes": 210
+    },
+    {
+      "path": "reference/qcom/cliffs7p.dts",
+      "source": "dts",
+      "source_path": "qcom/cliffs7p.dts",
+      "git_mode": "100644",
+      "git_blob_sha1": "31fbe41f1f5c93f134b863c25f3350ff2d98fc80",
+      "sha256": "48e4942a3dc4d024243fc09ff895a7c0abc616153404d806ce44fad48362dd5a",
+      "bytes": 151
+    },
+    {
+      "path": "reference/qcom/cliffs7p.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffs7p.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "0694fa369ea50cb14a161d788a6aca71b1cd5cd1",
+      "sha256": "c696fd4d5bf251edd6b3714e5b64c8bdbbe65c502586a42275695192dea3a040",
+      "bytes": 145
+    },
+    {
+      "path": "reference/qcom/cliffsp.dts",
+      "source": "dts",
+      "source_path": "qcom/cliffsp.dts",
+      "git_mode": "100644",
+      "git_blob_sha1": "f690706885baf462627f7d60533dec9d049e3a59",
+      "sha256": "9f841f6c74a9cef0339feca3fb3101c1ca6672963926c07c1771d0a944c25ff5",
+      "bytes": 149
+    },
+    {
+      "path": "reference/qcom/cliffsp.dtsi",
+      "source": "dts",
+      "source_path": "qcom/cliffsp.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "b0589ff350b732653934f59bce3a90de9490a667",
+      "sha256": "2a48db666d630d7b727952a9c262d62045fa849117119108899e2afdaa512938",
+      "bytes": 143
+    },
+    {
+      "path": "reference/qcom/ipcc-test.dtsi",
+      "source": "dts",
+      "source_path": "qcom/ipcc-test.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "bd89d9e960ec90787c8be38e3b7924909a4fb390",
+      "sha256": "b417ee38a98327db76798d649b203bd9acadc83b1b9247ff76a9f8769af5cf34",
+      "bytes": 1076
+    },
+    {
+      "path": "reference/qcom/msm-arm-smmu-cliffs.dtsi",
+      "source": "dts",
+      "source_path": "qcom/msm-arm-smmu-cliffs.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "23098f9cadcc4a3a786e48370086c53eccda8516",
+      "sha256": "d03c4511304539b8eb6218cdc8a9e17915e3ef26d7c6f2b28d817d11d3feb68d",
+      "bytes": 10635
+    },
+    {
+      "path": "reference/qcom/msm-rdbg.dtsi",
+      "source": "dts",
+      "source_path": "qcom/msm-rdbg.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "bb2adf8d09917c097717f9ba58f76eaf83cc0e2e",
+      "sha256": "eeee8ce9bb912f8a4dea8b146b15d36bce82d6c9f191b20169f5357d8c728574",
+      "bytes": 733
+    },
+    {
+      "path": "reference/qcom/peridot-pinctrl.dtsi",
+      "source": "dts",
+      "source_path": "qcom/peridot-pinctrl.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "0519aa251f7a97bc84c9c1678afed0b6d5848528",
+      "sha256": "3ee219ca6b3ccf994ff40394a4a0bf07c762d17c04cdbe0db0102683424618a3",
+      "bytes": 1454
+    },
+    {
+      "path": "reference/qcom/peridot-sm8635-overlay.dts",
+      "source": "dts",
+      "source_path": "qcom/peridot-sm8635-overlay.dts",
+      "git_mode": "100644",
+      "git_blob_sha1": "d0bff52f497afd7da576a0a5ef9b5f0d4911d29a",
+      "sha256": "b9c484423b07af110fe2f85d1046a6601e965eddb9ad16521ccecdc35a280f06",
+      "bytes": 283
+    },
+    {
+      "path": "reference/qcom/peridot-sm8635.dtsi",
+      "source": "dts",
+      "source_path": "qcom/peridot-sm8635.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "7ebcc815590a6e268242097404495e2f3faca233",
+      "sha256": "9917bd0167edf6f3c946b436f1301cd5d7a83daf41100c8fc120080d311387eb",
+      "bytes": 13859
+    },
+    {
+      "path": "reference/qcom/pineapple-gdsc.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pineapple-gdsc.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "1e8fa1cad58aa6807503c14b3bee4509a66aec72",
+      "sha256": "d6255b87b199ea17ffc5a85dc4543dd650a8250f38b4eb625e61fa418700ce93",
+      "bytes": 9692
+    },
+    {
+      "path": "reference/qcom/pm7550ba.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pm7550ba.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "98104886143f4cd5f65e11309387bd6f6d2b7e66",
+      "sha256": "5da14d40e3d4629d76b9441971873910c7e93ad02f48725a6600db7d6aae6bb5",
+      "bytes": 5768
+    },
+    {
+      "path": "reference/qcom/pm8010.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pm8010.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "6d2d457e4610bd26e4491900dbd5ccbc89c4911d",
+      "sha256": "e606621f826465f41f5524dff82dd3926d9ac61e9402381c670133a022e14980",
+      "bytes": 1718
+    },
+    {
+      "path": "reference/qcom/pm8550ve.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pm8550ve.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "bb6596ee2663ce1b7fa66ed6431a92197764ed81",
+      "sha256": "e7e8ba2c1c54030669d14811cfaf82cbb0c01db7abbca302863da5a3751f397d",
+      "bytes": 1227
+    },
+    {
+      "path": "reference/qcom/pm8550vs.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pm8550vs.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "4eedf4e5c2be3f1accede114e57d428879af96b4",
+      "sha256": "386c895439c56ae7ebdeddba51000e4b87c33bac8187bae5cfe949a9684049a2",
+      "bytes": 4348
+    },
+    {
+      "path": "reference/qcom/pmk8550.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pmk8550.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "fc579cb4d1532b063a2d26bb00788251af2975b8",
+      "sha256": "48e5422e61006742b2d97afa8964166d86cd79b116a7f2acf50d9bbe87b28162",
+      "bytes": 7144
+    },
+    {
+      "path": "reference/qcom/pmr735a.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pmr735a.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "d1459e152b68ed2a82b256419667a92458555401",
+      "sha256": "75f83e5fe50b39d74ede00573401c03af300f6a6ca91f460c46b42c5db78febb",
+      "bytes": 1201
+    },
+    {
+      "path": "reference/qcom/pmxr2230.dtsi",
+      "source": "dts",
+      "source_path": "qcom/pmxr2230.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "d75027dacb9102f6571658289fa2b3318f3fd7bc",
+      "sha256": "50e6bdaa068478b5c63f1658e314c221e924a688a631cd9eed9ff8ff887230d2",
+      "bytes": 6785
+    },
+    {
+      "path": "reference/qcom/xiaomi-sm8635-common.dtsi",
+      "source": "dts",
+      "source_path": "qcom/xiaomi-sm8635-common.dtsi",
+      "git_mode": "100644",
+      "git_blob_sha1": "e65a1092ee2f730bbd368c059828242d3f9c7dda",
+      "sha256": "025ff24e6d90733f7677d193862d7d8149dfa19d364d5ac6f89e8a846e6f1ebd",
+      "bytes": 675
+    },
+    {
+      "path": "reference/include/dt-bindings/arm/msm/qcom_dma_heap_dt_constants.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/arm/msm/qcom_dma_heap_dt_constants.h",
+      "git_mode": "120000",
+      "git_blob_sha1": "eaa1e5dbaf2b95a5c69fe8a587e60676e1843805",
+      "sha256": "e0a7d69bdc6184e5a7038da3678ed9ea889a4c7fc980cbedead61a84de2586a6",
+      "bytes": 43,
+      "symlink_target": "../../../linux/qcom_dma_heap_dt_constants.h"
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,aop-qmp.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,aop-qmp.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "6eea6fe56d24a5c9299198d80cb06cf4ac9257f4",
+      "sha256": "6b80135ffbf957a3d2940ab0e6973deb6bf3c9c9a3a854e827a0fb43d76f3f89",
+      "bytes": 551
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,camcc-cliffs.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,camcc-cliffs.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "c684e83b7ff5193b894e2d0de2a50fe9fdb03f27",
+      "sha256": "03de8c3ce8774f88c92c65cd09ac9b6c7169a62112596872242f779b7817dad9",
+      "bytes": 5496
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,dispcc-pineapple.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,dispcc-pineapple.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "73d2486edff6bfc6a2013c9a8460a3dbe3c113f2",
+      "sha256": "1f03a1608af7fb0e29beb1e8a547e3eafa717cf4f9abceccd670ab7cc5493009",
+      "bytes": 3805
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,gcc-cliffs.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,gcc-cliffs.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "0a7149c3a3667e0432ee7a62cc76811e14cfe9d8",
+      "sha256": "34f8d0c0230cd1a45de53696dda0128a107cad3fe6f5c1cc12f2f62dbbd133de",
+      "bytes": 7002
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,gpucc-cliffs.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,gpucc-cliffs.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "3e001b7d391907fcfdd23ef69e048be330d9e87c",
+      "sha256": "9b46f1db975f942030de7a1fd6f03423673362ab4a9a36c52f5e87aaa7235376",
+      "bytes": 1608
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,rpmh.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,rpmh.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "3ab262893c23377d38af3e480be345114a92bc2d",
+      "sha256": "9e9fafcd1d5584748e2ae1bbb756bd6d1a90a372cddf5c06826914d336d38d1c",
+      "bytes": 1372
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,tcsrcc-pineapple.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,tcsrcc-pineapple.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "7682cc41e0ecf1edb212c8e2d29ff6c3ef3ea04b",
+      "sha256": "783fd662cc00cb812b7f8008c453a48e781ac26c5d25a496c7a36e9423ee44d1",
+      "bytes": 511
+    },
+    {
+      "path": "reference/include/dt-bindings/clock/qcom,videocc-pineapple.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/clock/qcom,videocc-pineapple.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "fefff10ba1bcb41b66a5ddea434dacb018821abe",
+      "sha256": "ad6f5b059ff519ab4f54dd9aab7059f2b322c1a2ff5d7b284ac14c1afff87209",
+      "bytes": 1429
+    },
+    {
+      "path": "reference/include/dt-bindings/gpio/gpio.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/gpio/gpio.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "5566e58196a223ae762069fd9cdc5ac04db18b15",
+      "sha256": "316d53bb1a58752ab9d8fa47ab8a233759f12da5b3cd0569a92cd2d4941edba0",
+      "bytes": 1233
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm7550ba.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm7550ba.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "ffd2163f272cac61e75598a5af11afc1ce3f2b76",
+      "sha256": "53e7b4dbbf332c1f86abf43f5a86a971f08877138cf8645682017e2dc38f1f58",
+      "bytes": 5226
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "fa31ca5f197395b119c5215f565f7fe9d0f007f0",
+      "sha256": "6fb33bdd2710585753ae29dc32280e865d998cb31b8cbcf89e165a52ceffdaff",
+      "bytes": 2192
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550b.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550b.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "210732ade82e3a321e95a57fb287e28e5764420a",
+      "sha256": "9bd0c4c57a5e1cd021251e9799782699d423954e6b3cd47359ae0f93357049f1",
+      "bytes": 6923
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550vx.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-adc5-gen3-pm8550vx.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "5d068c8d2510d38907bd606130aa1441cbd2235c",
+      "sha256": "fc7604867ed668cfc47e69d5a9284bea5f188acd64d1495b5ff60e7e2ce6b348",
+      "bytes": 2334
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-adc5-gen3-pmk8550.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-adc5-gen3-pmk8550.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "db88b7e63e0a665b4098e99a4e3fd0ebbbfb78c5",
+      "sha256": "5ed7efcae1e66544198e4df33b80e10e58b45303b646844544cee462f6a9078d",
+      "bytes": 2762
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-adc5-gen3-pmxr2230.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-adc5-gen3-pmxr2230.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "18536c1ee7072bd634a1174e465f14148f6df340",
+      "sha256": "0f7c54d130c54bb8055521089f3a4f4bb357c01119bff1afa70f6055a2f8c711",
+      "bytes": 2312
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-adc5-gen3-smb139x.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-adc5-gen3-smb139x.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "1a63286c1167737f2ae16b2c27d37e405db91f85",
+      "sha256": "84484ad6922d5bc8e099e2bb8d4e978c38335efc5cdd77312dea43fd755065ae",
+      "bytes": 750
+    },
+    {
+      "path": "reference/include/dt-bindings/iio/qcom,spmi-vadc.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/iio/qcom,spmi-vadc.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "1fbdd6e1db4f2d7f9a5dbaa41c854db4bd43d679",
+      "sha256": "ff6165cb8375ef5ac2a585b4bca46bc8494edd2fc78a22d3de1f8ca2a7bb5d91",
+      "bytes": 15397
+    },
+    {
+      "path": "reference/include/dt-bindings/input/input.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/input/input.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "bcf0ae100f21af8cfe0afc49d0a9107d4dfa62d7",
+      "sha256": "2f7ae2ec64f1b033e9c3d34d9128c0851f86cfffa010a890b46ac49aae4f17ea",
+      "bytes": 538
+    },
+    {
+      "path": "reference/include/dt-bindings/input/linux-event-codes.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/input/linux-event-codes.h",
+      "git_mode": "120000",
+      "git_blob_sha1": "693bbcd2670a41ce72418214217c613d8ad52037",
+      "sha256": "7a4b0eb4821228c164381b743ae67442fad85651359c2470eda69e5aedd398ad",
+      "bytes": 36,
+      "symlink_target": "../../uapi/linux/input-event-codes.h"
+    },
+    {
+      "path": "reference/include/dt-bindings/interconnect/qcom,cliffs.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/interconnect/qcom,cliffs.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "286ffa5ba0d6774a7cab34d5fbd552f7d43d232f",
+      "sha256": "18cd161d814f61af4ac0f2a8e44c786abf974317cf5bfd02f9251620b23868dc",
+      "bytes": 6171
+    },
+    {
+      "path": "reference/include/dt-bindings/interconnect/qcom,icc.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/interconnect/qcom,icc.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "58b5d1ee506e169a6b91643e58b1f40d983b86a7",
+      "sha256": "b22053c1218e350b364ecdae2df60ca0bc42c306d99f64b1efeee97e8b577d22",
+      "bytes": 1579
+    },
+    {
+      "path": "reference/include/dt-bindings/interrupt-controller/arm-gic.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/interrupt-controller/arm-gic.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "35b6f69b7db6a0d67fcae08be908e7b2d94a5ab7",
+      "sha256": "a0e0b6ab839734b481d8842769f45c88cd6912f8f97ed0b32a9a45c5d9d65fda",
+      "bytes": 536
+    },
+    {
+      "path": "reference/include/dt-bindings/interrupt-controller/irq.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/interrupt-controller/irq.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "9e3d183e138191fe5227cb5ffc5ff52d81036b15",
+      "sha256": "392400a309a54ea5b1a2ac2e52773d3ab68e07323109b9aed88a69fedc74e082",
+      "bytes": 611
+    },
+    {
+      "path": "reference/include/dt-bindings/phy/qcom,usb3-4nm-qmp-combo.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/phy/qcom,usb3-4nm-qmp-combo.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "3c0845bca9081f91b28888d80a4c25d0b6513d7a",
+      "sha256": "43e0c25b0ff18a0af4a1b7fa874e04b566d626aa028939d9bb25ca7cce28422f",
+      "bytes": 41380
+    },
+    {
+      "path": "reference/include/dt-bindings/power/qcom-aoss-qmp.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/power/qcom-aoss-qmp.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "ec336d31dee4d665c78e20e6a3d6786559f05f01",
+      "sha256": "af04b36cf82432257709e07a249c7f27c2fbeb13cfef76ab3ffd5af1f489f5b5",
+      "bytes": 343
+    },
+    {
+      "path": "reference/include/dt-bindings/regulator/qcom,rpmh-regulator-levels.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/regulator/qcom,rpmh-regulator-levels.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "894f9ffb71d9868988ecc17907203b6f33d4fbba",
+      "sha256": "bcad4eccd8b1fdb7ab14a89a4dcd0e9adf4a5f472d970d0e554b8e973611b12c",
+      "bytes": 3195
+    },
+    {
+      "path": "reference/include/dt-bindings/soc/qcom,dcc_v2.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/soc/qcom,dcc_v2.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "2898ab083c454b62187433857530c540cbeea227",
+      "sha256": "ba1f426151f290f203a58fe8187b7cb0d0b7e1c49356152d5be24a4bd901cfa2",
+      "bytes": 291
+    },
+    {
+      "path": "reference/include/dt-bindings/soc/qcom,ipcc.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/soc/qcom,ipcc.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "584601eac0563e8f4953467124b22649ee5809f4",
+      "sha256": "026f448c0f57015b7a7dc756c82bb90f8344a0cb404de906c18e5dd814fcc988",
+      "bytes": 1582
+    },
+    {
+      "path": "reference/include/dt-bindings/soc/qcom,rpmh-rsc.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/soc/qcom,rpmh-rsc.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "221049d6edac303ca35bf5f49e4e76856ebf4279",
+      "sha256": "6810c83419f95e8908c1de201ccd40022c9d149ab77f54e2bb12590585370b2d",
+      "bytes": 324
+    },
+    {
+      "path": "reference/include/dt-bindings/spmi/spmi.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/spmi/spmi.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "ad4a43481de4f6a47cd3f622ffa1ab7e93d28dd3",
+      "sha256": "c2952b040e5c24726c423e52ba939d389141ff27eb2307fb3888657b455e2b9b",
+      "bytes": 221
+    },
+    {
+      "path": "reference/include/dt-bindings/thermal/thermal.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/thermal/thermal.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "bc7babb1a67cd4910f3bc9c54eefff2a574591b7",
+      "sha256": "d74d498871c3bf3d6aa985ad01c15dfa916614369dbcd832bdcb9d2d45b15e08",
+      "bytes": 369
+    },
+    {
+      "path": "reference/include/dt-bindings/thermal/thermal_qti.h",
+      "source": "headers",
+      "source_path": "include/dt-bindings/thermal/thermal_qti.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "4a5cdfec4d9b0e8f302c5ffcfbc9e74117666162",
+      "sha256": "134fff6589e035a185e508d282f4c05d8e2bf6bb0a68fd8fc1c28129b91af2d3",
+      "bytes": 2917
+    },
+    {
+      "path": "reference/include/linux/qcom_dma_heap_dt_constants.h",
+      "source": "headers",
+      "source_path": "include/linux/qcom_dma_heap_dt_constants.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "ca173d260b0469bcebcfc94503eb527555bb7025",
+      "sha256": "8f9e6d59e82d615102735d6a615145f8cb9722c24b161538a8e52c8cfe58f0b1",
+      "bytes": 468
+    },
+    {
+      "path": "reference/include/uapi/linux/input-event-codes.h",
+      "source": "headers",
+      "source_path": "include/uapi/linux/input-event-codes.h",
+      "git_mode": "100644",
+      "git_blob_sha1": "f410c22e080d3391e2f4dfb2ca282833b0b7c17d",
+      "sha256": "ac553feaead8851ab330a0b5dd3e2a0abab50e188199ab5c50c84bfd4a83a4b1",
+      "bytes": 29753
+    },
+    {
+      "path": "provenance/NOTICE",
+      "source": "dts",
+      "source_path": "NOTICE",
+      "git_mode": "100644",
+      "git_blob_sha1": "43a9c2f161a008d252f25f1b3f88083593341325",
+      "sha256": "b6ae006895976b989443a22676b4599b9ffc26df83c42965daec11eeac5e76de",
+      "bytes": 2268
+    },
+    {
+      "path": "provenance/qcom/Makefile",
+      "source": "dts",
+      "source_path": "qcom/Makefile",
+      "git_mode": "100644",
+      "git_blob_sha1": "39a40c5127058a1ebff768dda582e98a94157989",
+      "sha256": "25c09468b0b3823c7311b0172306888454354343570b401597ed3f1fc478cdf5",
+      "bytes": 15539
+    }
+  ]
+}

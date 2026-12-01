@@ -1,0 +1,2 @@
+# Reviewed migration patches are source inputs, not generated kernel patches.
+!migrations/*.patch

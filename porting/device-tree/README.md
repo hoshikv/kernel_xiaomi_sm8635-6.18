@@ -1,20 +1,35 @@
-# Device-tree migration staging
+# Peridot device-tree port
 
-Published 6.1 reference: MiCode/kernel_devicetree, `peridot-u-oss`, pinned in the
-source lock. The board overlay is `qcom/peridot-sm8635-overlay.dts`; it includes
-`peridot-sm8635.dtsi`, which pulls in `peridot-pinctrl.dtsi`,
-`xiaomi-sm8635-common.dtsi` and `cliffs-pm7550ba.dtsi`.
+This directory now contains the exact, minimal **downstream 6.1 reference**
+include closure for Peridot. It is deliberately separate from
+`arch/arm64/boot/dts`: a successful reference compile does not make the legacy
+bindings usable by ACK 6.18.
 
-The legacy qcom Makefile selects this overlay through `CONFIG_ARCH_CLIFFS` and
-combines it with Cliffs base DTBs. The shared downstream `pineapple` build
-family is not evidence that a different SoC's DTB can be used for SM8635.
+- `reference/qcom/`: 38 unmodified DTS/DTSI files from
+  MiCode/kernel_devicetree at `0eeb0f4d031e0554c96c0a9a886cf35242fe8748`
+  (`peridot-u-oss`).
+- `reference/include/`: 31 directly included binding headers, two transitive
+  header entries and two symlink targets, from the pinned 6.1 kernel at
+  `a45d4bfc9c7357cbff7713ef2f60dab718bd6aac`. The two Git symlinks remain
+  symlinks; their contents are not mistaken for C headers.
+- `provenance/`: source commits, per-file Git blob IDs/SHA256/size/mode,
+  the include graph, and unmodified upstream NOTICE/Makefile evidence.
+- `reference.py`: verifies the complete minimal closure; compiles all five
+  entrypoints; applies the overlay to all four bases; exports and compares an
+  allowlisted hardware contract; finds literal compatible references in drivers
+  and schemas.
+- `build-ack-host-tools.sh`: builds DTC and fdtoverlay from the actual target
+  kernel's `scripts/dtc` source into an external output directory.
+- `migrations/`: isolated, reviewable source migrations, not silently applied
+  changes to the pinned reference.
+- `evidence/`: build hashes and a reduced, sanitized comparison with the
+  captured running tree. Raw DTBs, boot images and device identifiers stay
+  outside Git.
 
-1. Inventory the original boot DTB/DTBO, IDs, reserved memory and firmware data.
-2. Resolve the entire include/binding closure from the pinned reference tree.
-3. Map each compatible string to a real 6.18 driver or a separately reviewed port.
-4. Migrate clocks, pinctrl, interconnect, regulators, SMMU, UFS and reserved memory
-   before attempting display/GPU, camera or radio.
-5. Add actual DTS and matching Kbuild entries only when their drivers and
-   bindings are ready; run `dtbs_check` against the selected schemas.
+The five entrypoints are `cliffs.dts`, `cliffs7.dts`, `cliffsp.dts`,
+`cliffs7p.dts` and `peridot-sm8635-overlay.dts`. The original qcom Makefile
+combines the Peridot overlay with both Cliffs bases and both APQ variants.
+This is not evidence that a Pineapple/SM8650 DTB is interchangeable with SM8635.
 
-No placeholder DTB or renamed SM8650 device tree is installed by this scaffold.
+See [DEVICE-TREE-PORT.md](../docs/DEVICE-TREE-PORT.md) for commands, observed
+device differences, warning counts and remaining migration blockers.
