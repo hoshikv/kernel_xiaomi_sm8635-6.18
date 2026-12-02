@@ -307,6 +307,8 @@ void __init arm64_memblock_init(void)
 	}
 
 	early_init_fdt_scan_reserved_mem();
+	/* Peridot: mark UEFI/ABL cont_splash_region no-map so simplefb ioremap_wc works */
+	memblock_mark_nomap(0xe3940000ULL, 0x2b00000ULL);
 }
 
 void __init bootmem_init(void)

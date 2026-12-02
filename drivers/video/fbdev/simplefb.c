@@ -601,6 +601,10 @@ static int simplefb_probe(struct platform_device *pdev)
 	info->fbops = &simplefb_ops;
 	info->screen_base = ioremap_wc(info->fix.smem_start,
 				       info->fix.smem_len);
+	if (!info->screen_base)
+		info->screen_base = (void __iomem *)memremap(info->fix.smem_start,
+							     info->fix.smem_len,
+							     MEMREMAP_WC);
 	if (!info->screen_base) {
 		ret = -ENOMEM;
 		goto error_fb_release;
@@ -686,7 +690,33 @@ static struct platform_driver simplefb_driver = {
 	.remove = simplefb_remove,
 };
 
-module_platform_driver(simplefb_driver);
+static int __init simplefb_peridot_init(void)
+{
+	int ret;
+
+	ret = platform_driver_register(&simplefb_driver);
+	if (ret)
+		return ret;
+
+	if (!of_find_compatible_node(NULL, NULL, "simple-framebuffer")) {
+		static const struct resource res = {
+			.start = 0xe3940000ULL,
+			.end = 0xe3940000ULL + 0x2b00000ULL - 1,
+			.flags = IORESOURCE_MEM,
+		};
+		static const struct simplefb_platform_data pdata = {
+			.width = 1220,
+			.height = 2712,
+			.stride = 1220 * 4,
+			.format = "a8r8g8b8",
+		};
+		platform_device_register_resndata(NULL, "simple-framebuffer", 0,
+						  &res, 1, &pdata, sizeof(pdata));
+	}
+
+	return 0;
+}
+subsys_initcall(simplefb_peridot_init);
 
 MODULE_AUTHOR("Stephen Warren <swarren@wwwdotorg.org>");
 MODULE_DESCRIPTION("Simple framebuffer driver");
