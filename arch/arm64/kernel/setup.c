@@ -167,14 +167,80 @@ static void __init smp_build_mpidr_hash(void)
 		pr_warn("Large number of MPIDR hash buckets detected\n");
 }
 
+#include <linux/libfdt.h>
+
+extern const u8 peridot_builtin_dtb[];
+extern const u8 peridot_builtin_dtb_end[];
+static u8 peridot_fdt_buf[65536] __aligned(8);
+
+static void * __init peridot_prepare_builtin_fdt(const void *abl_fdt)
+{
+	int src_off, dst_off, len;
+	const void *prop;
+
+	if (fdt_check_header(peridot_builtin_dtb))
+		return NULL;
+
+	if (fdt_open_into(peridot_builtin_dtb, peridot_fdt_buf,
+			  sizeof(peridot_fdt_buf)))
+		return NULL;
+
+	if (abl_fdt && !fdt_check_header(abl_fdt)) {
+		/* Copy bootloader /memory reg (real DRAM size) */
+		src_off = fdt_node_offset_by_prop_value(abl_fdt, -1,
+							"device_type",
+							"memory", 7);
+		dst_off = fdt_node_offset_by_prop_value(peridot_fdt_buf, -1,
+							"device_type",
+							"memory", 7);
+		if (src_off >= 0 && dst_off >= 0) {
+			prop = fdt_getprop(abl_fdt, src_off, "reg", &len);
+			if (prop && len > 0)
+				fdt_setprop(peridot_fdt_buf, dst_off, "reg",
+					    prop, len);
+		}
+
+		/* Copy bootloader /chosen bootargs and initrd bounds */
+		src_off = fdt_path_offset(abl_fdt, "/chosen");
+		dst_off = fdt_path_offset(peridot_fdt_buf, "/chosen");
+		if (src_off >= 0 && dst_off >= 0) {
+			static const char * const chosen_props[] = {
+				"bootargs",
+				"linux,initrd-start",
+				"linux,initrd-end",
+				"kaslr-seed",
+			};
+			int i;
+
+			for (i = 0; i < ARRAY_SIZE(chosen_props); i++) {
+				prop = fdt_getprop(abl_fdt, src_off,
+						   chosen_props[i], &len);
+				if (prop && len > 0)
+					fdt_setprop(peridot_fdt_buf, dst_off,
+						    chosen_props[i], prop, len);
+			}
+		}
+	}
+
+	fdt_pack(peridot_fdt_buf);
+	return peridot_fdt_buf;
+}
+
 static void __init setup_machine_fdt(phys_addr_t dt_phys)
 {
 	int size = 0;
 	void *dt_virt = fixmap_remap_fdt(dt_phys, &size, PAGE_KERNEL);
+	void *override_fdt;
 	const char *name;
 
 	if (dt_virt)
 		memblock_reserve(dt_phys, size);
+
+	override_fdt = peridot_prepare_builtin_fdt(dt_virt);
+	if (override_fdt) {
+		dt_virt = override_fdt;
+		dt_phys = __pa_symbol(override_fdt);
+	}
 
 	/*
 	 * dt_virt is a fixmap address, hence __pa(dt_virt) can't be used.
@@ -197,7 +263,8 @@ static void __init setup_machine_fdt(phys_addr_t dt_phys)
 	}
 
 	/* Early fixups are done, map the FDT as read-only now */
-	fixmap_remap_fdt(dt_phys, &size, PAGE_KERNEL_RO);
+	if (!override_fdt)
+		fixmap_remap_fdt(dt_phys, &size, PAGE_KERNEL_RO);
 
 	name = of_flat_dt_get_machine_name();
 	if (!name)
