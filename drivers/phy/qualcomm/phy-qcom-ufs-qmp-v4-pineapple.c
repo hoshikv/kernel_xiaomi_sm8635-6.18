@@ -24,13 +24,12 @@ static int ufs_qcom_phy_qmp_v4_phy_calibrate(struct phy *generic_phy)
 		goto out;
 	}
 
-	/* For UFS PHY's submode, 2 = G5, 1 = G4, 0 = non-G4/G5 */
+	/*
+	 * Upstream ufs-qcom passes UFS_HS_G1..G5 (1..5) as phy submode,
+	 * whereas downstream used 1=G4, 2=G5. Treat UFS_HS_G4 (4) as G4
+	 * and default to G5 tables (compatible with G1..G5) for all others.
+	 */
 	submode = ufs_qcom_phy->submode;
-	if (submode != UFS_QCOM_PHY_SUBMODE_G4 &&
-		submode != UFS_QCOM_PHY_SUBMODE_G5) {
-		dev_err(dev, "%s: unsupported submode.\n", __func__);
-		return -EOPNOTSUPP;
-	}
 
 	is_rate_B = (ufs_qcom_phy->mode == PHY_MODE_UFS_HS_B) ? true : false;
 
@@ -47,7 +46,7 @@ static int ufs_qcom_phy_qmp_v4_phy_calibrate(struct phy *generic_phy)
 	/* Same PHY HSG5 settings are used for HSG4 */
 	ufs_qcom_phy_write_tbl(ufs_qcom_phy, phy_cal_table_rate_A_g5,
 			       ARRAY_SIZE(phy_cal_table_rate_A_g5));
-	if (submode == UFS_QCOM_PHY_SUBMODE_G4)
+	if (submode == UFS_QCOM_PHY_SUBMODE_G4 || submode == 4)
 		ufs_qcom_phy_write_tbl(ufs_qcom_phy, phy_cal_table_rate_A_g4,
 				       ARRAY_SIZE(phy_cal_table_rate_A_g4));
 	if (ufs_qcom_phy->lanes_per_direction == 2)
