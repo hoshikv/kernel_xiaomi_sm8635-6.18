@@ -16,7 +16,20 @@
 	xiaomi,miboard-id = <0x8 0>;
 
 	chosen {
-		bootargs = "ignore_loglevel loglevel=8 initcall_debug printk.time=1";
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+
+		bootargs = "ignore_loglevel loglevel=8 initcall_debug printk.time=1 clk_ignore_unused pd_ignore_unused console=tty0";
+
+		framebuffer@e3940000 {
+			compatible = "simple-framebuffer";
+			reg = <0x0 0xe3940000 0x0 0x2b00000>;
+			width = <1220>;
+			height = <2712>;
+			stride = <(1220 * 4)>;
+			format = "a8r8g8b8";
+		};
 	};
 };
 
