@@ -58,3 +58,15 @@ CONFIG_VT_CONSOLE=y
 CONFIG_FRAMEBUFFER_CONSOLE=y
 CONFIG_FONT_SUPPORT=y
 CONFIG_FONT_8x16=y
+
+# Match stock 6.1 ARM64 EL1/Gunyah CPU feature baseline
+# CONFIG_ARM64_PSEUDO_NMI is not set
+# CONFIG_ARM64_BTI_KERNEL is not set
+# CONFIG_ARM64_GCS is not set
+
+# Keep uncompressed Image size below Qualcomm ABL's kernel buffer limit (~36 MiB)
+CONFIG_DEBUG_INFO_NONE=y
+# CONFIG_DEBUG_INFO_DWARF_TOOLCHAIN_DEFAULT is not set
+# CONFIG_DEBUG_INFO_DWARF5 is not set
+# CONFIG_DEBUG_INFO_BTF is not set
+# CONFIG_KALLSYMS_ALL is not set
