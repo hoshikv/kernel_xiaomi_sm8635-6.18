@@ -215,9 +215,29 @@ static void * __init peridot_prepare_builtin_fdt(const void *abl_fdt)
 			for (i = 0; i < ARRAY_SIZE(chosen_props); i++) {
 				prop = fdt_getprop(abl_fdt, src_off,
 						   chosen_props[i], &len);
-				if (prop && len > 0)
+				if (prop && len > 0) {
+					if (!strcmp(chosen_props[i], "bootargs")) {
+						static char merged_args[2048];
+						static const char suffix[] =
+							" clk_ignore_unused pd_ignore_unused"
+							" fw_devlink=permissive loglevel=7"
+							" console=tty0";
+						int n = strscpy(merged_args, prop,
+								sizeof(merged_args) -
+								sizeof(suffix));
+						if (n > 0) {
+							strlcat(merged_args, suffix,
+								sizeof(merged_args));
+							fdt_setprop_string(peridot_fdt_buf,
+									   dst_off,
+									   "bootargs",
+									   merged_args);
+							continue;
+						}
+					}
 					fdt_setprop(peridot_fdt_buf, dst_off,
 						    chosen_props[i], prop, len);
+				}
 			}
 		}
 	}
