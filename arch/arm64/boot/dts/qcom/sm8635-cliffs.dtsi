@@ -156,7 +156,6 @@
 	firmware {
 		scm: scm {
 			compatible = "qcom,scm-sm8650", "qcom,scm";
-			qcom,dload-mode = <&tcsr_regs 0x13000>;
 		};
 	};
 
