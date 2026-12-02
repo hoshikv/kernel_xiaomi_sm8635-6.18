@@ -389,12 +389,12 @@
 
 		adspslpi_mem: memory@9d400000 {
 			no-map;
-			reg = <0x0 0x9d400000 0x0 0x3800000>;
+			reg = <0x0 0x9d400000 0x0 0x4500000>;
 		};
 
-		q6_adsp_dtb_mem: memory@a0c00000 {
+		q6_adsp_dtb_mem: memory@a1900000 {
 			no-map;
-			reg = <0x0 0xa0c00000 0x0 0x80000>;
+			reg = <0x0 0xa1900000 0x0 0x80000>;
 		};
 
 		wlan_msa_mem: memory@a6400000 {
@@ -441,6 +441,11 @@
 			reg = <0x0 0xe1bb0000 0x0 0x190000>;
 		};
 
+		splash_mem: memory@e3940000 {
+			no-map;
+			reg = <0x0 0xe3940000 0x0 0x2b00000>;
+		};
+
 		trust_ui_vm_mem: memory@f3800000 {
 			compatible = "shared-dma-pool";
 			reg = <0x0 0xf3800000 0x0 0x4400000>;
@@ -464,6 +469,7 @@
 			     <GIC_PPI 11 (GIC_CPU_MASK_SIMPLE(8) | IRQ_TYPE_LEVEL_LOW)>,
 			     <GIC_PPI 12 (GIC_CPU_MASK_SIMPLE(8) | IRQ_TYPE_LEVEL_LOW)>;
 		clock-frequency = <19200000>;
+		always-on;
 	};
 
 	mc_virt: interconnect-1 {
